@@ -45,7 +45,10 @@ public static class ConfigurationManager
     /// </summary>
     public static void OnDialogOpen()
     {
-        // Reserved lifecycle hook paired with OnDialogClose.
+        // Native RDP HWNDs render above WPF dialogs. AirspacePanel temporarily
+        // replaces the active session area with a snapshot until the dialog closes.
+        if (Current.CurrentApplication == ApplicationName.RemoteDesktop && Current.RemoteDesktopTabCount > 0)
+            Current.FixAirspace = true;
     }
 
     /// <summary>

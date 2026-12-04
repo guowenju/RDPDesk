@@ -2,7 +2,7 @@
 
 ![RDPDesk](Images/RDPDesk_128x128.png)
 
-**2026.12.4.0** · [下载](https://github.com/guowenju/RDPDesk/releases) · [反馈](https://github.com/guowenju/RDPDesk/issues)
+**2026.12.4.1** · [下载](https://github.com/guowenju/RDPDesk/releases) · [反馈](https://github.com/guowenju/RDPDesk/issues)
 
 RDPDesk 基于 BornToBeRoot 和贡献者开发的 [NETworkManager](https://github.com/BornToBeRoot/NETworkManager) 裁剪而来，仅专注 Windows RDP 远程桌面。支持多标签会话、主机与分组管理、配置继承、凭据加密、主题和多语言。
 
@@ -30,7 +30,7 @@ Windows 开发环境：`Source/global.json` 指定的 .NET SDK、Windows SDK 10.
 .\Scripts\Build-Release.ps1
 ```
 
-脚本完成构建、测试、双架构 ZIP/MSI 打包和 SHA256 校验，结果位于 `artifacts/rdpdesk-版本-时间-编号/release/`。GitHub Actions 支持手动构建；推送与程序集版本一致的标签（如 `v2026.12.4.0`）可发布 Release。
+脚本完成构建、测试、双架构 ZIP/MSI 打包和 SHA256 校验，结果位于 `artifacts/rdpdesk-版本-时间-编号/release/`。GitHub Actions 支持手动构建；推送与程序集版本一致的标签（如 `v2026.12.4.1`）可发布 Release。
 
 ## 开源许可
 

@@ -1,0 +1,1762 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>강조</value>
+  </data>
+  <data name="AddProfile" xml:space="preserve">
+    <value>프로필 추가</value>
+  </data>
+  <data name="Authentication" xml:space="preserve">
+    <value>인증</value>
+  </data>
+  <data name="Autostart" xml:space="preserve">
+    <value>자동시작</value>
+  </data>
+  <data name="CommandLineArguments" xml:space="preserve">
+    <value>명령줄 인수</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="ConnectAs" xml:space="preserve">
+    <value>연락처</value>
+  </data>
+  <data name="CopyProfile" xml:space="preserve">
+    <value>프로필 복사</value>
+  </data>
+  <data name="DeleteProfile" xml:space="preserve">
+    <value>프로필 삭제</value>
+  </data>
+  <data name="Disconnected" xml:space="preserve">
+    <value>연결 끊김</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>표시</value>
+  </data>
+  <data name="EditGroup" xml:space="preserve">
+    <value>그룹 편집</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>프로필 편집</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>오류</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>사용 기록</value>
+  </data>
+  <data name="HotKeys" xml:space="preserve">
+    <value>단축키</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>가져오기</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>키보드</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>라이브러리</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>라이선스</value>
+  </data>
+  <data name="LocalDevicesAndResources" xml:space="preserve">
+    <value>로컬 장치 및 리소스</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>위치</value>
+  </data>
+  <data name="MasterPassword" xml:space="preserve">
+    <value>마스터 암호</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>네트워크</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>포트</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="RemoteDesktop" xml:space="preserve">
+    <value>원격 데스크탑</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>재설정</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>자원</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="SetMasterPassword" xml:space="preserve">
+    <value>마스터 암호 설정</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>상태</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="Tray" xml:space="preserve">
+    <value>트레이</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>창</value>
+  </data>
+  <data name="WrongPassword" xml:space="preserve">
+    <value>잘못된 암호!</value>
+  </data>
+  <data name="AlwaysShowIconInTray" xml:space="preserve">
+    <value>트레이에 항상 아이콘 표시</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>닫기</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>설명</value>
+  </data>
+  <data name="PlusXMore" xml:space="preserve">
+    <value>(+{0} more)</value>
+  </data>
+  <data name="MinimizeInsteadOfTerminating" xml:space="preserve">
+    <value>응용 프로그램을 종료하는 대신 기본 창 최소화</value>
+  </data>
+  <data name="MinimizeToTrayInsteadOfTaskbar" xml:space="preserve">
+    <value>작업 표시줄 대신 트레이로 최소화</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>이름</value>
+  </data>
+  <data name="RestartRequired" xml:space="preserve">
+    <value>재시작 필요</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>표시</value>
+  </data>
+  <data name="StartMinimizedInTray" xml:space="preserve">
+    <value>트레이에서 최소화로 시작</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>Windows와 시작 (현재 사용자)</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>추가</value>
+  </data>
+  <data name="AddProfileDots" xml:space="preserve">
+    <value>프로필 추가...</value>
+  </data>
+  <data name="AdjustScreenAutomatically" xml:space="preserve">
+    <value>화면 자동 조정</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinationsLikeAltTab" xml:space="preserve">
+    <value>Windows 키 조합 (예: ALT+TAB) 적용:</value>
+  </data>
+  <data name="AuthenticationLevel" xml:space="preserve">
+    <value>인증 수준</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>뒤로</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>백업</value>
+  </data>
+  <data name="CapsLockIsEnabled" xml:space="preserve">
+    <value>Caps Lock이 활성화되었습니다!</value>
+  </data>
+  <data name="ClearFilter" xml:space="preserve">
+    <value>필터 지우기</value>
+  </data>
+  <data name="ColorDepthBit" xml:space="preserve">
+    <value>색 깊이 (bit)</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>커뮤니티</value>
+  </data>
+  <data name="ConfirmClose" xml:space="preserve">
+    <value>닫기 확인</value>
+  </data>
+  <data name="ConfirmCloseMessage" xml:space="preserve">
+    <value>응용 프로그램을 닫으시겠습니까?</value>
+  </data>
+  <data name="ConnectExternal" xml:space="preserve">
+    <value>외부 연결</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="CopyAsDots" xml:space="preserve">
+    <value>다음으로 복사...</value>
+  </data>
+  <data name="ProfileEncryptionDisclaimer" xml:space="preserve">
+    <value>프로필 파일은 CBC 모드에서 키 크기 256비트, 블록 크기 128비트의 AES를 사용하여 디스크에서 암호화됩니다. 암호화 키는 1,000,000회 반복하는 Rfc2898DeriveBytes (PBKDF2)를 사용하는 마스터 암호에서 파생됩니다. 런타임에 프로필 파일이 로드되면 암호가 SecureString으로 저장됩니다. 일부 함수의 경우 암호를 일반 문자열로 변환해야 하며 가비지 수집기가 암호를 정리할 때까지 메모리에 암호화되지 않은 상태로 남아 있습니다.
+
+암호화를 활성화하기 전에 먼저 프로필 파일의 백업 복사본을 만드십시오!</value>
+  </data>
+  <data name="CustomScreenSize" xml:space="preserve">
+    <value>사용자 지정 화면 크기:</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>기본값</value>
+  </data>
+  <data name="DeleteProfileMessage" xml:space="preserve">
+    <value>선택한 프로파일이 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="Domain" xml:space="preserve">
+    <value>도메인</value>
+  </data>
+  <data name="EditDots" xml:space="preserve">
+    <value>편집...</value>
+  </data>
+  <data name="EnableCredentialSecuritySupportProvider" xml:space="preserve">
+    <value>자격 증명 보안 지원 공급자 사용</value>
+  </data>
+  <data name="FixedScreenSize" xml:space="preserve">
+    <value>고정 화면 크기:</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>그룹</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>높이</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>호스트</value>
+  </data>
+  <data name="Hosts" xml:space="preserve">
+    <value>호스트</value>
+  </data>
+  <data name="InheritHostFromGeneral" xml:space="preserve">
+    <value>일반에서 호스트 상속</value>
+  </data>
+  <data name="MultipleInstances" xml:space="preserve">
+    <value>다중 인스턴스</value>
+  </data>
+  <data name="NewConnectionDots" xml:space="preserve">
+    <value>새 연결...</value>
+  </data>
+  <data name="NoProfilesFoundCreateOne" xml:space="preserve">
+    <value>프로필을 찾을 수 없습니다!
+하나 만들기...</value>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>아무것도 찾을 수 없음!</value>
+  </data>
+  <data name="NumberOfStoredEntries" xml:space="preserve">
+    <value>저장된 항목 수</value>
+  </data>
+  <data name="OnlyCsvFilesAllowed" xml:space="preserve">
+    <value>Only CSV files are allowed!</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnThisComputer" xml:space="preserve">
+    <value>이 컴퓨터에서</value>
+  </data>
+  <data name="OpenLicense" xml:space="preserve">
+    <value>오픈 라이선스</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>프로젝트 열기</value>
+  </data>
+  <data name="OpenWebsite" xml:space="preserve">
+    <value>웹 사이트 열기</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>암호</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>암호가 일치하지 않습니다!</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="RedirectClipboard" xml:space="preserve">
+    <value>클립보드 리디렉션</value>
+  </data>
+  <data name="RedirectDevices" xml:space="preserve">
+    <value>장치 리디렉션</value>
+  </data>
+  <data name="RedirectDrives" xml:space="preserve">
+    <value>드라이브 리디렉션</value>
+  </data>
+  <data name="RedirectPorts" xml:space="preserve">
+    <value>포트 리디렉션</value>
+  </data>
+  <data name="RedirectPrinters" xml:space="preserve">
+    <value>프린터 리디렉션</value>
+  </data>
+  <data name="RedirectSmartcards" xml:space="preserve">
+    <value>스마트 카드 리디렉션</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>반복</value>
+  </data>
+  <data name="SearchedApplicationNotFound" xml:space="preserve">
+    <value>검색된 응용 프로그램을 찾을 수 없습니다!</value>
+  </data>
+  <data name="SearchedLanguageNotFound" xml:space="preserve">
+    <value>검색된 언어를 찾을 수 없습니다!</value>
+  </data>
+  <data name="SearchedSettingNotFound" xml:space="preserve">
+    <value>검색된 설정을 찾을 수 없습니다!</value>
+  </data>
+  <data name="SelectAScreenResolution" xml:space="preserve">
+    <value>화면 해상도 선택</value>
+  </data>
+  <data name="SettingsFileFoundWasCorruptOrNotCompatibleMessage" xml:space="preserve">
+    <value>발견된 설정 파일이 손상되었거나 이 버전과 호환되지 않습니다. 모든 설정이 재설정되었습니다!
+(프로필에는 영향을 주지 않습니다!)</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>태그</value>
+  </data>
+  <data name="TheApplicationCanBeStartedWithoutParameters" xml:space="preserve">
+    <value>매개 변수 없이 응용 프로그램을 시작할 수 있습니다!</value>
+  </data>
+  <data name="TheFollowingParametersAreAvailable" xml:space="preserve">
+    <value>다음 매개변수를 사용할 수 있습니다:</value>
+  </data>
+  <data name="TheFollowingParametersCanNotBeProcesses" xml:space="preserve">
+    <value>다음 매개변수를 처리할 수 없습니다:</value>
+  </data>
+  <data name="UntrayBringWindowToForeground" xml:space="preserve">
+    <value>트레이 제거 / 창을 전경으로 가져오기</value>
+  </data>
+  <data name="UseCredentials" xml:space="preserve">
+    <value>자격 증명 사용</value>
+  </data>
+  <data name="UseCurrentViewSize" xml:space="preserve">
+    <value>현재 보기 크기를 화면 크기로 사용</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>사용자 이름</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>버전</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>너비</value>
+  </data>
+  <data name="WrongPasswordDecryptionFailedMessage" xml:space="preserve">
+    <value>지정된 암호로 프로필 파일의 암호를 해독할 수 없습니다.</value>
+  </data>
+  <data name="AddDots" xml:space="preserve">
+    <value>추가...</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>변경</value>
+  </data>
+  <data name="ChangeMasterPasswordDots" xml:space="preserve">
+    <value>마스터 암호 변경...</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>잘라내기</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>삭제</value>
+  </data>
+  <data name="EnterLocationDots" xml:space="preserve">
+    <value>위치 입력...</value>
+  </data>
+  <data name="HelpMessage_ParameterHelp" xml:space="preserve">
+    <value>이 대화 상자를 표시합니다.</value>
+  </data>
+  <data name="HelpMessage_ParameterResetSettings" xml:space="preserve">
+    <value>모든 응용 프로그램 설정을 재설정합니다.</value>
+  </data>
+  <data name="HelpMessage_RDPAuthenticationLevel" xml:space="preserve">
+    <value>[0] 서버 인증이 실패하면 경고 없이 컴퓨터에 연결합니다.
+[1] 서버 인증에 실패하면 연결을 설정하지 마십시오.
+[2] 서버 인증에 실패하면 경고를 표시하고 연결 또는 연결을 거부하도록 허용합니다.
+[3] 인증 요구사항이 지정되지 않았습니다.</value>
+  </data>
+  <data name="HelpMessage_Tags" xml:space="preserve">
+    <value>태그는 프로필/ 항목별 프로필/프로젝트를 구성하는데 도움이 됩니다. 다중 태크는";"로 구분해서 사용할 수 있습니다. "tag=xxx"를 사용하여 태그로 검색합니다.</value>
+  </data>
+  <data name="NotChanged" xml:space="preserve">
+    <value>(변경되지 않음)</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>꺼짐</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>켜짐</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>위치 열기</value>
+  </data>
+  <data name="Parse" xml:space="preserve">
+    <value>Parse</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>붙여넣기</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>다시 연결</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>저장</value>
+  </data>
+  <data name="SearchDots" xml:space="preserve">
+    <value>검색...</value>
+  </data>
+  <data name="ShowLocalLicenses" xml:space="preserve">
+    <value>로컬 라이선스 표시</value>
+  </data>
+  <data name="EnterValidPort" xml:space="preserve">
+    <value>유효한 포트를 입력하십시오 (1 - 65535)!</value>
+  </data>
+  <data name="FieldCannotBeEmpty" xml:space="preserve">
+    <value>필드는 비어있을 수 없습니다!</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>파일이 없습니다!</value>
+  </data>
+  <data name="Applications" xml:space="preserve">
+    <value>응용 프로그램</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>어두운</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>밝은</value>
+  </data>
+  <data name="EnterValidNumber" xml:space="preserve">
+    <value>유효한 번호를 입력하십시오!</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_AtClientWinsockFDCLOSE" xml:space="preserve">
+    <value>소켓이 닫힙니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ByServer" xml:space="preserve">
+    <value>서버별 원격 연결 끊기입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ClientDecompressionError" xml:space="preserve">
+    <value>압축 해제 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ConnectionTimedOut" xml:space="preserve">
+    <value>연결 시간이 초과되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DecryptionError" xml:space="preserve">
+    <value>암호 해독 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed" xml:space="preserve">
+    <value>DNS 이름을 조회하지 못했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed2" xml:space="preserve">
+    <value>DNS 조회가 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_EncryptionError" xml:space="preserve">
+    <value>암호화 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_GetHostByNameFailed" xml:space="preserve">
+    <value>Windows 소켓 getbyname 호출에 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_HostNotFound" xml:space="preserve">
+    <value>호스트를 찾을 수 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalError" xml:space="preserve">
+    <value>내부 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError" xml:space="preserve">
+    <value>내부 보안 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError2" xml:space="preserve">
+    <value>내부 보안 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidEncryption" xml:space="preserve">
+    <value>지정한 암호화 방법이 잘못되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIP" xml:space="preserve">
+    <value>잘못된 IP 주소가 지정되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIPAddr" xml:space="preserve">
+    <value>지정한 IP 주소가 잘못되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidSecurityData" xml:space="preserve">
+    <value>보안 데이터가 잘못되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidServerSecurityInfo" xml:space="preserve">
+    <value>서버 보안 데이터가 잘못되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingFailed" xml:space="preserve">
+    <value>라이선스 협상에 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingTimeout" xml:space="preserve">
+    <value>라이선스 제한 시간이 초과되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LocalNotError" xml:space="preserve">
+    <value>로컬 연결이 끊어졌습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_NoInfo" xml:space="preserve">
+    <value>사용할 수 있는 정보가 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory" xml:space="preserve">
+    <value>메모리가 부족합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory2" xml:space="preserve">
+    <value>메모리가 부족합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory3" xml:space="preserve">
+    <value>메모리가 부족합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_RemoteByUser" xml:space="preserve">
+    <value>사용자가 원격 연결을 끊습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ServerCertificateUnpackErr" xml:space="preserve">
+    <value>서버 인증서의 압축을 풀지 못했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketConnectFailed" xml:space="preserve">
+    <value>Windows 소켓 연결에 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketRecvFailed" xml:space="preserve">
+    <value>Windows 소켓 recv 호출에 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountDisabled" xml:space="preserve">
+    <value>계정을 사용할 수 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountExpired" xml:space="preserve">
+    <value>계정이 만료되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountLockedOut" xml:space="preserve">
+    <value>계정이 잠겼습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountRestriction" xml:space="preserve">
+    <value>계정이 제한되어 있습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrCertExpired" xml:space="preserve">
+    <value>수신된 인증서가 만료되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrDelegationPolicy" xml:space="preserve">
+    <value>이 정책은 대상 서버에 대한 자격 증명 위임을 지원하지 않습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrFreshCredRequiredByServer" xml:space="preserve">
+    <value>서버 인증 정책에서 저장된 자격 증명을 사용한 연결 요청을 허용하지 않습니다. 사용자는 새 자격 증명을 입력해야 합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrLogonFailure" xml:space="preserve">
+    <value>로그인에 실패했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoAuthenticatingAuthority" xml:space="preserve">
+    <value>인증 기관에 연결할 수 없습니다. 인증 당사자의 도메인 이름이 잘못되었거나 도메인에 연결할 수 없거나 신뢰 관계 오류가 있을 수 있습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoSuchUser" xml:space="preserve">
+    <value>지정한 사용자에게 계정이 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordExpired" xml:space="preserve">
+    <value>암호가 만료되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordMustChange" xml:space="preserve">
+    <value>처음 로그온하기 전에 사용자 암호를 변경해야 합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPolicyNTLMOnly" xml:space="preserve">
+    <value>상호 인증이 이루어지지 않으면 대상 서버에 대한 자격 증명의 위임이 허용되지 않습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardCardBlocked" xml:space="preserve">
+    <value>스마트 카드가 차단되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardWrongPIN" xml:space="preserve">
+    <value>스마트 카드에 잘못된 PIN이 제공되었습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimeoutOccurred" xml:space="preserve">
+    <value>시간 초과가 발생했습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimerError" xml:space="preserve">
+    <value>내부 타이머 오류입니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_WinsockSendFailed" xml:space="preserve">
+    <value>Windows 소켓 전송 호출에 실패했습니다.</value>
+  </data>
+  <data name="SpacesAreNotAllowed" xml:space="preserve">
+    <value>공백은 허용되지 않습니다!</value>
+  </data>
+  <data name="EnterValidDomain" xml:space="preserve">
+    <value>유효한 도메인 (예: "example.com ")을 입력하세요!</value>
+  </data>
+  <data name="EnterValidUsername" xml:space="preserve">
+    <value>Enter a valid Windows username (e.g., "user", "DOMAIN\user" or "user@domain.com")!</value>
+  </data>
+  <data name="ConnectingDots" xml:space="preserve">
+    <value>연결 중...</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>모두</value>
+  </data>
+  <data name="FilePath" xml:space="preserve">
+    <value>파일 경로</value>
+  </data>
+  <data name="OverrideDefaultSettings" xml:space="preserve">
+    <value>기본 설정 재정의</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinations" xml:space="preserve">
+    <value>Windows 키 조합 적용</value>
+  </data>
+  <data name="CredentialSecuritySupportProvider" xml:space="preserve">
+    <value>자격 증명 보안 지원 공급자</value>
+  </data>
+  <data name="BackgroundJob" xml:space="preserve">
+    <value>백그라운드 작업</value>
+  </data>
+  <data name="HelpMessage_BackgroundJob" xml:space="preserve">
+    <value>백그라운드 작업은 매 x분마다 설정과 프로필을 저장합니다.
+
+값이 0이면 이 기능이 비활성화됩니다.
+
+이 값의 변경 사항은 애플리케이션을 재시작한 후에 적용됩니다.</value>
+  </data>
+  <data name="RunBackgroundJobEveryXMinute" xml:space="preserve">
+    <value>x분마다 백그라운드 작업 실행</value>
+  </data>
+  <data name="StarForkProjectOnGitHub" xml:space="preserve">
+    <value>Star/Fork the Project on GitHub.</value>
+  </data>
+  <data name="CopyNoun" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="Official" xml:space="preserve">
+    <value>공식</value>
+  </data>
+  <data name="NetworkConnectionType" xml:space="preserve">
+    <value>네트워크 연결 유형</value>
+  </data>
+  <data name="DesktopBackground" xml:space="preserve">
+    <value>데스크탑 배경</value>
+  </data>
+  <data name="DesktopComposition" xml:space="preserve">
+    <value>데스크톱 구성</value>
+  </data>
+  <data name="Experience" xml:space="preserve">
+    <value>경험</value>
+  </data>
+  <data name="FontSmoothing" xml:space="preserve">
+    <value>매끈한 글꼴</value>
+  </data>
+  <data name="MenuAndWindowAnimation" xml:space="preserve">
+    <value>메뉴 및 창 애니메이션</value>
+  </data>
+  <data name="Performance" xml:space="preserve">
+    <value>성능</value>
+  </data>
+  <data name="PersistentBitmapCaching" xml:space="preserve">
+    <value>영구 비트맵 캐싱</value>
+  </data>
+  <data name="ReconnectIfTheConnectionIsDropped" xml:space="preserve">
+    <value>연결이 끊긴 경우 다시 연결</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandHigh" xml:space="preserve">
+    <value>고속 광대역(2Mbps - 10Mbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandLow" xml:space="preserve">
+    <value>저속 광대역 (256kbps - 2Mbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_DetectAutomatically" xml:space="preserve">
+    <value>연결 품질 자동 감지</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_LAN" xml:space="preserve">
+    <value>LAN (10 Mbps 이상)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Modem" xml:space="preserve">
+    <value>모뎀 (56 kbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Satellite" xml:space="preserve">
+    <value>위성 (2Mbps - 16Mbps, 지연 시간 높음)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_WAN" xml:space="preserve">
+    <value>WAN (10Mbps 이상, 지연 시간 높음)</value>
+  </data>
+  <data name="ShowWindowContentsWhileDragging" xml:space="preserve">
+    <value>드래그하는 동안 창 내용 표시</value>
+  </data>
+  <data name="VisualStyles" xml:space="preserve">
+    <value>시각적 스타일</value>
+  </data>
+  <data name="ViewOnly" xml:space="preserve">
+    <value>View only</value>
+  </data>
+  <data name="ViewOnlyDescription" xml:space="preserve">
+    <value>Block keyboard and mouse input to the remote session</value>
+  </data>
+  <data name="RemoteAudio" xml:space="preserve">
+    <value>원격 오디오</value>
+  </data>
+  <data name="RemoteAudioPlayback" xml:space="preserve">
+    <value>원격 오디오 재생</value>
+  </data>
+  <data name="RemoteAudioRecording" xml:space="preserve">
+    <value>원격 오디오 녹음</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_DoNotRecord" xml:space="preserve">
+    <value>기록 안 함</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_RecordFromThisComputer" xml:space="preserve">
+    <value>이 컴퓨터에서 녹화</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_DoNotPlay" xml:space="preserve">
+    <value>재생 안 함</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnRemoteComputer" xml:space="preserve">
+    <value>원격 컴퓨터에서 재생</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnThisComputer" xml:space="preserve">
+    <value>이 컴퓨터에서 재생</value>
+  </data>
+  <data name="WarningMessage_CouldNotResolveIPAddressForHostname" xml:space="preserve">
+    <value>호스트 이름에 대한 IP 주소를 확인할 수 없습니다!</value>
+  </data>
+  <data name="CtrlAltDel" xml:space="preserve">
+    <value>Ctrl+Alt+Del</value>
+  </data>
+  <data name="TaskManager" xml:space="preserve">
+    <value>Task Manager (Ctrl+Shift+Esc)</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Lock (Win+L)</value>
+  </data>
+  <data name="ShowDesktop" xml:space="preserve">
+    <value>Show Desktop (Win+D)</value>
+  </data>
+  <data name="Explorer" xml:space="preserve">
+    <value>Explorer (Win+E)</value>
+  </data>
+  <data name="RunDialog" xml:space="preserve">
+    <value>Run dialog (Win+R)</value>
+  </data>
+  <data name="KeyboardShortcuts" xml:space="preserve">
+    <value>키보드 단축키</value>
+  </data>
+  <data name="AdjustScreen" xml:space="preserve">
+    <value>화면 조정</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>전체 화면</value>
+  </data>
+  <data name="CouldNotSendKeystroke" xml:space="preserve">
+    <value>키 입력을 보낼 수 없습니다!</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>연결 끊기</value>
+  </data>
+  <data name="LocationCannotBeChangedInThePortableVersion" xml:space="preserve">
+    <value>휴대용 버전에서는 위치를 변경할 수 없습니다!</value>
+  </data>
+  <data name="IsEncrypted" xml:space="preserve">
+    <value>암호화됨</value>
+  </data>
+  <data name="ExampleProfileFileName" xml:space="preserve">
+    <value>고객 1</value>
+  </data>
+  <data name="AddProfileFile" xml:space="preserve">
+    <value>프로필 파일 추가</value>
+  </data>
+  <data name="DisableEncryptionDots" xml:space="preserve">
+    <value>암호화 사용 안 함...</value>
+  </data>
+  <data name="EditProfileFile" xml:space="preserve">
+    <value>프로필 파일 편집</value>
+  </data>
+  <data name="EnableEncryptionDots" xml:space="preserve">
+    <value>암호화 사용...</value>
+  </data>
+  <data name="EncryptionDots" xml:space="preserve">
+    <value>암호화...</value>
+  </data>
+  <data name="ProfileNameAlreadyExists" xml:space="preserve">
+    <value>프로필 이름이 이미 있습니다!</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>이름 바꾸기</value>
+  </data>
+  <data name="DeleteProfileFile" xml:space="preserve">
+    <value>프로필 파일 삭제</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>도움말</value>
+  </data>
+  <data name="HelpMessage_ParameterApplication" xml:space="preserve">
+    <value>시작할 때 표시되는 응용 프로그램입니다.</value>
+  </data>
+  <data name="Parameter" xml:space="preserve">
+    <value>매개변수</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>값</value>
+  </data>
+  <data name="Accent_Amber" xml:space="preserve">
+    <value>황색</value>
+  </data>
+  <data name="Accent_Black" xml:space="preserve">
+    <value>검정</value>
+  </data>
+  <data name="Accent_Blue" xml:space="preserve">
+    <value>파랑</value>
+  </data>
+  <data name="Accent_Brown" xml:space="preserve">
+    <value>갈색</value>
+  </data>
+  <data name="Accent_Cobalt" xml:space="preserve">
+    <value>진청록</value>
+  </data>
+  <data name="Accent_Crimson" xml:space="preserve">
+    <value>진홍색</value>
+  </data>
+  <data name="Accent_Cyan" xml:space="preserve">
+    <value>청록</value>
+  </data>
+  <data name="Accent_Emerald" xml:space="preserve">
+    <value>에메랄드</value>
+  </data>
+  <data name="Accent_Green" xml:space="preserve">
+    <value>녹색</value>
+  </data>
+  <data name="Accent_Indigo" xml:space="preserve">
+    <value>남색</value>
+  </data>
+  <data name="Accent_Lime" xml:space="preserve">
+    <value>라임</value>
+  </data>
+  <data name="Accent_Magenta" xml:space="preserve">
+    <value>자홍</value>
+  </data>
+  <data name="Accent_Mauve" xml:space="preserve">
+    <value>연보라</value>
+  </data>
+  <data name="Accent_Olive" xml:space="preserve">
+    <value>올리브</value>
+  </data>
+  <data name="Accent_Orange" xml:space="preserve">
+    <value>주황</value>
+  </data>
+  <data name="Accent_Purple" xml:space="preserve">
+    <value>보라</value>
+  </data>
+  <data name="Accent_Red" xml:space="preserve">
+    <value>빨강</value>
+  </data>
+  <data name="Accent_Sienna" xml:space="preserve">
+    <value>황갈색</value>
+  </data>
+  <data name="Accent_Taupe" xml:space="preserve">
+    <value>회갈색</value>
+  </data>
+  <data name="Accent_Teal" xml:space="preserve">
+    <value>청록색</value>
+  </data>
+  <data name="Accent_Violet" xml:space="preserve">
+    <value>분홍</value>
+  </data>
+  <data name="Accent_Yellow" xml:space="preserve">
+    <value>노랑</value>
+  </data>
+  <data name="Accent_Steel" xml:space="preserve">
+    <value>스틸</value>
+  </data>
+  <data name="ProfileName_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="SettingsGroup_Application" xml:space="preserve">
+    <value>응용 프로그램</value>
+  </data>
+  <data name="SettingsGroup_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="SettingsName_Autostart" xml:space="preserve">
+    <value>자동 시작</value>
+  </data>
+  <data name="SettingsName_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoaded" xml:space="preserve">
+    <value>프로필 파일을 로드할 수 없습니다!</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoadedMessage" xml:space="preserve">
+    <value>프로필 파일을 로드할 수 없으며 손상되었을 수 있습니다. 백업에서 파일을 복원하거나 삭제할 수 있습니다.
+
+예기치 않게 또는 업데이트 후에 이런 일이 발생하면 GitHub에서 오류를 보고해 주시기 바랍니다.
+
+
+오류 메시지:
+"{0}"</value>
+  </data>
+  <data name="EditGroupDots" xml:space="preserve">
+    <value>그룹 편집...</value>
+  </data>
+  <data name="DecryptionError" xml:space="preserve">
+    <value>암호 해독 오류</value>
+  </data>
+  <data name="DecryptionErrorMessage" xml:space="preserve">
+    <value>파일의 암호를 해독할 수 없습니다. GitHub에서 이 문제를 보고할 수 있습니다.</value>
+  </data>
+  <data name="EncryptionError" xml:space="preserve">
+    <value>암호화 오류</value>
+  </data>
+  <data name="EncryptionErrorMessage" xml:space="preserve">
+    <value>파일을 암호화할 수 없습니다. GitHub에서 이 문제를 보고할 수 있습니다.</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>현재 암호</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>새 암호</value>
+  </data>
+  <data name="ChangeMasterPassword" xml:space="preserve">
+    <value>마스터 암호 변경</value>
+  </data>
+  <data name="UnlockProfile" xml:space="preserve">
+    <value>프로필 잠금 해제</value>
+  </data>
+  <data name="UnlockTheProfileFileMessage" xml:space="preserve">
+    <value>프로필을 사용하려면 프로필 파일의 잠금을 해제하십시오!</value>
+  </data>
+  <data name="Disclaimer" xml:space="preserve">
+    <value>부인 성명</value>
+  </data>
+  <data name="Library_AirspaceFixer_Description" xml:space="preserve">
+    <value>AirSpacePanel WPF 호스팅 WinForms의 모든 영공 문제를 해결합니다.</value>
+  </data>
+  <data name="Library_ControlzEx_Description" xml:space="preserve">
+    <value>WPF 등에 대한 공유 제어 및 ... 기타</value>
+  </data>
+  <data name="Library_Dragablz_Description" xml:space="preserve">
+    <value>WPF를 위한 드래그 가능 및 찢어진 탭 제어</value>
+  </data>
+  <data name="Library_MahAppsMetro_Description" xml:space="preserve">
+    <value>메트로 / 현대적인 UI 스타일의 WPF 앱을 만드는 툴킷입니다.</value>
+  </data>
+  <data name="Resource_Flag_Description" xml:space="preserve">
+    <value>SVG의 모든 국가 깃발 모음</value>
+  </data>
+  <data name="License_ApacheLicense2dot0" xml:space="preserve">
+    <value>Apache 라이선스 2.0</value>
+  </data>
+  <data name="License_MITLicense" xml:space="preserve">
+    <value>MIT 라이선스</value>
+  </data>
+  <data name="Library_XamlBehaviorsWpf_Description" xml:space="preserve">
+    <value>WPF의 XAML 동작을 사용하여 앱에 상호 작용을 쉽게 추가할 수 있습니다.</value>
+  </data>
+  <data name="WarningMessage_ProfileFileNotEncryptedStoringPasswords" xml:space="preserve">
+    <value>현재 프로파일 파일은 암호화되지 않고 암호가 디스크에 암호화되지 않은 상태로 저장됩니다!
+
+설정&gt; 프로파일에서 프로파일 파일 암호화를 사용하여 자격 증명을 안전하게 저장하십시오.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TotalLoginTimeLimitReached" xml:space="preserve">
+    <value>총 로그인 시간 제한에 도달하여 원격 세션이 종료되었습니다. 이 제한은 서버 관리자 또는 네트워크 정책에 의해 설정됩니다.</value>
+  </data>
+  <data name="EnterValidHostname" xml:space="preserve">
+    <value>올바른 호스트 이름을 입력하십시오!</value>
+  </data>
+  <data name="EnterValidHostnameAndPort" xml:space="preserve">
+    <value>올바른 호스트 이름과 포트를 입력하십시오!</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_UnableToReconnectToRemoteSession" xml:space="preserve">
+    <value>원격 세션에 다시 연결할 수 없습니다.</value>
+  </data>
+  <data name="Groups" xml:space="preserve">
+    <value>그룹</value>
+  </data>
+  <data name="AddGroup" xml:space="preserve">
+    <value>그룹 추가</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>그룹 삭제</value>
+  </data>
+  <data name="DeleteGroupMessage" xml:space="preserve">
+    <value>선택한 그룹 및 이 그룹 내의 모든 프로필이 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="ErrorMessage_NameIsAlreadyUsed" xml:space="preserve">
+    <value>이름이 이미 사용되었습니다!</value>
+  </data>
+  <data name="DeleteProfiles" xml:space="preserve">
+    <value>프로필 삭제</value>
+  </data>
+  <data name="DeleteProfilesMessage" xml:space="preserve">
+    <value>선택한 프로필은 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="UseCustomThemes" xml:space="preserve">
+    <value>사용자 지정 테마 사용</value>
+  </data>
+  <data name="CustomThemes" xml:space="preserve">
+    <value>사용자 지정 테마</value>
+  </data>
+  <data name="ResetSettingsQuestion" xml:space="preserve">
+    <value>설정을 재설정하시겠습니까?</value>
+  </data>
+  <data name="Library_log4net_Description" xml:space="preserve">
+    <value>log4net은 프로그래머가 다양한 출력 대상에 로그 문장을 출력하는 데 도움이 되는 도구입니다.</value>
+  </data>
+  <data name="GroupNameCannotStartWithX" xml:space="preserve">
+    <value>그룹 이름은 "{0}"로 시작할 수 없습니다!</value>
+  </data>
+  <data name="ResolveIPAddressForThisHost" xml:space="preserve">
+    <value>이 호스트의 IP 주소를 확인합니다 (IPv4가 권장됨)</value>
+  </data>
+  <data name="EnterValidHostnameOrIPAddress" xml:space="preserve">
+    <value>유효한 호스트 이름 (예: "server-01" 또는 "example.com ") 또는 유효한 IP 주소 (예: 192.168.178.1)를 입력하세요!</value>
+  </data>
+  <data name="EnterMasterPasswordToUnlockProfile" xml:space="preserve">
+    <value>마스터 비밀번호를 입력하여 프로필 파일을 잠금 해제합니다:</value>
+  </data>
+  <data name="UnlockProfileFile" xml:space="preserve">
+    <value>프로필 파일 잠금 해제</value>
+  </data>
+  <data name="SettingsAreResetAndApplicationWillBeRestartedMessage" xml:space="preserve">
+    <value>설정이 재설정되고 나중에 응용 프로그램 재시작됩니다!</value>
+  </data>
+  <data name="SettingsHaveBeenReset" xml:space="preserve">
+    <value>설정이 재설정되었습니다!</value>
+  </data>
+  <data name="CouldNotFindApplicationXXXMessage" xml:space="preserve">
+    <value>"{0}" 응용 프로그램을 찾을 수 없습니다. 설정에 응용 프로그램이 숨겨져 있었던 것은 아닐까요?</value>
+  </data>
+  <data name="WarnMessage_MultipleInstances" xml:space="preserve">
+    <value>이 설정을 활성화하는 것은 권장되지 않습니다. 응용 프로그램의 여러 인스턴스가 동일한 설정과 프로필 파일을 공유합니다. 마지막으로 닫히는 인스턴스는 다른 인스턴스의 변경 사항을 덮어쓸 수 있습니다.</value>
+  </data>
+  <data name="BypassForLocalAddresses" xml:space="preserve">
+    <value>로컬 주소 우회</value>
+  </data>
+  <data name="EnableGatewayServer" xml:space="preserve">
+    <value>게이트웨이 서버 사용</value>
+  </data>
+  <data name="LogonMethod" xml:space="preserve">
+    <value>로그인 방법</value>
+  </data>
+  <data name="GatewayServer" xml:space="preserve">
+    <value>게이트웨이 서버</value>
+  </data>
+  <data name="ServerName" xml:space="preserve">
+    <value>서버 이름</value>
+  </data>
+  <data name="ShareGatewayCredentialsWithRemoteComputer" xml:space="preserve">
+    <value>원격 컴퓨터와 게이트웨이 자격 증명 공유</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Any" xml:space="preserve">
+    <value>나중에 선택하도록 허용</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Smartcard" xml:space="preserve">
+    <value>비즈니스용 스마트 카드 또는 Windows Hello</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Userpass" xml:space="preserve">
+    <value>비밀번호 요청 (NTLM)</value>
+  </data>
+  <data name="UseGatewayCredentials" xml:space="preserve">
+    <value>게이트웨이 자격 증명 사용</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331661" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버를 일시적으로 사용할 수 없기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 나중에 다시 연결하거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331651" xml:space="preserve">
+    <value>다음 이유 중 하나로 인해 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다: 1) 요청한 원격 데스크톱 게이트웨이 서버 주소와 서버 SSL 인증서 주체 이름이 일치하지 않습니다. 2) 인증서가 만료되었거나 취소되었습니다. 3) 인증서 루트 권한이 인증서를 신뢰하지 않습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331653" xml:space="preserve">
+    <value>이 컴퓨터는 RD 게이트웨이의 신원을 확인할 수 없습니다. 식별할 수 없는 서버에 연결하는 것은 안전하지 않습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331654" xml:space="preserve">
+    <value>요청한 원격 데스크톱 게이트웨이 서버 주소와 인증서 주체 이름이 일치하지 않아 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331655" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버의 인증서가 만료되었거나 취소되었기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331657" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버로 데이터를 전송하는 동안 오류가 발생했습니다. 서버를 일시적으로 사용할 수 없거나 네트워크 연결이 중단되었습니다. 나중에 다시 시도하거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331658" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버에서 데이터를 수신하는 동안 오류가 발생했습니다. 서버를 일시적으로 사용할 수 없거나 네트워크 연결이 중단되었습니다. 나중에 다시 시도하거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331660" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버 주소가 연결할 수 없거나 잘못되어 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 올바른 원격 데스크톱 게이트웨이 서버 주소를 입력합니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331663" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버의 서버 리소스가 부족하여 일시적으로 사용할 수 없기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 나중에 다시 연결하거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331672" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버가 연결을 종료했습니다. 나중에 다시 연결해 보거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331673" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버 관리자가 연결을 종료했습니다. 나중에 다시 연결해 보거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331675" xml:space="preserve">
+    <value>원격 데스크톱이 원격 컴퓨터에 연결할 수 없는 이유 중 하나입니다: 1) 사용자 계정이 RD 게이트웨이의 권한 목록에 없습니다 2) 원격 컴퓨터를 NetBIOS 형식(예: computer1)으로 지정했을 수도 있지만 RD 게이트웨이는 FQDN 또는 IP 주소 형식 (예: computer1.fabrikam.com 또는 157.60.0.1)을 기대하고 있습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331676" xml:space="preserve">
+    <value>원격 데스크톱이 원격 컴퓨터에 연결할 수 없는 이유 중 하나입니다: 1) 사용자 계정이 RD 게이트웨이에 액세스할 권한이 없습니다. 2) 컴퓨터가 RD 게이트웨이에 액세스할 권한이 없습니다. 3) 호환되지 않는 인증 방법을 사용 중입니다(예: RD 게이트웨이가 스마트 카드를 기대하고 있지만 비밀번호를 제공한 경우). 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331679" xml:space="preserve">
+    <value>네트워크 관리자가 이 RD 게이트웨이 서버에 대한 액세스를 제한했기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331680" xml:space="preserve">
+    <value>웹 프록시 서버에 인증이 필요하기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 웹 프록시 서버를 통해 RD 게이트웨이 서버로 인증되지 않은 트래픽을 허용하려면 네트워크 관리자에게 문의하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331682" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버가 허용된 최대 연결 수에 도달했기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 나중에 다시 연결해 보거나 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331683" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버가 요청을 지원하지 않기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331684" xml:space="preserve">
+    <value>클라이언트가 원격 데스크톱 게이트웨이의 기능 중 하나를 지원하지 않기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331685" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버와 이 컴퓨터가 호환되지 않아 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331688" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버에서 사용하도록 인증서가 구성되어 있지 않아 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331689" xml:space="preserve">
+    <value>컴퓨터 관리자가 연결하려는 RD 게이트웨이 서버가 허용되지 않아 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 관리자인 경우 이 원격 데스크톱 게이트웨이 서버 이름을 컴퓨터의 신뢰할 수 있는 원격 데스크톱 게이트웨이 서버 목록에 추가한 다음 다시 연결해 보세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331690" xml:space="preserve">
+    <value>컴퓨터나 장치가 네트워크 관리자가 설정한 네트워크 접근 보호 요구 사항을 충족하지 못했기 때문에 다음과 같은 이유로 원격 컴퓨터에 연결할 수 없습니다: 1) 원격 데스크톱 게이트웨이 서버 이름과 서버의 공용 키 인증서 주체 이름이 일치하지 않습니다. 2) 인증서가 만료되었거나 취소되었습니다. 3) 인증서 루트 권한이 인증서를 신뢰하지 않습니다. 4) 인증서 키 확장이 암호화를 지원하지 않습니다. 5) 컴퓨터가 인증서 해지 목록을 확인할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331691" xml:space="preserve">
+    <value>스마트 카드 자격 증명 대신 원격 데스크톱 게이트웨이 서버에 인증하려면 사용자 이름과 비밀번호가 필요하므로 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331692" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버에 인증하려면 사용자 이름과 비밀번호 대신 스마트 카드 자격 증명이 필요하므로 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331700" xml:space="preserve">
+    <value>잘못된 쿠키가 원격 데스크톱 게이트웨이 서버로 전송되어 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331701" xml:space="preserve">
+    <value>쿠키가 원격 데스크톱 게이트웨이 서버에서 거부되어 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331703" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이 서버가 시도한 인증 방법과 다른 인증 방법을 기대하고 있기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331704" xml:space="preserve">
+    <value>주기적인 사용자 인증에 실패하여 RD 게이트웨이 연결이 종료되었습니다. 올바른 사용자 이름과 비밀번호로 다시 연결해 보세요. 재연결에 실패하면 네트워크 관리자에게 연락하여 추가 지원을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331705" xml:space="preserve">
+    <value>주기적인 사용자 승인에 실패하여 RD 게이트웨이 연결이 종료되었습니다. 올바른 사용자 이름과 비밀번호로 다시 연결해 보세요. 재연결에 실패하면 네트워크 관리자에게 연락하여 추가 지원을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331707" xml:space="preserve">
+    <value>원격 데스크톱 게이트웨이와 원격 컴퓨터가 정책을 교환할 수 없기 때문에 컴퓨터가 원격 컴퓨터에 연결할 수 없습니다. 이는 다음과 같은 이유 중 하나로 인해 발생할 수 있습니다: 1. 원격 컴퓨터가 원격 데스크톱 게이트웨이와 정책을 교환할 수 없습니다. 2. 원격 컴퓨터의 구성이 새 연결을 허용하지 않습니다. 3. 원격 데스크톱 게이트웨이와 원격 컴퓨터 간의 연결이 종료되었습니다. 네트워크 관리자에게 문의하여 도움을 요청하세요.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331713" xml:space="preserve">
+    <value>주기적인 사용자 승인에 실패하여 RD 게이트웨이 연결이 종료되었습니다. 컴퓨터나 장치가 네트워크 관리자가 설정한 네트워크 액세스 보호(NAP) 요구 사항을 통과하지 못했습니다. 도움을 받으려면 네트워크 관리자에게 문의하세요.</value>
+  </data>
+  <data name="ErrorMessage_TabPageHasError" xml:space="preserve">
+    <value>이 페이지의 설정에 오류가 있습니다. 저장할 수 있도록 수정하세요.</value>
+  </data>
+  <data name="ProfileGroup_General" xml:space="preserve">
+    <value>일반</value>
+  </data>
+  <data name="ProfileGroup_Application" xml:space="preserve">
+    <value>응용 프로그램</value>
+  </data>
+  <data name="RunCommandDots" xml:space="preserve">
+    <value>Run command...</value>
+  </data>
+  <data name="RunCommandDotsWithHotKey" xml:space="preserve">
+    <value>Run command... (Ctrl+Shift+P)</value>
+  </data>
+  <data name="ProfileFiles" xml:space="preserve">
+    <value>프로필 파일</value>
+  </data>
+  <data name="OpenSettingsDots" xml:space="preserve">
+    <value>설정 열기...</value>
+  </data>
+  <data name="ExpandAndOpenSearchDots" xml:space="preserve">
+    <value>검색을 확장하고 열기...</value>
+  </data>
+  <data name="Library_GongSolutionsWpfDragDrop_Description" xml:space="preserve">
+    <value>WPF를 위한 사용하기 쉬운 끌어서 놓기 프레임워크입니다.</value>
+  </data>
+  <data name="License_BDS3Clause" xml:space="preserve">
+    <value>BSD 3조항</value>
+  </data>
+  <data name="ExampleProfileDescription" xml:space="preserve">
+    <value>Nextcloud 및 Traefik을 사용하여 도커를 실행하는 우분투 서버...</value>
+  </data>
+  <data name="ExampleGroupDescription" xml:space="preserve">
+    <value>AWS에서 실행 중인 리눅스 서버...</value>
+  </data>
+  <data name="ExampleTag" xml:space="preserve">
+    <value>제품</value>
+  </data>
+  <data name="AddTag" xml:space="preserve">
+    <value>태그 추가</value>
+  </data>
+  <data name="ApplyFilter" xml:space="preserve">
+    <value>필터 적용</value>
+  </data>
+  <data name="FilterProfilesDots" xml:space="preserve">
+    <value>필터 프로필...</value>
+  </data>
+  <data name="FilterByTags" xml:space="preserve">
+    <value>태그로 필터링</value>
+  </data>
+  <data name="NoTagsFound" xml:space="preserve">
+    <value>태그를 찾을 수 없습니다!</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>일치</value>
+  </data>
+  <data name="Any" xml:space="preserve">
+    <value>모든</value>
+  </data>
+  <data name="AddGroupDots" xml:space="preserve">
+    <value>그룹 추가...</value>
+  </data>
+  <data name="ExpandAll" xml:space="preserve">
+    <value>모두 확장</value>
+  </data>
+  <data name="CollapseAll" xml:space="preserve">
+    <value>모두 축소</value>
+  </data>
+  <data name="HelpMessage_UseCustomThemes" xml:space="preserve">
+    <value>사용자 지정 테마를 사용하여 응용 프로그램의 모양을 개인화합니다. "프로그램 폴더 &gt; 테마" 디렉터리에서 테마를 편집하거나 추가할 수 있습니다. 자세한 내용은 설명서를 참조하세요.</value>
+  </data>
+  <data name="AdminConsoleSession" xml:space="preserve">
+    <value>관리자 (콘솔) 세션</value>
+  </data>
+  <data name="DeleteProfileFileXMessage" xml:space="preserve">
+    <value>프로필 파일 "{0}"이 영구적으로 삭제됩니다.</value>
+  </data>
+  <data name="EnableEncryptionQuestion" xml:space="preserve">
+    <value>암호화를 활성화하시겠습니까?</value>
+  </data>
+  <data name="EnableEncryptionForProfileFileMessage" xml:space="preserve">
+    <value>호스트, IP 주소, URL, 저장된 자격 증명과 같은 민감한 데이터를 보호하기 위해 프로필 파일 암호화를 활성화하시겠습니까?
+
+나중에 언제든지 프로필 파일을 마우스 오른쪽 버튼으로 클릭하여 암호화 설정을 관리하여 암호화를 활성화 또는 비활성화할 수 있습니다.
+"취소"를 클릭하면 프로필 파일은 암호화되지 않은 상태로 유지됩니다.</value>
+  </data>
+  <data name="RestartRequiredMessage" xml:space="preserve">
+    <value>A restart is required to apply changes such as language settings.</value>
+  </data>
+  <data name="MaximumNumberOfBackups" xml:space="preserve">
+    <value>최대 백업 수</value>
+  </data>
+  <data name="CreateDailyBackup" xml:space="preserve">
+    <value>일일 백업 생성</value>
+  </data>
+  <data name="HelpMessage_MaximumNumberOfBackups" xml:space="preserve">
+    <value>가장 오래된 백업이 삭제되기 전에 유지되는 백업 수입니다.</value>
+  </data>
+  <data name="SettingManagedByAdministrator" xml:space="preserve">
+    <value>이 설정은 관리자가 관리합니다.</value>
+  </data>
+  <data name="RestoreDefaultLocation" xml:space="preserve">
+    <value>기본 위치 복원</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>복원</value>
+  </data>
+  <data name="RestoreDefaultLocationQuestion" xml:space="preserve">
+    <value>기본 위치로 복원하시겠습니까?</value>
+  </data>
+  <data name="RestoreDefaultSettingsLocationMessage" xml:space="preserve">
+    <value>기본 설정 위치가 복원되고 이후에 응용 프로그램이 재시작됩니다.
+
+필요한 경우 "setings.json" 파일을 "{0}"에서 "{1}"로 복사하여 이전 설정을 마이그레이션할 수 있습니다. 이를 위해 응용 프로그램을 닫아야 설정이 덮어쓰이지 않습니다.</value>
+  </data>
+  <data name="ChangeLocationQuestion" xml:space="preserve">
+    <value>위치를 변경하시겠습니까?</value>
+  </data>
+  <data name="ChangeSettingsLocationMessage" xml:space="preserve">
+    <value>설정 위치가 변경되고 이후 응용 프로그램이 재시작됩니다..
+
+필요한 경우 "setings.json" 파일을 "{0}"에서 "{1}"로 복사하여 이전 설정을 마이그레이션할 수 있습니다. 이를 위해 응용 프로그램을 닫아야 설정이 덮어쓰이지 않습니다.</value>
+  </data>
+  <data name="EnterValidFolderPath" xml:space="preserve">
+    <value>유효한 폴더 경로를 입력하세요!</value>
+  </data>
+  <data name="ChangeProfilesLocationMessage" xml:space="preserve">
+    <value>프로필 위치가 변경되고 이후 응용 프로그램이 재시작됩니다
+
+필요한 경우 프로필 파일을 “{0}”에서 “{1}”로 복사하여 기존 프로필을 마이그레이션할 수 있습니다. 프로필을 덮어쓰지 않으려면 응용 프로그램을 닫아야 합니다.</value>
+  </data>
+  <data name="RestoreDefaultProfilesLocationMessage" xml:space="preserve">
+    <value>기본 프로필 위치가 복원되고 이후에 애플리케이션이 재시작됩니다.
+
+필요한 경우 프로필 파일을 “{0}”에서 “{1}”로 복사하여 기존 프로필을 마이그레이션할 수 있습니다. 프로필을 덮어쓰지 않으려면 애플리케이션을 닫아야 합니다.</value>
+  </data>
+  <data name="ActiveDirectorySearchBase" xml:space="preserve">
+    <value>Search base (DN)</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilter" xml:space="preserve">
+    <value>Additional LDAP filter</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilterInvalid" xml:space="preserve">
+    <value>Filter must be a valid LDAP expression starting with '(' and ending with ')'.</value>
+  </data>
+  <data name="ActiveDirectorySearchBaseInvalid" xml:space="preserve">
+    <value>Search base must be a valid LDAP distinguished name (e.g. DC=example,DC=com).</value>
+  </data>
+  <data name="ActiveDirectory_ImportDescription" xml:space="preserve">
+    <value>Imported from Active Directory on {0}</value>
+  </data>
+  <data name="ActiveDirectoryNoComputersFound" xml:space="preserve">
+    <value>No computers found for the given search base and filter.</value>
+  </data>
+  <data name="SearchingActiveDirectoryDots" xml:space="preserve">
+    <value>Searching Active Directory...</value>
+  </data>
+  <data name="ActiveDirectoryNonDomainHint" xml:space="preserve">
+    <value>If your computer is not joined to the domain, specify the domain controller (hostname or IP) and use custom credentials.</value>
+  </data>
+  <data name="LdapServer" xml:space="preserve">
+    <value>Server (optional)</value>
+  </data>
+  <data name="LdapPort" xml:space="preserve">
+    <value>Port (optional)</value>
+  </data>
+  <data name="UseSsl" xml:space="preserve">
+    <value>Use SSL (LDAPS)</value>
+  </data>
+  <data name="UseCurrentWindowsCredentials" xml:space="preserve">
+    <value>Use current Windows credentials</value>
+  </data>
+  <data name="UseTheseCredentials" xml:space="preserve">
+    <value>Use these credentials</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select all</value>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>Deselect all</value>
+  </data>
+  <data name="SkipAlreadyImported" xml:space="preserve">
+    <value>Skip already imported</value>
+  </data>
+  <data name="ImportResultsHeader" xml:space="preserve">
+    <value>{0} · {1} result(s)</value>
+  </data>
+  <data name="ProfileImportSummary" xml:space="preserve">
+    <value>{0} profile(s) imported.
+{1} duplicate entries skipped.
+{2} without a host skipped.</value>
+  </data>
+  <data name="ImportProfiles_Source_ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="ImportProfiles_Source_Csv" xml:space="preserve">
+    <value>CSV file</value>
+  </data>
+  <data name="ImportProfiles_Method_Csv" xml:space="preserve">
+    <value>CSV file</value>
+  </data>
+  <data name="ImportProfilesFromCsvFile" xml:space="preserve">
+    <value>Import profiles from CSV file</value>
+  </data>
+  <data name="Csv_ImportDescription" xml:space="preserve">
+    <value>Imported from CSV file on {0}</value>
+  </data>
+  <data name="CsvNoEntriesFound" xml:space="preserve">
+    <value>No entries were found in the CSV file.</value>
+  </data>
+  <data name="CsvImportFormatHint" xml:space="preserve">
+    <value>Expected CSV format — one profile per line:</value>
+  </data>
+  <data name="CsvImportFormatNote" xml:space="preserve">
+    <value>A header row and the delimiter (semicolon, comma or tab) are detected automatically. The description column is optional. Entries without a host cannot be imported.</value>
+  </data>
+  <data name="ImportResults" xml:space="preserve">
+    <value>Import results</value>
+  </data>
+  <data name="ImportProfiles_StatusNew" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="ImportProfiles_StatusImported" xml:space="preserve">
+    <value>Imported</value>
+  </data>
+  <data name="ImportProfiles_StatusNoHost" xml:space="preserve">
+    <value>No host</value>
+  </data>
+  <data name="ExcludeDisabledAccounts" xml:space="preserve">
+    <value>Exclude disabled accounts</value>
+  </data>
+  <data name="ImportComputersFromActiveDirectory" xml:space="preserve">
+    <value>Import computers from Active Directory</value>
+  </data>
+  <data name="ImportProfiles" xml:space="preserve">
+    <value>Import profiles</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="ImportProfiles_Method_ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="ExistingOrNewGroupDots" xml:space="preserve">
+    <value>Existing or new group name</value>
+  </data>
+  <data name="ImportProfilesDots" xml:space="preserve">
+    <value>Import profiles...</value>
+  </data>
+  <data name="ProfileXNotFound" xml:space="preserve">
+    <value>Profile "{0}" not found!</value>
+  </data>
+  <data name="SeveralProfilesAreNamedXSelectOne" xml:space="preserve">
+    <value>Several profiles are named "{0}", select one!</value>
+  </data>
+  <data name="EnterACommand" xml:space="preserve">
+    <value>Enter a command!</value>
+  </data>
+  <data name="UnknownCommandX" xml:space="preserve">
+    <value>Unknown command "{0}"!</value>
+  </data>
+  <data name="EnterTheNameOfAProfileAfterAt" xml:space="preserve">
+    <value>Enter the name of a profile after "@"!</value>
+  </data>
+  <data name="UnknownArgumentX" xml:space="preserve">
+    <value>Unknown argument "{0}"!</value>
+  </data>
+  <data name="RunCommand" xml:space="preserve">
+    <value>Run command</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>Recent</value>
+  </data>
+  <data name="BringWindowToForegroundAndOpenRunCommand" xml:space="preserve">
+    <value>Bring window to foreground and open the run command</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Commands</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Clipboard</value>
+  </data>
+  <data name="Examples" xml:space="preserve">
+    <value>Examples</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="Complete" xml:space="preserve">
+    <value>Complete</value>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="RunAndKeepOpen" xml:space="preserve">
+    <value>Run and keep open</value>
+  </data>
+  <data name="FillInWithoutStarting" xml:space="preserve">
+    <value>Fill in without starting</value>
+  </data>
+  <data name="RemoveFromHistory" xml:space="preserve">
+    <value>Remove from history</value>
+  </data>
+  <data name="SuggestTheClipboardAsTarget" xml:space="preserve">
+    <value>Suggest the clipboard content (e.g. an IP address) as target</value>
+  </data>
+  <data name="ShowKeyHints" xml:space="preserve">
+    <value>Show key hints</value>
+  </data>
+  <data name="CtrlShiftP" xml:space="preserve">
+    <value>Ctrl+Shift+P</value>
+  </data>
+  <data name="CtrlEnter" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="ShiftEnter" xml:space="preserve">
+    <value>Shift+Enter</value>
+  </data>
+  <data name="ShiftDel" xml:space="preserve">
+    <value>Shift+Del</value>
+  </data>
+  <data name="KeyEnter" xml:space="preserve">
+    <value>Enter</value>
+  </data>
+  <data name="KeyTab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="KeyEsc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Tabs" xml:space="preserve">
+    <value>Tabs</value>
+  </data>
+  <data name="DynamicTabWidth" xml:space="preserve">
+    <value>Dynamic tab width</value>
+  </data>
+  <data name="MaximumTabWidth" xml:space="preserve">
+    <value>Maximum tab width</value>
+  </data>
+  <data name="Animations" xml:space="preserve">
+    <value>Animations</value>
+  </data>
+  <data name="AnimationMode_System" xml:space="preserve">
+    <value>System (Windows setting)</value>
+  </data>
+  <data name="AnimationMode_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="AnimationMode_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="HelpMessage_Animations" xml:space="preserve">
+    <value>Animations of the application, e.g. when a dialog is opened or closed. "System" follows the Windows setting "Animation effects" (Settings &gt; Accessibility &gt; Visual effects), which is often turned off on terminal servers and in remote sessions.</value>
+  </data>
+  <data name="AccentGlow" xml:space="preserve">
+    <value>Accent glow</value>
+  </data>
+  <data name="HelpMessage_AccentGlow" xml:space="preserve">
+    <value>Glow of the accent color in the top left corner of the windows (window background, title bar and navigation), weaker while the window is inactive.</value>
+  </data>
+  <data name="Theme_Black" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="Theme_Midnight" xml:space="preserve">
+    <value>Midnight</value>
+  </data>
+  <data name="Theme_Steel" xml:space="preserve">
+    <value>Steel</value>
+  </data>
+  <data name="Theme_Indigo" xml:space="preserve">
+    <value>Indigo</value>
+  </data>
+  <data name="Accent_Sky" xml:space="preserve">
+    <value>Sky</value>
+  </data>
+  <data name="Accent_Ocean" xml:space="preserve">
+    <value>Ocean</value>
+  </data>
+  <data name="Accent_Mint" xml:space="preserve">
+    <value>Mint</value>
+  </data>
+  <data name="Accent_Rose" xml:space="preserve">
+    <value>Rose</value>
+  </data>
+  <data name="Accent_Coral" xml:space="preserve">
+    <value>Coral</value>
+  </data>
+  <data name="Accent_Gold" xml:space="preserve">
+    <value>Gold</value>
+  </data>
+  <data name="Accent_Lavender" xml:space="preserve">
+    <value>Lavender</value>
+  </data>
+  <data name="Accent_Slate" xml:space="preserve">
+    <value>Slate</value>
+  </data>
+  <data name="Theme_Mist" xml:space="preserve">
+    <value>Mist</value>
+  </data>
+  <data name="Theme_Soft" xml:space="preserve">
+    <value>Soft</value>
+  </data>
+  <data name="Theme_Paper" xml:space="preserve">
+    <value>Paper</value>
+  </data>
+  <data name="Accent_Graphite" xml:space="preserve">
+    <value>Graphite</value>
+  </data>
+  <data name="AccentGlowIntensity_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="AccentGlowIntensity_Subtle" xml:space="preserve">
+    <value>Subtle</value>
+  </data>
+  <data name="AccentGlowIntensity_Medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="AccentGlowIntensity_Strong" xml:space="preserve">
+    <value>Strong</value>
+  </data>
+  <data name="Library_Lucide_Description" xml:space="preserve">
+    <value>Beautiful &amp; consistent icons</value>
+  </data>
+  <data name="License_ISCLicense" xml:space="preserve">
+    <value>ISC License</value>
+  </data>
+  <data name="Transparency" xml:space="preserve">
+    <value>Transparency</value>
+  </data>
+  <data name="EnableTransparency" xml:space="preserve">
+    <value>Enable transparency</value>
+  </data>
+  <data name="HelpMessage_Transparency" xml:space="preserve">
+    <value>Makes the main window, the windows of dragged-out tabs, the status window and the notifications transparent, so you can see what is behind them.</value>
+  </data>
+  <data name="ApplicationName_RemoteDesktop" xml:space="preserve">
+    <value>원격 데스크탑</value>
+  </data>
+  <data name="SettingsName_Appearance" xml:space="preserve">
+    <value>모양</value>
+  </data>
+  <data name="SettingsName_HotKeys" xml:space="preserve">
+    <value>단축키</value>
+  </data>
+  <data name="SettingsName_Language" xml:space="preserve">
+    <value>언어</value>
+  </data>
+  <data name="SettingsName_Profiles" xml:space="preserve">
+    <value>프로필</value>
+  </data>
+  <data name="SettingsName_Settings" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SettingsName_Window" xml:space="preserve">
+    <value>창</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnTheRemoteComputer" xml:space="preserve">
+    <value>원격 컴퓨터에서</value>
+  </data>
+  <data name="CheckForPreReleases" xml:space="preserve">
+    <value>사전 릴리스 확인</value>
+  </data>
+  <data name="CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>시작할 때 업데이트 확인</value>
+  </data>
+  <data name="ReportIssueOrCreateFeatureRequest" xml:space="preserve">
+    <value>Report an issue or create a feature request.</value>
+  </data>
+  <data name="SettingsName_Update" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>업데이트</value>
+  </data>
+  <data name="UpdateAvailableVersion" xml:space="preserve">
+    <value>{0}버전을 사용할 수 있습니다!</value>
+  </data>
+  <data name="UpdateCheck" xml:space="preserve">
+    <value>업데이트 확인</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>'api.github.com'에 연결할 수 없습니다. 네트워크 연결을 확인하십시오!</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>사용할 수 있는 업데이트가 없습니다!</value>
+  </data>
+  <data name="UpdateDownload" xml:space="preserve">
+    <value>다운로드</value>
+  </data>
+  <data name="HelpMessage_CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>프로그램을 시작할 때 GitHub에서 새 프로그램 버전을 사용할 수 있는지 백그라운드에서 확인합니다.
+
+URL: https://api.github.com/</value>
+  </data>
+</root>

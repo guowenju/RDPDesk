@@ -1,0 +1,13 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /Source
+    schedule:
+      interval: weekly
+  - package-ecosystem: dotnet-sdk
+    directory: /Source
+    schedule:
+      interval: weekly
+    ignore:
+      - dependency-name: dotnet-sdk
+        update-types: [version-update:semver-major]

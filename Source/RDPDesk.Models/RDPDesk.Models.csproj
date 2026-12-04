@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <ProjectGuid>{8A2859DC-38B6-4E9D-A6B2-1828DC6641B3}</ProjectGuid>
+        <OutputType>Library</OutputType>
+        <RootNamespace>RDPDesk.Models</RootNamespace>
+        <AssemblyName>RDPDesk.Models</AssemblyName>
+        <!-- Windows SDK version as TargetPlatformVersion instead of in the TFM (net10.0-windows10.0.22621.0), otherwise
+             Dependabot can't update the NuGet packages (https://github.com/dependabot/dependabot-core/issues/13278) -->
+        <TargetFramework>net10.0-windows</TargetFramework>
+        <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+        <TargetPlatformVersion>10.0.22621.0</TargetPlatformVersion>
+        <SelfContained>false</SelfContained>
+        <UseWPF>true</UseWPF>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    </PropertyGroup>
+    <ItemGroup>
+        <Compile Include="..\GlobalAssemblyInfo.cs" Link="Properties\GlobalAssemblyInfo.cs" />
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="log4net" Version="3.6.0" />
+        <PackageReference Include="MahApps.Metro" Version="2.4.11" />
+
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\RDPDesk.Controls\RDPDesk.Controls.csproj" />
+        <ProjectReference Include="..\RDPDesk.Utilities\RDPDesk.Utilities.csproj" />
+    </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+name: Feature request
+description: Suggest an improvement to RDPDesk.
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: RDP workflow and proposed change
+      description: Explain the current problem and the expected behavior.
+    validations:
+      required: true

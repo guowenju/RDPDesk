@@ -1,0 +1,18 @@
+name: Bug report
+description: Report an issue in RDPDesk.
+body:
+  - type: markdown
+    attributes:
+      value: "Report RDPDesk bugs here. Do not attach credentials or live profile data."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options: [Remote Desktop, Profiles and import, Settings and appearance, Run command, Startup and packaging]
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include expected behavior, steps to reproduce, commit/version and Windows version.
+    validations:
+      required: true

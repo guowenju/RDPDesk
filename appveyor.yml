@@ -1,0 +1,52 @@
+image: Visual Studio 2022
+configuration: Release
+platform: x64
+clone_depth: 1
+
+environment:
+  DOTNET_NOLOGO: true
+  DOTNET_CLI_TELEMETRY_OPTOUT: true
+  DOTNET_GENERATE_ASPNET_CERTIFICATE: false
+
+install:
+  - ps: |
+      $ErrorActionPreference = 'Stop'
+      $DotnetVersion = (Get-Content "$env:APPVEYOR_BUILD_FOLDER\Source\global.json" -Raw | ConvertFrom-Json).sdk.version
+      if (-not (dotnet --list-sdks | Where-Object { $_ -like "$DotnetVersion *" })) {
+        Invoke-WebRequest 'https://dot.net/v1/dotnet-install.ps1' -OutFile "$env:TEMP\dotnet-install.ps1"
+        & "$env:TEMP\dotnet-install.ps1" -Architecture x64 -Version $DotnetVersion -InstallDir "$env:ProgramFiles\dotnet"
+        if ($LASTEXITCODE -ne 0) { throw 'SDK installation failed' }
+      }
+
+build_script:
+  - ps: |
+      Set-Location "$env:APPVEYOR_BUILD_FOLDER\Source"
+      dotnet restore .\RDPDesk.sln
+      if ($LASTEXITCODE -ne 0) { throw 'Restore failed' }
+      dotnet build .\RDPDesk.sln -c Release --no-restore
+      if ($LASTEXITCODE -ne 0) { throw 'Build failed' }
+
+test_script:
+  - ps: |
+      Set-Location "$env:APPVEYOR_BUILD_FOLDER\Source"
+      dotnet test --project .\RDPDesk.Tests\RDPDesk.Tests.csproj -c Release --no-build
+      if ($LASTEXITCODE -ne 0) { throw 'Tests failed' }
+
+after_test:
+  - ps: |
+      $ErrorActionPreference = 'Stop'
+      Set-Location "$env:APPVEYOR_BUILD_FOLDER\Source"
+      foreach ($Rid in 'win-x64', 'win-arm64') {
+        $Output = "$env:APPVEYOR_BUILD_FOLDER\artifacts\publish\$Rid"
+        dotnet publish .\RDPDesk\RDPDesk.csproj -c Release -r $Rid --self-contained false -p:PublishTrimmed=false -p:PublishSingleFile=false -o $Output
+        if ($LASTEXITCODE -ne 0) { throw "Publish failed: $Rid" }
+        & "$env:APPVEYOR_BUILD_FOLDER\Scripts\Package-Release.ps1" -PublishPath $Output -OutputPath "$env:APPVEYOR_BUILD_FOLDER\artifacts\packages" -RuntimeIdentifier $Rid
+      }
+      $Version = (Get-Item "$Output\RDPDesk.exe").VersionInfo.FileVersion
+      & "$env:APPVEYOR_BUILD_FOLDER\Scripts\Prepare-Release.ps1" -PackagePath "$env:APPVEYOR_BUILD_FOLDER\artifacts\packages" -OutputPath "$env:APPVEYOR_BUILD_FOLDER\artifacts\release" -Tag "v$Version"
+
+artifacts:
+  - path: artifacts\release\RDPDesk_*_Setup_win-*.msi
+  - path: artifacts\release\RDPDesk_*_win-*.zip
+  - path: artifacts\release\RDPDesk_*_SHA256SUMS
+  - path: artifacts\release\RELEASE_NOTES.md

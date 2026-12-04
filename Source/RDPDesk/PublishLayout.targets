@@ -1,0 +1,35 @@
+<Project>
+    <!-- Keep normal build/design-time outputs intact. The native SDK apphost starts
+         lib/RDPDesk.dll directly; the CLR keeps its standard dependency/resource probing. -->
+    <Target Name="ArrangePublishLayout" AfterTargets="ComputeFilesToPublish"
+            DependsOnTargets="_GetAppHostPaths;_GetAppHostCreationConfiguration">
+        <Error Condition="'$(SelfContained)' == 'true' or '$(PublishSingleFile)' == 'true' or '$(UseAppHost)' != 'true'"
+               Text="RDPDesk's lib layout requires framework-dependent publishing with an apphost and without single-file bundling." />
+        <PropertyGroup>
+            <_LayoutAppHost>$(IntermediateOutputPath)layout/$(AssemblyName).exe</_LayoutAppHost>
+        </PropertyGroup>
+        <MakeDir Directories="$(IntermediateOutputPath)layout" />
+        <CreateAppHost AppHostSourcePath="$(AppHostSourcePath)"
+                       AppHostDestinationPath="$(_LayoutAppHost)"
+                       AppBinaryName="lib/$(AssemblyName).dll"
+                       IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')"
+                       WindowsGraphicalUserInterface="true"
+                       DotNetSearchLocations="$(AppHostDotNetSearch)"
+                       AppRelativeDotNet="$(AppHostRelativeDotNet)" />
+        <ItemGroup>
+            <ResolvedFileToPublish Remove="@(ResolvedFileToPublish)"
+                                   Condition="'%(ResolvedFileToPublish.RelativePath)' == '$(AssemblyName).exe'" />
+            <ResolvedFileToPublish Update="@(ResolvedFileToPublish)"
+                Condition="'%(ResolvedFileToPublish.Extension)' == '.dll' or
+                           '%(ResolvedFileToPublish.Extension)' == '.pdb' or
+                           '%(ResolvedFileToPublish.RelativePath)' == '$(AssemblyName).deps.json' or
+                           '%(ResolvedFileToPublish.RelativePath)' == '$(AssemblyName).runtimeconfig.json' or
+                           '%(ResolvedFileToPublish.RelativePath)' == 'log4net.config'">
+                <RelativePath>lib/%(ResolvedFileToPublish.RelativePath)</RelativePath>
+            </ResolvedFileToPublish>
+            <ResolvedFileToPublish Include="$(_LayoutAppHost)" RelativePath="$(AssemblyName).exe"
+                                   CopyToPublishDirectory="Always" />
+            <FileWrites Include="$(_LayoutAppHost)" />
+        </ItemGroup>
+    </Target>
+</Project>

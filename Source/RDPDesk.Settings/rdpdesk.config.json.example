@@ -1,0 +1,5 @@
+{
+  "Appearance_Animations": false,
+  "Profiles_FolderLocation": "\\\\Server\\Shared\\RDPDesk\\Profiles",
+  "Settings_FolderLocation": "%UserProfile%\\RDPDesk\\Settings"
+}

@@ -1,0 +1,16 @@
+<Project Sdk="WixToolset.Sdk/6.0.2">
+    <PropertyGroup>
+        <InstallerPlatform Condition="'$(InstallerPlatform)' == ''">x64</InstallerPlatform>
+        <DebugType>none</DebugType>
+        <OutputName>RDPDesk_$(ApplicationVersion)_Setup_$(RuntimeIdentifier)</OutputName>
+        <IntermediateOutputPath>obj\$(Configuration)\$(InstallerPlatform)\</IntermediateOutputPath>
+        <DefineConstants>PublishPath=$(PublishPath);ApplicationVersion=$(ApplicationVersion);MsiVersion=$(MsiVersion);ProductCode=$(ProductCode)</DefineConstants>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="WixToolset.UI.wixext" Version="6.0.2" />
+    </ItemGroup>
+    <Target Name="ValidateReleaseInputs" BeforeTargets="BeforeBuild">
+        <Error Condition="'$(PublishPath)' == '' or '$(ApplicationVersion)' == '' or '$(MsiVersion)' == '' or '$(ProductCode)' == ''"
+               Text="Build using Scripts/Build-Msi.ps1 with a clean framework-dependent publish folder." />
+    </Target>
+</Project>

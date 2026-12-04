@@ -1,0 +1,123 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+		<RootNamespace>RDPDesk</RootNamespace>
+		<AssemblyName>RDPDesk</AssemblyName>
+		<!-- Windows SDK version as TargetPlatformVersion instead of in the TFM (net10.0-windows10.0.22621.0), otherwise
+		     Dependabot can't update the NuGet packages (https://github.com/dependabot/dependabot-core/issues/13278) -->
+		<TargetFramework>net10.0-windows</TargetFramework>
+		<TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+		<TargetPlatformVersion>10.0.22621.0</TargetPlatformVersion>
+        <!-- Restore resolves NuGet assets for both RIDs; the active one for a given build is picked below and can be overridden via -p:RuntimeIdentifier / -p:PlatformTarget -->
+        <RuntimeIdentifiers>win-x64;win-arm64</RuntimeIdentifiers>
+        <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">win-x64</RuntimeIdentifier>
+        <PlatformTarget Condition="'$(RuntimeIdentifier)' == 'win-arm64'">ARM64</PlatformTarget>
+        <PlatformTarget Condition="'$(RuntimeIdentifier)' == 'win-x64'">x64</PlatformTarget>
+        <SelfContained>false</SelfContained>
+        <UseAppHost>true</UseAppHost>
+        <UseWPF>true</UseWPF>
+        <UseWindowsForms>true</UseWindowsForms>
+        <!-- WPF owns process DPI awareness through app.manifest. WinForms is only
+             hosted for RDP; its startup-configuration advice does not apply here.
+             Keep the manifest's PerMonitorV2 declaration before WPF creates HWNDs.
+             https://learn.microsoft.com/en-us/dotnet/desktop/winforms/compiler-messages/wfo0003 -->
+        <NoWarn>$(NoWarn);WFO0003</NoWarn>
+        <StartupObject>RDPDesk.App</StartupObject>
+		<ApplicationManifest>app.manifest</ApplicationManifest>
+		<ApplicationIcon>RDPDesk.ico</ApplicationIcon>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+        <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+        <Authors>BornToBeRoot</Authors>
+        <PackageLicenseFile>NETworkManager.txt</PackageLicenseFile>
+        <PackageIcon>RDPDesk.ico</PackageIcon>
+        <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+        <Description>RDPDesk - a remote desktop workspace based on NETworkManager.</Description>
+    </PropertyGroup>
+    <ItemGroup>
+        <None Remove="log4net.config" />
+        <None Remove="RDPDesk.ico" />
+        <None Remove="Resources\Brand\RDPDesk.png" />
+        <None Include="..\.editorconfig" Link=".editorconfig" />
+        <None Include="RDPDesk.ico">
+            <Pack>True</Pack>
+        </None>
+    </ItemGroup>
+    <ItemGroup>
+        <Content Include="log4net.config">
+            <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+        </Content>
+    </ItemGroup>
+    <ItemGroup>
+        <PackageReference Include="gong-wpf-dragdrop" Version="4.0.0" />
+        <PackageReference Include="log4net" Version="3.6.0" />
+        <PackageReference Include="MahApps.Metro" Version="2.4.11" />
+        <PackageReference Include="MahApps.Metro.SimpleChildWindow" Version="2.2.1" />
+        <PackageReference Include="Microsoft.Xaml.Behaviors.Wpf" Version="1.1.161" />
+
+        <Reference Include="AxMSTSCLib">
+            <HintPath>$(TargetDir)\lib\AxMSTSCLib.dll</HintPath>
+            <Private>true</Private>
+        </Reference>
+        <Reference Include="MSTSCLib">
+            <HintPath>$(TargetDir)\lib\MSTSCLib.dll</HintPath>
+            <Private>true</Private>
+        </Reference>
+        <Compile Include="..\GlobalAssemblyInfo.cs" Link="Properties\GlobalAssemblyInfo.cs" />
+    </ItemGroup>
+
+    <!-- Referenced projects don't declare RuntimeIdentifiers themselves (they're plain libraries with
+         no RID-specific packages), so keep RuntimeIdentifier/PlatformTarget from cascading into them -
+         otherwise they'd need a matching restore target for whatever RID this project is built with. -->
+    <ItemDefinitionGroup>
+        <ProjectReference>
+            <GlobalPropertiesToRemove>RuntimeIdentifier;RuntimeIdentifiers;PlatformTarget;SelfContained</GlobalPropertiesToRemove>
+        </ProjectReference>
+    </ItemDefinitionGroup>
+    <ItemGroup>
+        <ProjectReference Include="..\3rdparty\Dragablz\Dragablz.csproj" />
+        <ProjectReference Include="..\RDPDesk.Controls\RDPDesk.Controls.csproj" />
+        <ProjectReference Include="..\RDPDesk.Converters\RDPDesk.Converters.csproj" />
+        <ProjectReference Include="..\RDPDesk.Documentation\RDPDesk.Documentation.csproj" />
+        <ProjectReference Include="..\RDPDesk.Localization\RDPDesk.Localization.csproj" />
+        <ProjectReference Include="..\RDPDesk.Models\RDPDesk.Models.csproj" />
+        <ProjectReference Include="..\RDPDesk.Profiles\RDPDesk.Profiles.csproj" />
+        <ProjectReference Include="..\RDPDesk.Settings\RDPDesk.Settings.csproj" />
+        <ProjectReference Include="..\RDPDesk.Utilities.WPF\RDPDesk.Utilities.WPF.csproj" />
+        <ProjectReference Include="..\RDPDesk.Utilities\RDPDesk.Utilities.csproj" />
+        <ProjectReference Include="..\RDPDesk.Validators\RDPDesk.Validators.csproj" />
+    </ItemGroup>
+    <ItemGroup>
+        <Resource Include="RDPDesk.ico" />
+        <Resource Include="Resources\Brand\RDPDesk.png" />
+    </ItemGroup>
+    <ItemGroup>
+        <Compile Update="Properties\Resources.Designer.cs">
+            <DesignTime>True</DesignTime>
+            <AutoGen>True</AutoGen>
+            <DependentUpon>Resources.resx</DependentUpon>
+        </Compile>
+    </ItemGroup>
+    <ItemGroup>
+        <EmbeddedResource Update="Properties\Resources.resx">
+            <Generator>PublicResXFileCodeGenerator</Generator>
+            <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+        </EmbeddedResource>
+    </ItemGroup>
+    <ItemGroup>
+        <Page Update="Resources\Styles\MenuItemStyles.xaml">
+            <Generator>MSBuild:Compile</Generator>
+            <XamlRuntime>Wpf</XamlRuntime>
+            <SubType>Designer</SubType>
+        </Page>
+        <Page Update="Views\MessageConfirmationChildWindow.xaml">
+          <Generator>MSBuild:Compile</Generator>
+          <XamlRuntime>Wpf</XamlRuntime>
+          <SubType>Designer</SubType>
+        </Page>
+    </ItemGroup>
+    <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+        <Exec Command="PowerShell.exe -ExecutionPolicy Bypass -NoProfile -File &quot;$(ProjectDir)..\..\Scripts\PreBuildEventCommandLine.ps1&quot; &quot;$(TargetDir)&quot;" />
+    </Target>
+    <Import Project="PublishLayout.targets" />
+</Project>

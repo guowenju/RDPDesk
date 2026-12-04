@@ -1,0 +1,54 @@
+<!-- Derived from NETworkManager by BornToBeRoot and contributors, GPL v3. -->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+    <Package Name="RDPDesk $(var.ApplicationVersion)" Manufacturer="RDPDesk contributors"
+             Version="$(var.MsiVersion)" Scope="perMachine" ProductCode="$(var.ProductCode)"
+             UpgradeCode="7FEC61BF-6DDC-4719-A4C9-9AC472EB4E2D">
+        <MajorUpgrade DowngradeErrorMessage="A newer version of RDPDesk is already installed."
+                      Schedule="afterInstallInitialize" />
+        <Upgrade Id="7FEC61BF-6DDC-4719-A4C9-9AC472EB4E2D">
+            <UpgradeVersion Minimum="$(var.MsiVersion)" Maximum="$(var.MsiVersion)"
+                            IncludeMinimum="yes" IncludeMaximum="yes" OnlyDetect="yes" Property="RDPDESK_SAME_VERSION" />
+        </Upgrade>
+        <Launch Condition="Installed OR NOT RDPDESK_SAME_VERSION"
+                Message="This version of RDPDesk is already installed. Uninstall it before switching architectures." />
+        <MediaTemplate EmbedCab="true" />
+        <Icon Id="RDPDesk.exe" SourceFile="..\RDPDesk\RDPDesk.ico" />
+        <Property Id="ARPPRODUCTICON" Value="RDPDesk.exe" />
+        <Property Id="ARPURLINFOABOUT" Value="https://github.com/guowenju/RDPDesk" />
+        <WixVariable Id="WixUILicenseRtf" Value="Resources\LICENSE.rtf" />
+        <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+        <Property Id="CREATE_DESKTOP_SHORTCUT" Value="1" Secure="yes" />
+        <UIRef Id="ShortcutOptionsUI" />
+        <StandardDirectory Id="ProgramFiles64Folder">
+            <Directory Id="INSTALLFOLDER" Name="RDPDesk" />
+        </StandardDirectory>
+        <Feature Id="Main" Title="RDPDesk" Level="1">
+            <ComponentGroupRef Id="ApplicationFiles" />
+        </Feature>
+        <Feature Id="DesktopShortcut" Title="Desktop shortcut" Level="1">
+            <ComponentRef Id="DesktopShortcutComponent" />
+        </Feature>
+    </Package>
+    <Fragment>
+        <Component Id="DesktopShortcutComponent" Directory="INSTALLFOLDER">
+            <Shortcut Id="DesktopShortcut" Name="RDPDesk" Directory="DesktopFolder"
+                      Target="[INSTALLFOLDER]RDPDesk.exe" WorkingDirectory="INSTALLFOLDER"
+                      Icon="RDPDesk.exe" Description="Remote desktop workspace" />
+            <RegistryValue Root="HKCU" Key="Software\RDPDesk\Installer" Name="DesktopShortcut"
+                           Type="integer" Value="1" KeyPath="yes" />
+        </Component>
+        <ComponentGroup Id="ApplicationFiles" Directory="INSTALLFOLDER">
+            <Files Include="$(var.PublishPath)\**">
+                <Exclude Files="$(var.PublishPath)\RDPDesk.exe" />
+                <Exclude Files="$(var.PublishPath)\**\*.pdb" />
+            </Files>
+            <Component>
+                <File Id="RDPDeskExecutable" Source="$(var.PublishPath)\RDPDesk.exe" KeyPath="yes">
+                    <Shortcut Id="StartMenuShortcut" Name="RDPDesk" Directory="ProgramMenuFolder"
+                              WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="RDPDesk.exe"
+                              Description="Remote desktop workspace" />
+                </File>
+            </Component>
+        </ComponentGroup>
+    </Fragment>
+</Wix>

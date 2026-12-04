@@ -1,0 +1,1829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>Informazioni programma</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>Accento</value>
+  </data>
+  <data name="AddProfile" xml:space="preserve">
+    <value>Crea profilo</value>
+  </data>
+  <data name="Authentication" xml:space="preserve">
+    <value>Autenticazione</value>
+  </data>
+  <data name="Autostart" xml:space="preserve">
+    <value>Avvia automaticamente</value>
+  </data>
+  <data name="CommandLineArguments" xml:space="preserve">
+    <value>Argomenti riga di comando</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>Connetti</value>
+  </data>
+  <data name="ConnectAs" xml:space="preserve">
+    <value>Connetti come</value>
+  </data>
+  <data name="CopyProfile" xml:space="preserve">
+    <value>Copia profilo</value>
+  </data>
+  <data name="DeleteProfile" xml:space="preserve">
+    <value>Rimuovi profilo</value>
+  </data>
+  <data name="Disconnected" xml:space="preserve">
+    <value>Non connesso</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Schermo</value>
+  </data>
+  <data name="EditGroup" xml:space="preserve">
+    <value>Modifica gruppo</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Modifica profilo</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Errore</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>Cronologia</value>
+  </data>
+  <data name="HotKeys" xml:space="preserve">
+    <value>Tasti scelta rapida</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Importa</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>Tastiera</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>Librerie</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>Licenza</value>
+  </data>
+  <data name="LocalDevicesAndResources" xml:space="preserve">
+    <value>Periferiche e risorse locali</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>Percorso</value>
+  </data>
+  <data name="MasterPassword" xml:space="preserve">
+    <value>Password globale</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>Rete</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Avanti</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>Opzioni</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>Porta</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>Profili</value>
+  </data>
+  <data name="RemoteDesktop" xml:space="preserve">
+    <value>Desktop remoto</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Ripristina</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>Risorse</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Cerca</value>
+  </data>
+  <data name="SetMasterPassword" xml:space="preserve">
+    <value>Imposta password globale</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Impostazioni</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Stato</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="Tray" xml:space="preserve">
+    <value>Area di notifica</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>Finestra</value>
+  </data>
+  <data name="WrongPassword" xml:space="preserve">
+    <value>Password non valida!</value>
+  </data>
+  <data name="AlwaysShowIconInTray" xml:space="preserve">
+    <value>Visualizza sempre l'icona nell'area di notifica</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Chiudi</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Descrizione</value>
+  </data>
+  <data name="PlusXMore" xml:space="preserve">
+    <value>(altri +{0})</value>
+  </data>
+  <data name="MinimizeInsteadOfTerminating" xml:space="preserve">
+    <value>Minimizza la finestra principale invece di chiudere l'applicazione</value>
+  </data>
+  <data name="MinimizeToTrayInsteadOfTaskbar" xml:space="preserve">
+    <value>Riduci a icona nell'area di notifica anziché nella barra delle applicazioni</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Nome</value>
+  </data>
+  <data name="RestartRequired" xml:space="preserve">
+    <value>Necessario riavvio</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Visualizza</value>
+  </data>
+  <data name="StartMinimizedInTray" xml:space="preserve">
+    <value>Avvia minimizzato nell'area di notifica</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>Avvia con Windows (utente attuale)</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Aggiungi</value>
+  </data>
+  <data name="AddProfileDots" xml:space="preserve">
+    <value>Aggiungi profilo...</value>
+  </data>
+  <data name="AdjustScreenAutomatically" xml:space="preserve">
+    <value>Regola automaticamente lo schermo</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinationsLikeAltTab" xml:space="preserve">
+    <value>Applica combinazioni tasti Windows (ad es. ALT+Tab):</value>
+  </data>
+  <data name="AuthenticationLevel" xml:space="preserve">
+    <value>Livello autenticazione</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>indietro</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>Backup</value>
+  </data>
+  <data name="CapsLockIsEnabled" xml:space="preserve">
+    <value>Il blocco maiuscole è abilitato!</value>
+  </data>
+  <data name="ClearFilter" xml:space="preserve">
+    <value>Cancella il filtro</value>
+  </data>
+  <data name="ColorDepthBit" xml:space="preserve">
+    <value>Profondità colore (bit)</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Comunità</value>
+  </data>
+  <data name="ConfirmClose" xml:space="preserve">
+    <value>Conferma la chiusura</value>
+  </data>
+  <data name="ConfirmCloseMessage" xml:space="preserve">
+    <value>Sei sicuro di voler chiudere l'applicazione?</value>
+  </data>
+  <data name="ConnectExternal" xml:space="preserve">
+    <value>Connetti esterno</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copia</value>
+  </data>
+  <data name="CopyAsDots" xml:space="preserve">
+    <value>Copia come ...</value>
+  </data>
+  <data name="ProfileEncryptionDisclaimer" xml:space="preserve">
+    <value>I file profilo vengono crittografati su disco usando AES con una dimensione della chiave di 256 bit e una dimensione del blocco di 128 bit in modalità CBC.
+La chiave di crittografia deriva da una password principale usando Rfc2898DeriveBytes (PBKDF2) con 1.000.000 iterazioni.
+In fase di runtime, le password vengono memorizzate come SecureString una volta caricato il file del profilo.
+Per alcune funzioni, la password deve essere convertita in una stringa normale e rimane non crittografata in memoria fino a quando il garbage collector non le pulisce.</value>
+  </data>
+  <data name="CustomScreenSize" xml:space="preserve">
+    <value>Dimensioni schermo personalizzate:</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>Predefinito</value>
+  </data>
+  <data name="DeleteProfileMessage" xml:space="preserve">
+    <value>Il profilo selezionato verrà eliminato definitivamente.</value>
+  </data>
+  <data name="Domain" xml:space="preserve">
+    <value>Dominio</value>
+  </data>
+  <data name="EditDots" xml:space="preserve">
+    <value>Modifica...</value>
+  </data>
+  <data name="EnableCredentialSecuritySupportProvider" xml:space="preserve">
+    <value>Abilita provider di supporto per la sicurezza delle credenziali (CSP)</value>
+  </data>
+  <data name="FixedScreenSize" xml:space="preserve">
+    <value>Dimensione dello schermo fissa:</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Gruppo</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>Altezza</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>Host</value>
+  </data>
+  <data name="Hosts" xml:space="preserve">
+    <value>Host</value>
+  </data>
+  <data name="InheritHostFromGeneral" xml:space="preserve">
+    <value>Eredita host da generale</value>
+  </data>
+  <data name="MultipleInstances" xml:space="preserve">
+    <value>Istanze multiple</value>
+  </data>
+  <data name="NewConnectionDots" xml:space="preserve">
+    <value>Nuova connessione...</value>
+  </data>
+  <data name="NoProfilesFoundCreateOne" xml:space="preserve">
+    <value>Nessun profilo trovato.
+Crea nuovo profilo...</value>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>Non è stato trovato nulla!</value>
+  </data>
+  <data name="NumberOfStoredEntries" xml:space="preserve">
+    <value>Numero di voci memorizzate</value>
+  </data>
+  <data name="OnlyCsvFilesAllowed" xml:space="preserve">
+    <value>Sono consentiti solo file CSV!</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnThisComputer" xml:space="preserve">
+    <value>In questo computer</value>
+  </data>
+  <data name="OpenLicense" xml:space="preserve">
+    <value>Apri licenza</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>Apri progetto</value>
+  </data>
+  <data name="OpenWebsite" xml:space="preserve">
+    <value>Apri sito web</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>Le password non combaciano!</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profilo</value>
+  </data>
+  <data name="RedirectClipboard" xml:space="preserve">
+    <value>Reindirizza gli appunti</value>
+  </data>
+  <data name="RedirectDevices" xml:space="preserve">
+    <value>Reindirizza dispositivi</value>
+  </data>
+  <data name="RedirectDrives" xml:space="preserve">
+    <value>Reindirizza dischi</value>
+  </data>
+  <data name="RedirectPorts" xml:space="preserve">
+    <value>Reindirizza porte</value>
+  </data>
+  <data name="RedirectPrinters" xml:space="preserve">
+    <value>Reindirizza stampanti</value>
+  </data>
+  <data name="RedirectSmartcards" xml:space="preserve">
+    <value>Reindirizza le smart card</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>Ripeti</value>
+  </data>
+  <data name="SearchedApplicationNotFound" xml:space="preserve">
+    <value>Applicazione cercata non trovata!</value>
+  </data>
+  <data name="SearchedLanguageNotFound" xml:space="preserve">
+    <value>Lingua cercata non trovata!</value>
+  </data>
+  <data name="SearchedSettingNotFound" xml:space="preserve">
+    <value>Impostazione cercata non trovata!</value>
+  </data>
+  <data name="SelectAScreenResolution" xml:space="preserve">
+    <value>Seleziona una risoluzione dello schermo</value>
+  </data>
+  <data name="SettingsFileFoundWasCorruptOrNotCompatibleMessage" xml:space="preserve">
+    <value>Il file delle impostazioni trovato è danneggiato o non è compatibile con questa versione!
+Puoi segnalare questo problema su GitHub.
+È stato creato un backup del file delle impostazioni nella cartella delle impostazioni e le impostazioni sono state ripristinate.
+
+I file del profilo non sono interessati dal problema!</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>Tag</value>
+  </data>
+  <data name="TheApplicationCanBeStartedWithoutParameters" xml:space="preserve">
+    <value>L'applicazione può essere avviata senza argomenti!</value>
+  </data>
+  <data name="TheFollowingParametersAreAvailable" xml:space="preserve">
+    <value>Sono disponibili i seguenti parametri:</value>
+  </data>
+  <data name="TheFollowingParametersCanNotBeProcesses" xml:space="preserve">
+    <value>I seguenti parametri non possono essere elaborati:</value>
+  </data>
+  <data name="UntrayBringWindowToForeground" xml:space="preserve">
+    <value>Porta la finestra in primo piano</value>
+  </data>
+  <data name="UseCredentials" xml:space="preserve">
+    <value>Usa credenziali</value>
+  </data>
+  <data name="UseCurrentViewSize" xml:space="preserve">
+    <value>Usa la dimensione della visualizzazione attuale come dimensione dello schermo</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>Utente</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Versione</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>Larghezza</value>
+  </data>
+  <data name="WrongPasswordDecryptionFailedMessage" xml:space="preserve">
+    <value>Impossibile decifrare il file profilo con la password specificata.</value>
+  </data>
+  <data name="AddDots" xml:space="preserve">
+    <value>Aggiungi...</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annulla</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>Modifica</value>
+  </data>
+  <data name="ChangeMasterPasswordDots" xml:space="preserve">
+    <value>Modifica password globale...</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>Taglia</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Elimina</value>
+  </data>
+  <data name="EnterLocationDots" xml:space="preserve">
+    <value>Inserisci percorso...</value>
+  </data>
+  <data name="HelpMessage_ParameterHelp" xml:space="preserve">
+    <value>Visualizza questa finestra.</value>
+  </data>
+  <data name="HelpMessage_ParameterResetSettings" xml:space="preserve">
+    <value>Ripristina tutte le impostazioni dell'applicazione</value>
+  </data>
+  <data name="HelpMessage_RDPAuthenticationLevel" xml:space="preserve">
+    <value>[0] Se l'autenticazione del server fallisce, eseguire la connessione al computer senza preavviso.
+[1] Se l'autenticazione del server fallisce, non eseguire la connessione.
+[2] Se l'autenticazione del server fallisce, mostra un avviso e permettimi di decidere se effettuare o rifiutare la connessione.
+[3] Nessun requisito di autenticazione.</value>
+  </data>
+  <data name="HelpMessage_Tags" xml:space="preserve">
+    <value>I tag ti aiutano a organizzare i profili per argomenti/progetti.
+È possibile usare più tag separandoli con ";".
+Cerca per tag con "tag = xxx".</value>
+  </data>
+  <data name="NotChanged" xml:space="preserve">
+    <value>(non modificato)</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>OFF</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>ON</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>Apri percorso</value>
+  </data>
+  <data name="Parse" xml:space="preserve">
+    <value>Analizza</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>Incolla</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>Ricollega</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Salva</value>
+  </data>
+  <data name="SearchDots" xml:space="preserve">
+    <value>Cerca...</value>
+  </data>
+  <data name="ShowLocalLicenses" xml:space="preserve">
+    <value>Visualizza licenze locali</value>
+  </data>
+  <data name="EnterValidPort" xml:space="preserve">
+    <value>Inserisci una porta valida (1 - 65535)!</value>
+  </data>
+  <data name="FieldCannotBeEmpty" xml:space="preserve">
+    <value>Il campo non può essere vuoto!</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>Il campo non esiste!</value>
+  </data>
+  <data name="Applications" xml:space="preserve">
+    <value>Applicazioni</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Tema scuro</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Tema chiaro</value>
+  </data>
+  <data name="EnterValidNumber" xml:space="preserve">
+    <value>Inserisci un numero valido!</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_AtClientWinsockFDCLOSE" xml:space="preserve">
+    <value>Socket chiusa.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ByServer" xml:space="preserve">
+    <value>Disconnessione remota dal server.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ClientDecompressionError" xml:space="preserve">
+    <value>Errore di decompressione.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ConnectionTimedOut" xml:space="preserve">
+    <value>Timeout della connessione.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DecryptionError" xml:space="preserve">
+    <value>Errore nella decodifica.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed" xml:space="preserve">
+    <value>Errore nella ricerca del nome DNS.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed2" xml:space="preserve">
+    <value>Ricerca DNS non riuscita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_EncryptionError" xml:space="preserve">
+    <value>Errore crittografia.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_GetHostByNameFailed" xml:space="preserve">
+    <value>Chiamata gethostbyname di Windows Socket non riuscita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_HostNotFound" xml:space="preserve">
+    <value>Host non trovato.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalError" xml:space="preserve">
+    <value>Errore interno.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError" xml:space="preserve">
+    <value>Errore di sicurezza interno.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError2" xml:space="preserve">
+    <value>Errore di sicurezza interno.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidEncryption" xml:space="preserve">
+    <value>Il metodo di crittografia specificato non è valido.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIP" xml:space="preserve">
+    <value>Specificato Indirizzo IP errato.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIPAddr" xml:space="preserve">
+    <value>L'indirizzo IP specificato non è valido.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidSecurityData" xml:space="preserve">
+    <value>I dati di sicurezza non sono validi.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidServerSecurityInfo" xml:space="preserve">
+    <value>I dati di sicurezza del server non sono validi.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingFailed" xml:space="preserve">
+    <value>Negoziazione licenza fallita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingTimeout" xml:space="preserve">
+    <value>Timeout verifica licenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LocalNotError" xml:space="preserve">
+    <value>Disconnessione locale.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_NoInfo" xml:space="preserve">
+    <value>Nessuna informazione disponibile.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory" xml:space="preserve">
+    <value>Memoria esaurita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory2" xml:space="preserve">
+    <value>Memoria esaurita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory3" xml:space="preserve">
+    <value>Memoria esaurita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_RemoteByUser" xml:space="preserve">
+    <value>Disconnessione remota da parte dell'utente.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ServerCertificateUnpackErr" xml:space="preserve">
+    <value>Impossibile decomprimere il certificato del server.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketConnectFailed" xml:space="preserve">
+    <value>Connessione Windows Sockets non riuscita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketRecvFailed" xml:space="preserve">
+    <value>Chiamata recv di Windows Sockets non riuscita.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountDisabled" xml:space="preserve">
+    <value>L'account è disabilitato</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountExpired" xml:space="preserve">
+    <value>L'account è scaduto.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountLockedOut" xml:space="preserve">
+    <value>L'account è bloccato.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountRestriction" xml:space="preserve">
+    <value>L'account è limitato.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrCertExpired" xml:space="preserve">
+    <value>Il certificato ricevuto è scaduto.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrDelegationPolicy" xml:space="preserve">
+    <value>La policy non supporta la delega delle credenziali al server di destinazione.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrFreshCredRequiredByServer" xml:space="preserve">
+    <value>La policy di autenticazione del server non consente le richieste di connessione utilizzando le credenziali salvate.
+L'utente deve inserire nuove credenziali.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrLogonFailure" xml:space="preserve">
+    <value>Accesso fallito.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoAuthenticatingAuthority" xml:space="preserve">
+    <value>Nessuna autorità può essere contattata per l'autenticazione.
+Il nome di dominio della parte di autenticazione potrebbe essere errato, il dominio potrebbe essere irraggiungibile o potrebbe essersi verificato un errore nella relazione di fiducia.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoSuchUser" xml:space="preserve">
+    <value>L'utente specificato non ha un account.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordExpired" xml:space="preserve">
+    <value>La password è scaduta.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordMustChange" xml:space="preserve">
+    <value>La password deve essere modificata prima di accedere per la prima volta.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPolicyNTLMOnly" xml:space="preserve">
+    <value>La delega delle credenziali al server di destinazione non è consentita a meno che non sia stata raggiunta l'autenticazione reciproca.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardCardBlocked" xml:space="preserve">
+    <value>La smart card è bloccata.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardWrongPIN" xml:space="preserve">
+    <value>È stato inserito un PIN errato nella smart card.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimeoutOccurred" xml:space="preserve">
+    <value>Si è verificato il timeout.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimerError" xml:space="preserve">
+    <value>Errore timer interno.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_WinsockSendFailed" xml:space="preserve">
+    <value>Chiamata di invio Windows Sockets non riuscita.</value>
+  </data>
+  <data name="SpacesAreNotAllowed" xml:space="preserve">
+    <value>Gli spazi non sono ammessi!</value>
+  </data>
+  <data name="EnterValidDomain" xml:space="preserve">
+    <value>Inserisci un dominio valido (ad es. "esempio.com")!</value>
+  </data>
+  <data name="EnterValidUsername" xml:space="preserve">
+    <value>Inserisci un nome utente Windows valido (ad esempio "utente", "DOMINIO\utente" o "utente@dominio.com")!</value>
+  </data>
+  <data name="ConnectingDots" xml:space="preserve">
+    <value>Connessione in corso...</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tutto</value>
+  </data>
+  <data name="FilePath" xml:space="preserve">
+    <value>Percorso file</value>
+  </data>
+  <data name="OverrideDefaultSettings" xml:space="preserve">
+    <value>Sovrascrivi impostazioni predefinite</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinations" xml:space="preserve">
+    <value>Applica combinazioni di tasti di Windows</value>
+  </data>
+  <data name="CredentialSecuritySupportProvider" xml:space="preserve">
+    <value>Fornitore supporto per la sicurezza delle credenziali</value>
+  </data>
+  <data name="BackgroundJob" xml:space="preserve">
+    <value>Attività in background</value>
+  </data>
+  <data name="HelpMessage_BackgroundJob" xml:space="preserve">
+    <value>l'attività in background salverà impostazioni e profili ogni x minuti.
+
+Il valore 0 disabiliterà questa funzione.
+
+Le modifiche a questo valore avranno effetto dopo il riavvio dell'applicazione.</value>
+  </data>
+  <data name="RunBackgroundJobEveryXMinute" xml:space="preserve">
+    <value>Esegui le attività in background ogni x minuti</value>
+  </data>
+  <data name="StarForkProjectOnGitHub" xml:space="preserve">
+    <value>Star/fork del progetto su GitHub.</value>
+  </data>
+  <data name="CopyNoun" xml:space="preserve">
+    <value>Copia</value>
+  </data>
+  <data name="Official" xml:space="preserve">
+    <value>Ufficiale</value>
+  </data>
+  <data name="NetworkConnectionType" xml:space="preserve">
+    <value>Tipo di connessione di rete</value>
+  </data>
+  <data name="DesktopBackground" xml:space="preserve">
+    <value>Sfondo desktop</value>
+  </data>
+  <data name="DesktopComposition" xml:space="preserve">
+    <value>Composizione desktop</value>
+  </data>
+  <data name="Experience" xml:space="preserve">
+    <value>Esperienza</value>
+  </data>
+  <data name="FontSmoothing" xml:space="preserve">
+    <value>Ammorbidimento caratteri</value>
+  </data>
+  <data name="MenuAndWindowAnimation" xml:space="preserve">
+    <value>Animazione menu e finestre</value>
+  </data>
+  <data name="Performance" xml:space="preserve">
+    <value>Prestazioni</value>
+  </data>
+  <data name="PersistentBitmapCaching" xml:space="preserve">
+    <value>Memorizzazione cache bitmap persistente</value>
+  </data>
+  <data name="ReconnectIfTheConnectionIsDropped" xml:space="preserve">
+    <value>Riconnetti se la connessione viene interrotta</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandHigh" xml:space="preserve">
+    <value>Banda larga ad alta velocità (2 Mbps - 10 Mbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandLow" xml:space="preserve">
+    <value>Banda larga a bassa velocità (256 kbps - 2 Mbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_DetectAutomatically" xml:space="preserve">
+    <value>Rileva automaticamente qualità della connessione</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_LAN" xml:space="preserve">
+    <value>LAN (10 Mbps o superiore)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Modem" xml:space="preserve">
+    <value>Modem (56 kbps)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Satellite" xml:space="preserve">
+    <value>Satellite (2 Mbps - 16 Mbps con alta latenza)</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_WAN" xml:space="preserve">
+    <value>WAN (10 Mbps o superiore con alta latenza)</value>
+  </data>
+  <data name="ShowWindowContentsWhileDragging" xml:space="preserve">
+    <value>Visualizza contenuto della finestra durante il trascinamento</value>
+  </data>
+  <data name="VisualStyles" xml:space="preserve">
+    <value>Stili visivi</value>
+  </data>
+  <data name="ViewOnly" xml:space="preserve">
+    <value>Solo visualizzazione</value>
+  </data>
+  <data name="ViewOnlyDescription" xml:space="preserve">
+    <value>Nella sessione remota blocca input da tastiera e mouse</value>
+  </data>
+  <data name="RemoteAudio" xml:space="preserve">
+    <value>Audio remoto</value>
+  </data>
+  <data name="RemoteAudioPlayback" xml:space="preserve">
+    <value>Riproduzione audio remota</value>
+  </data>
+  <data name="RemoteAudioRecording" xml:space="preserve">
+    <value>Registrazione audio remota</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_DoNotRecord" xml:space="preserve">
+    <value>Non registrare</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_RecordFromThisComputer" xml:space="preserve">
+    <value>Registra in questo computer</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_DoNotPlay" xml:space="preserve">
+    <value>Non riprodurre</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnRemoteComputer" xml:space="preserve">
+    <value>Riproduci nel computer remoto</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnThisComputer" xml:space="preserve">
+    <value>Riproduci in questo computer</value>
+  </data>
+  <data name="WarningMessage_CouldNotResolveIPAddressForHostname" xml:space="preserve">
+    <value>Impossibile risolvere l'indirizzo IP per il nome host!</value>
+  </data>
+  <data name="CtrlAltDel" xml:space="preserve">
+    <value>Ctrl+Alt+Canc</value>
+  </data>
+  <data name="TaskManager" xml:space="preserve">
+    <value>Gestione attività (Ctrl+Maiusc+Esc)</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>Blocca (Win+L)</value>
+  </data>
+  <data name="ShowDesktop" xml:space="preserve">
+    <value>Visualizza desktop (Win+D)</value>
+  </data>
+  <data name="Explorer" xml:space="preserve">
+    <value>Explorer (Win+E)</value>
+  </data>
+  <data name="RunDialog" xml:space="preserve">
+    <value>Finestra Esegui (Win+R)</value>
+  </data>
+  <data name="KeyboardShortcuts" xml:space="preserve">
+    <value>Tasti rapidi</value>
+  </data>
+  <data name="AdjustScreen" xml:space="preserve">
+    <value>Regola schermo</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>Schermo intero</value>
+  </data>
+  <data name="CouldNotSendKeystroke" xml:space="preserve">
+    <value>Impossibile inviare la sequenza di tasti!</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>Scollega</value>
+  </data>
+  <data name="LocationCannotBeChangedInThePortableVersion" xml:space="preserve">
+    <value>Nella versione portatile il percorso non può essere modificato!</value>
+  </data>
+  <data name="IsEncrypted" xml:space="preserve">
+    <value>È criptato</value>
+  </data>
+  <data name="ExampleProfileFileName" xml:space="preserve">
+    <value>Personale 1</value>
+  </data>
+  <data name="AddProfileFile" xml:space="preserve">
+    <value>Aggiungi file profilo</value>
+  </data>
+  <data name="DisableEncryptionDots" xml:space="preserve">
+    <value>Disabilita criptazione...</value>
+  </data>
+  <data name="EditProfileFile" xml:space="preserve">
+    <value>Modifica file profilo</value>
+  </data>
+  <data name="EnableEncryptionDots" xml:space="preserve">
+    <value>Abilita criptazione...</value>
+  </data>
+  <data name="EncryptionDots" xml:space="preserve">
+    <value>Criptazione...</value>
+  </data>
+  <data name="ProfileNameAlreadyExists" xml:space="preserve">
+    <value>Esiste già un profilo con lo stesso nome!</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Rinomina</value>
+  </data>
+  <data name="DeleteProfileFile" xml:space="preserve">
+    <value>Elimina file profilo</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Guida</value>
+  </data>
+  <data name="HelpMessage_ParameterApplication" xml:space="preserve">
+    <value>Applicazione visualizzata all'avvio</value>
+  </data>
+  <data name="Parameter" xml:space="preserve">
+    <value>Parametro</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Valore</value>
+  </data>
+  <data name="Accent_Amber" xml:space="preserve">
+    <value>Ambra</value>
+  </data>
+  <data name="Accent_Black" xml:space="preserve">
+    <value>Nero</value>
+  </data>
+  <data name="Accent_Blue" xml:space="preserve">
+    <value>Blu</value>
+  </data>
+  <data name="Accent_Brown" xml:space="preserve">
+    <value>Marrone</value>
+  </data>
+  <data name="Accent_Cobalt" xml:space="preserve">
+    <value>Cobalto</value>
+  </data>
+  <data name="Accent_Crimson" xml:space="preserve">
+    <value>Cremisi</value>
+  </data>
+  <data name="Accent_Cyan" xml:space="preserve">
+    <value>Ciano</value>
+  </data>
+  <data name="Accent_Emerald" xml:space="preserve">
+    <value>Smeraldo</value>
+  </data>
+  <data name="Accent_Green" xml:space="preserve">
+    <value>Verde</value>
+  </data>
+  <data name="Accent_Indigo" xml:space="preserve">
+    <value>Indaco</value>
+  </data>
+  <data name="Accent_Lime" xml:space="preserve">
+    <value>Lime</value>
+  </data>
+  <data name="Accent_Magenta" xml:space="preserve">
+    <value>Magenta</value>
+  </data>
+  <data name="Accent_Mauve" xml:space="preserve">
+    <value>Malva</value>
+  </data>
+  <data name="Accent_Olive" xml:space="preserve">
+    <value>Oliva</value>
+  </data>
+  <data name="Accent_Orange" xml:space="preserve">
+    <value>Arancio</value>
+  </data>
+  <data name="Accent_Purple" xml:space="preserve">
+    <value>Viola</value>
+  </data>
+  <data name="Accent_Red" xml:space="preserve">
+    <value>Rosso</value>
+  </data>
+  <data name="Accent_Sienna" xml:space="preserve">
+    <value>Siena</value>
+  </data>
+  <data name="Accent_Taupe" xml:space="preserve">
+    <value>Talpa</value>
+  </data>
+  <data name="Accent_Teal" xml:space="preserve">
+    <value>Verde acqua</value>
+  </data>
+  <data name="Accent_Violet" xml:space="preserve">
+    <value>Violetto</value>
+  </data>
+  <data name="Accent_Yellow" xml:space="preserve">
+    <value>Giallo</value>
+  </data>
+  <data name="Accent_Steel" xml:space="preserve">
+    <value>Acciaio</value>
+  </data>
+  <data name="ProfileName_General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="SettingsGroup_Application" xml:space="preserve">
+    <value>Applicazioni</value>
+  </data>
+  <data name="SettingsGroup_General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="SettingsName_Autostart" xml:space="preserve">
+    <value>Avvio automatico</value>
+  </data>
+  <data name="SettingsName_General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoaded" xml:space="preserve">
+    <value>Impossibile caricare il file del profilo!</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoadedMessage" xml:space="preserve">
+    <value>Impossibile caricare il file del profilo, potrebbe essere danneggiato.
+Puoi provare a ripristinare il file da un backup o eliminarlo.
+
+Se ciò accade inaspettatamente o dopo un aggiornamento, segnala l'errore su GitHub.
+
+
+Messaggio di errore:
+"{0}"</value>
+  </data>
+  <data name="EditGroupDots" xml:space="preserve">
+    <value>Modifica gruppo...</value>
+  </data>
+  <data name="DecryptionError" xml:space="preserve">
+    <value>Errore decriptazione</value>
+  </data>
+  <data name="DecryptionErrorMessage" xml:space="preserve">
+    <value>Impossibile decriptare il file.
+Segnala questo problema su Github.</value>
+  </data>
+  <data name="EncryptionError" xml:space="preserve">
+    <value>Errore criptazione</value>
+  </data>
+  <data name="EncryptionErrorMessage" xml:space="preserve">
+    <value>Impossibile criptare il file.
+Segnala questo problema su Github.</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>Password attuale</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Nuova password</value>
+  </data>
+  <data name="ChangeMasterPassword" xml:space="preserve">
+    <value>Modifica password principale</value>
+  </data>
+  <data name="UnlockProfile" xml:space="preserve">
+    <value>Sblocca profilo</value>
+  </data>
+  <data name="UnlockTheProfileFileMessage" xml:space="preserve">
+    <value>Per usare i profili sblocca il file del profilo!</value>
+  </data>
+  <data name="Disclaimer" xml:space="preserve">
+    <value>Disconoscimento</value>
+  </data>
+  <data name="Library_AirspaceFixer_Description" xml:space="preserve">
+    <value>AirspacePanel risolve tutti i problemi di AirSpace con Winforms hostati su  WPF.</value>
+  </data>
+  <data name="Library_ControlzEx_Description" xml:space="preserve">
+    <value>Controlz condiviso per WPF e ... altro</value>
+  </data>
+  <data name="Library_Dragablz_Description" xml:space="preserve">
+    <value>Controllo struttura a schede trascinabile per WPF</value>
+  </data>
+  <data name="Library_MahAppsMetro_Description" xml:space="preserve">
+    <value>Un insieme di strumenti per la creazione di app WPF in stile Metro / Modern UI.</value>
+  </data>
+  <data name="Resource_Flag_Description" xml:space="preserve">
+    <value>Una collezione di bandiere delle nazioni in SVG</value>
+  </data>
+  <data name="License_ApacheLicense2dot0" xml:space="preserve">
+    <value>Licenza Apache 2.0</value>
+  </data>
+  <data name="License_MITLicense" xml:space="preserve">
+    <value>Licenza MIT</value>
+  </data>
+  <data name="Library_XamlBehaviorsWpf_Description" xml:space="preserve">
+    <value>Aggiungi facilmente interattività alle tue app usando XAML Behaviors per  WPF.</value>
+  </data>
+  <data name="WarningMessage_ProfileFileNotEncryptedStoringPasswords" xml:space="preserve">
+    <value>Il file del profilo attuale non è crittografato e le password verranno archiviate su disco non crittografate!
+
+Per archiviare le credenziali in modo sicuro abilita la crittografia del file del profilo in Impostazioni -&gt; Profilo .</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TotalLoginTimeLimitReached" xml:space="preserve">
+    <value>La sessione remota è terminata perché è stato raggiunto il limite di tempo di accesso totale.
+Questo limite è impostato dall'amministratore del server o dai criteri di rete.</value>
+  </data>
+  <data name="EnterValidHostname" xml:space="preserve">
+    <value>Inserisci un nome host valido!</value>
+  </data>
+  <data name="EnterValidHostnameAndPort" xml:space="preserve">
+    <value>Inserisci un nome host ed una porta validi!</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_UnableToReconnectToRemoteSession" xml:space="preserve">
+    <value>Impossibile ricollegarsi alla sessione remota.</value>
+  </data>
+  <data name="Groups" xml:space="preserve">
+    <value>Gruppi</value>
+  </data>
+  <data name="AddGroup" xml:space="preserve">
+    <value>Aggiungi gruppo</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>Elimina gruppo</value>
+  </data>
+  <data name="DeleteGroupMessage" xml:space="preserve">
+    <value>Verranno eliminati in modo permanente il gruppo selezionato e tutti i profili all'interno di questo gruppo.</value>
+  </data>
+  <data name="ErrorMessage_NameIsAlreadyUsed" xml:space="preserve">
+    <value>Questo nome è già in uso!</value>
+  </data>
+  <data name="DeleteProfiles" xml:space="preserve">
+    <value>Elimina profili</value>
+  </data>
+  <data name="DeleteProfilesMessage" xml:space="preserve">
+    <value>I profili selezionati verranno eliminati definitivamente.</value>
+  </data>
+  <data name="UseCustomThemes" xml:space="preserve">
+    <value>Usa temi personalizzati</value>
+  </data>
+  <data name="CustomThemes" xml:space="preserve">
+    <value>Temi personalizzati</value>
+  </data>
+  <data name="ResetSettingsQuestion" xml:space="preserve">
+    <value>Vuoi ripristinare le impostazioni?</value>
+  </data>
+  <data name="Library_log4net_Description" xml:space="preserve">
+    <value>log4net è uno strumento per creare un registro delle istruzioni di output del programmatore per una varietà di destinazioni di output.</value>
+  </data>
+  <data name="GroupNameCannotStartWithX" xml:space="preserve">
+    <value>Il nome gruppo non può iniziare con "{0}"!</value>
+  </data>
+  <data name="ResolveIPAddressForThisHost" xml:space="preserve">
+    <value>Risolvi l'indirizzo IP per questo host (è preferibile IPv4)</value>
+  </data>
+  <data name="EnterValidHostnameOrIPAddress" xml:space="preserve">
+    <value>Inserisci un nome host valido (ad es. "server-01" o "esempio.com") o un indirizzo IP valido (ad es. 192.168.178.1)!</value>
+  </data>
+  <data name="EnterMasterPasswordToUnlockProfile" xml:space="preserve">
+    <value>Per sbloccare il file del profilo inserisci la password principale:</value>
+  </data>
+  <data name="UnlockProfileFile" xml:space="preserve">
+    <value>Sblocca file profilo</value>
+  </data>
+  <data name="SettingsAreResetAndApplicationWillBeRestartedMessage" xml:space="preserve">
+    <value>Le impostazioni verranno ripristinate e l'applicazione successivamente verrà riavviata!</value>
+  </data>
+  <data name="SettingsHaveBeenReset" xml:space="preserve">
+    <value>Le impostazioni sono state ripristinate!</value>
+  </data>
+  <data name="CouldNotFindApplicationXXXMessage" xml:space="preserve">
+    <value>Impossibile trovare l'applicazione "{0}".
+Forse l'applicazione era nascosta nelle impostazioni?</value>
+  </data>
+  <data name="WarnMessage_MultipleInstances" xml:space="preserve">
+    <value>L'attivazione di questa impostazione non è consigliata.
+Più istanze dell'applicazione condividono le stesse impostazioni e file di profilo.
+L'ultima istanza da chiudere potrebbe sovrascrivere le modifiche apportate da altre istanze.</value>
+  </data>
+  <data name="BypassForLocalAddresses" xml:space="preserve">
+    <value>Bypass per indirizzi locali</value>
+  </data>
+  <data name="EnableGatewayServer" xml:space="preserve">
+    <value>Abilita server gateway</value>
+  </data>
+  <data name="LogonMethod" xml:space="preserve">
+    <value>Metodo accesso</value>
+  </data>
+  <data name="GatewayServer" xml:space="preserve">
+    <value>Server gateway</value>
+  </data>
+  <data name="ServerName" xml:space="preserve">
+    <value>Nome server</value>
+  </data>
+  <data name="ShareGatewayCredentialsWithRemoteComputer" xml:space="preserve">
+    <value>Condividi le credenziali del gateway con il computer remoto</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Any" xml:space="preserve">
+    <value>Consenti di selezionarlo più tardi</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Smartcard" xml:space="preserve">
+    <value>Smart card o Windows Hello for Business</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Userpass" xml:space="preserve">
+    <value>Richiedi password (NTLM)</value>
+  </data>
+  <data name="UseGatewayCredentials" xml:space="preserve">
+    <value>Usa credenziali gateway</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331661" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto è temporaneamente non disponibile.
+Prova a riconnetterti più tardi o contatta per assistenza l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331651" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto a causa di uno dei seguenti motivi:
+1) L'indirizzo del server gateway desktop remoto richiesto ed il nome del soggetto del certificato SSL del server non corrispondono.
+2) Il certificato è scaduto o revocato.
+3) L'autorità del certificato principale non considera attendibile il certificato. Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331653" xml:space="preserve">
+    <value>Questo computer non è in grado di verificare l'identità del gateway desktop remoto.
+Non è sicuro connettersi a server che non possono essere identificati.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331654" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché l'indirizzo del server gateway desktop remoto richiesto e il nome del soggetto del certificato non corrispondono.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331655" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il certificato del server gateway desktop remoto è scaduto o è stato revocato.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331657" xml:space="preserve">
+    <value>Si è verificato un errore durante l'invio dei dati al server gateway desktop remoto.
+Il server è temporaneamente non disponibile o una connessione di rete non è attiva.
+Riprova più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331658" xml:space="preserve">
+    <value>Si è verificato un errore durante la ricezione dei dati dal server gateway desktop remoto.
+Il server è temporaneamente non disponibile o una connessione di rete non è attiva.
+Riprova più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331660" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché l'indirizzo del server gateway desktop remoto non è raggiungibile o non è corretto.
+Inserisci un indirizzo valido del server gateway desktop remoto.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331663" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto sta esaurendo le risorse del server ed è temporaneamente non disponibile.
+Prova a riconnetterti più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331672" xml:space="preserve">
+    <value>Il server gateway desktop remoto ha terminato la connessione.
+Prova a riconnetterti più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331673" xml:space="preserve">
+    <value>L'amministratore del server gateway desktop remoto ha terminato la connessione.
+Prova a riconnetterti più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331675" xml:space="preserve">
+    <value>Il desktop remoto non può connettersi al computer remoto per uno di questi motivi:
+1) L'account utente non è elencato nell'elenco delle autorizzazioni del gateway desktop remoto
+2) Potresti aver specificato il computer remoto in formato NetBIOS (ad esempio, computer1) , ma il gateway desktop remoto prevede un nome di dominio completo o un formato di indirizzo IP (ad esempio, computer1.fabrikam.com o 157.60.0.1).
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331676" xml:space="preserve">
+    <value>Desktop remoto non può connettersi al computer remoto per uno di questi motivi:
+1) L'account utente non è autorizzato ad accedere al gateway RD
+2) Il computer non è autorizzato ad accedere al Gateway RD
+3) Stai usano un metodo di autenticazione non compatibile (ad esempio, il gateway desktop remoto potrebbe essere in attesa di una smart card ma hai fornito una password).
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331679" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché l'amministratore di rete ha limitato l'accesso a questo server gateway  desktop remoto.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331680" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server proxy web richiede l'autenticazione.
+Per consentire il traffico non autenticato ad un server gateway desktop remoto tramite il server proxy Web, contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331682" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto ha raggiunto il numero massimo di connessioni consentite.
+Prova a riconnetterti più tardi o contatta l'amministratore di rete per assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331683" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto non supporta la richiesta.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331684" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il client non supporta una delle funzionalità del gateway desktop remoto.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331685" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto e questo computer non sono compatibili.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331688" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché non è stato configurato un certificato  per l'uso nel server gateway desktop remoto.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331689" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto a cui stai tentando di connetterti non è autorizzato dall'amministratore del computer.
+Se sei l'amministratore, aggiungi nel computer il nome del server gateway desktop remoto all'elenco dei server gateway desktop remoto attendibili, quindi riprova a connetterti.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331690" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché questo  computer o dispositivo non soddisfa i requisiti di protezione accesso alla rete impostati dall'amministratore di rete, per uno dei seguenti motivi:
+1) Il nome del server gateway desktop remoto e il certificato della chiave pubblica del server il nome del soggetto non corrispondono.
+2) Il certificato è scaduto o è stato revocato.
+3) L'autorità del certificato principale non considera attendibile il certificato.
+4) L'estensione della chiave del certificato non supporta la crittografia.
+5) Il computer non è in grado di verificare l'elenco di revoca dei certificati.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331691" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché sono necessari un nome utente e una password per l'autenticazione al server gateway desktop remoto anziché le credenziali della smart card.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331692" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché sono necessarie per l'autenticazione al server gateway desktop remoto le credenziali della smart card invece di un nome utente e una password.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331700" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché è stato inviato un cookie non valido al server gateway desktop remoto.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331701" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il cookie è stato rifiutato dal server gateway desktop remoto.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331703" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il server gateway desktop remoto prevede un metodo di autenticazione diverso da quello usato.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331704" xml:space="preserve">
+    <value>La connessione al gateway desktop remoto è terminata perché l'autenticazione utente periodica non è riuscita.
+Prova a riconnetterti con un nome utente e una password corretti.
+Se la riconnessione non riesce, contatta l'amministratore di rete per ulteriore assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331705" xml:space="preserve">
+    <value>La connessione al gateway desktop remoto è terminata perché l'autorizzazione utente periodica non è riuscita.
+Prova a riconnetterti con un nome utente e una password corretti.
+Se la riconnessione non riesce, contattare l'amministratore di rete per ulteriore assistenza.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331707" xml:space="preserve">
+    <value>Questo computer non può connettersi al computer remoto perché il gateway desktop remoto ed il computer remoto non sono in grado di scambiare i criteri.
+Ciò potrebbe verificarsi a causa di uno dei seguenti motivi:
+1. Il computer remoto non è in grado di scambiare criteri con il gateway desktop remoto.
+2. La configurazione del computer remoto non consente una nuova connessione.
+3. La connessione tra gateway desktop remoto ed il computer remoto è terminata.
+Per assistenza contatta l'amministratore di rete.</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331713" xml:space="preserve">
+    <value>La connessione al gateway desktop remoto è terminata perché l'autorizzazione utente periodica non è riuscita.
+Questo computer o dispositivo non ha superato i requisiti NAP (Network Access Protection) impostati dall'amministratore di rete.
+Per assistenza contattare l'amministratore di rete.</value>
+  </data>
+  <data name="ErrorMessage_TabPageHasError" xml:space="preserve">
+    <value>Le impostazioni in questa pagina contengono errori. Correggili per poter salvare.</value>
+  </data>
+  <data name="ProfileGroup_General" xml:space="preserve">
+    <value>Generale</value>
+  </data>
+  <data name="ProfileGroup_Application" xml:space="preserve">
+    <value>Applicazione</value>
+  </data>
+  <data name="RunCommandDots" xml:space="preserve">
+    <value>Esegui comando...</value>
+  </data>
+  <data name="RunCommandDotsWithHotKey" xml:space="preserve">
+    <value>Esegui comando... (Ctrl+Maiusc+P)</value>
+  </data>
+  <data name="ProfileFiles" xml:space="preserve">
+    <value>File profili</value>
+  </data>
+  <data name="OpenSettingsDots" xml:space="preserve">
+    <value>Apri impostazioni...</value>
+  </data>
+  <data name="ExpandAndOpenSearchDots" xml:space="preserve">
+    <value>Espandi e apri ricerca...</value>
+  </data>
+  <data name="Library_GongSolutionsWpfDragDrop_Description" xml:space="preserve">
+    <value>Un framework drag'n'drop facile da usare per WPF.</value>
+  </data>
+  <data name="License_BDS3Clause" xml:space="preserve">
+    <value>BSD-3-Clause</value>
+  </data>
+  <data name="ExampleProfileDescription" xml:space="preserve">
+    <value>Server Ubuntu che esegue Docker con Nextcloud e Traefik...</value>
+  </data>
+  <data name="ExampleGroupDescription" xml:space="preserve">
+    <value>Server Linux in esecuzione in AWS...</value>
+  </data>
+  <data name="ExampleTag" xml:space="preserve">
+    <value>produzione</value>
+  </data>
+  <data name="AddTag" xml:space="preserve">
+    <value>Aggiungi etichetta</value>
+  </data>
+  <data name="ApplyFilter" xml:space="preserve">
+    <value>Applica filtro</value>
+  </data>
+  <data name="FilterProfilesDots" xml:space="preserve">
+    <value>Profili filtro...</value>
+  </data>
+  <data name="FilterByTags" xml:space="preserve">
+    <value>Filtra per etichetta</value>
+  </data>
+  <data name="NoTagsFound" xml:space="preserve">
+    <value>Nessuna etichetta trovata!</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>Corrispondenza</value>
+  </data>
+  <data name="Any" xml:space="preserve">
+    <value>Qualsiasi</value>
+  </data>
+  <data name="AddGroupDots" xml:space="preserve">
+    <value>Aggiungi gruppo...</value>
+  </data>
+  <data name="ExpandAll" xml:space="preserve">
+    <value>Espandi tutto</value>
+  </data>
+  <data name="CollapseAll" xml:space="preserve">
+    <value>Riduci tutto</value>
+  </data>
+  <data name="HelpMessage_UseCustomThemes" xml:space="preserve">
+    <value>Per personalizzare l'aspetto dell'applicazione usa i temi personalizzati . È possibile modificare o aggiungere temi nella cartella "Cartella programmi &gt; Temi". Per maggiori dettagli fai riferimento alla documentazione.</value>
+  </data>
+  <data name="AdminConsoleSession" xml:space="preserve">
+    <value>Sessione amministrazione (console).</value>
+  </data>
+  <data name="DeleteProfileFileXMessage" xml:space="preserve">
+    <value>Il file profilo "{0}" verrà aggiunto permanentemente.</value>
+  </data>
+  <data name="EnableEncryptionQuestion" xml:space="preserve">
+    <value>Vuoi abilitare la crittografia?</value>
+  </data>
+  <data name="EnableEncryptionForProfileFileMessage" xml:space="preserve">
+    <value>Vuoi abilitare la crittografia dei file del profilo per proteggere i dati sensibili come host, indirizzi IP, URL e credenziali archiviate?
+
+Puoi abilitare/disabilitare la crittografia in qualsiasi momento facendo clic con il pulsante destro del mouse sul file del profilo e gestire le impostazioni di crittografia.
+Se selezioni 'Annulla', il file del profilo non verrà crittografato.</value>
+  </data>
+  <data name="RestartRequiredMessage" xml:space="preserve">
+    <value>Per applicare modifiche come le impostazioni della lingua è necessario un riavvio dell'applicazione.</value>
+  </data>
+  <data name="MaximumNumberOfBackups" xml:space="preserve">
+    <value>Numero massimo di backup</value>
+  </data>
+  <data name="CreateDailyBackup" xml:space="preserve">
+    <value>Crea backup giornaliero</value>
+  </data>
+  <data name="HelpMessage_MaximumNumberOfBackups" xml:space="preserve">
+    <value>Numero di backup conservati prima che quello più vecchio venga eliminato.</value>
+  </data>
+  <data name="SettingManagedByAdministrator" xml:space="preserve">
+    <value>Questa impostazione è gestita dall'amministratore.</value>
+  </data>
+  <data name="RestoreDefaultLocation" xml:space="preserve">
+    <value>Ripristina percorso predefinito</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>Ripristina</value>
+  </data>
+  <data name="RestoreDefaultLocationQuestion" xml:space="preserve">
+    <value>Vuoi ripristinare il percorso predefinito?</value>
+  </data>
+  <data name="RestoreDefaultSettingsLocationMessage" xml:space="preserve">
+    <value>Il percorso predefinito delle impostazioni verrà ripristinato e successivamente l'applicazione viene riavviata.
+
+Per migrare le impostazioni precedenti, se necessario, è possibile copiare il file "settings.json" da "{0}" a "{1}". A questo scopo è necessario prima chiudere l'applicazione per evitare che le impostazioni vengano sovrascritte.</value>
+  </data>
+  <data name="ChangeLocationQuestion" xml:space="preserve">
+    <value>Vuoi modificare il percorso?</value>
+  </data>
+  <data name="ChangeSettingsLocationMessage" xml:space="preserve">
+    <value>Il percorso delle impostazioni verrà modificato e successivamente l'applicazione verrà riavviata.
+
+Per migrare le impostazioni precedenti, se necessario, è possibile copiare il file "settings.json" da "{0}" a "{1}". A questo scopo è necessario prima chiudere l'applicazione per evitare che le impostazioni vengano sovrascritte.</value>
+  </data>
+  <data name="EnterValidFolderPath" xml:space="preserve">
+    <value>Inserisci un percorso valido!</value>
+  </data>
+  <data name="ChangeProfilesLocationMessage" xml:space="preserve">
+    <value>Il percorso dei profili verrà modificato e successivamente l'applicazione verrà riavviata.
+
+Per migrare le impostazioni precedenti, se necessario, è possibile copiare il file "settings.json" da "{0}" a "{1}". A questo scopo è necessario prima chiudere l'applicazione per evitare che le impostazioni vengano sovrascritte.</value>
+  </data>
+  <data name="RestoreDefaultProfilesLocationMessage" xml:space="preserve">
+    <value>Il percorso predefinito dei profili verrà ripristinato e successivamente l'applicazione verrrà riavviata.
+
+er migrare le impostazioni precedenti, se necessario, è possibile copiare il file "settings.json" da "{0}" a "{1}". A questo scopo è necessario prima chiudere l'applicazione per evitare che le impostazioni vengano sovrascritte.</value>
+  </data>
+  <data name="ActiveDirectorySearchBase" xml:space="preserve">
+    <value>Base ricerca (DN)</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilter" xml:space="preserve">
+    <value>Filtro LDAP aggiuntivo</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilterInvalid" xml:space="preserve">
+    <value>Il filtro deve essere un'espressione LDAP valida che inizia con "(" e termina con ")".</value>
+  </data>
+  <data name="ActiveDirectorySearchBaseInvalid" xml:space="preserve">
+    <value>La base ricerca deve essere un nome distinto LDAP valido (ad esempio DC=esempio,DC=com).</value>
+  </data>
+  <data name="ActiveDirectory_ImportDescription" xml:space="preserve">
+    <value>Importato da Active Directory su {0}</value>
+  </data>
+  <data name="ActiveDirectoryNoComputersFound" xml:space="preserve">
+    <value>Nessun computer trovato per la base ricerca e il filtro specificati.</value>
+  </data>
+  <data name="SearchingActiveDirectoryDots" xml:space="preserve">
+    <value>Ricerca in Active Directory...</value>
+  </data>
+  <data name="ActiveDirectoryNonDomainHint" xml:space="preserve">
+    <value>Se il computer non fa parte del dominio, specifica il controller del dominio (nome host o IP) e usa credenziali personalizzate.</value>
+  </data>
+  <data name="LdapServer" xml:space="preserve">
+    <value>Server (facoltativo)</value>
+  </data>
+  <data name="LdapPort" xml:space="preserve">
+    <value>Porta (facoltativa)</value>
+  </data>
+  <data name="UseSsl" xml:space="preserve">
+    <value>Usa SSL (LDAPS)</value>
+  </data>
+  <data name="UseCurrentWindowsCredentials" xml:space="preserve">
+    <value>Usa credenziali Windows attuali</value>
+  </data>
+  <data name="UseTheseCredentials" xml:space="preserve">
+    <value>Usa queste credenziali</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Seleziona tutto</value>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>Deseleziona tutto</value>
+  </data>
+  <data name="SkipAlreadyImported" xml:space="preserve">
+    <value>Salta già importati</value>
+  </data>
+  <data name="ImportResultsHeader" xml:space="preserve">
+    <value>{0} · {1} risultati</value>
+  </data>
+  <data name="ProfileImportSummary" xml:space="preserve">
+    <value>{0} profili importati.
+{1} voci duplicate ignorate.
+{2} senza che un host venga saltato.</value>
+  </data>
+  <data name="ImportProfiles_Source_ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="ImportProfiles_Source_Csv" xml:space="preserve">
+    <value>File CSV</value>
+  </data>
+  <data name="ImportProfiles_Method_Csv" xml:space="preserve">
+    <value>File CSV</value>
+  </data>
+  <data name="ImportProfilesFromCsvFile" xml:space="preserve">
+    <value>Importa profili da file CSV</value>
+  </data>
+  <data name="Csv_ImportDescription" xml:space="preserve">
+    <value>Importato dal file CSV in {0}</value>
+  </data>
+  <data name="CsvNoEntriesFound" xml:space="preserve">
+    <value>Nessuna voce trovata nel file CSV.</value>
+  </data>
+  <data name="CsvImportFormatHint" xml:space="preserve">
+    <value>Formato CSV - un profilo per riga:</value>
+  </data>
+  <data name="CsvImportFormatNote" xml:space="preserve">
+    <value>Vengono rilevati automaticamente la riga di intestazione e il delimitatore (punto e virgola, virgola o tabulazione). La colonna della descrizione è facoltativa. Le voci senza host non possono essere importate.</value>
+  </data>
+  <data name="ImportResults" xml:space="preserve">
+    <value>Risultati importazione</value>
+  </data>
+  <data name="ImportProfiles_StatusNew" xml:space="preserve">
+    <value>Nuovo</value>
+  </data>
+  <data name="ImportProfiles_StatusImported" xml:space="preserve">
+    <value>Importati</value>
+  </data>
+  <data name="ImportProfiles_StatusNoHost" xml:space="preserve">
+    <value>Nessun host</value>
+  </data>
+  <data name="ExcludeDisabledAccounts" xml:space="preserve">
+    <value>Escludi account disabilitati</value>
+  </data>
+  <data name="ImportComputersFromActiveDirectory" xml:space="preserve">
+    <value>Importa computer da Active Directory</value>
+  </data>
+  <data name="ImportProfiles" xml:space="preserve">
+    <value>Importa profili</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Sorgente</value>
+  </data>
+  <data name="ImportProfiles_Method_ActiveDirectory" xml:space="preserve">
+    <value>Active Directory</value>
+  </data>
+  <data name="ExistingOrNewGroupDots" xml:space="preserve">
+    <value>Nome gruppo esistente o nuovo</value>
+  </data>
+  <data name="ImportProfilesDots" xml:space="preserve">
+    <value>Importa profili...</value>
+  </data>
+  <data name="ProfileXNotFound" xml:space="preserve">
+    <value>Profilo '{0}' non trovato!</value>
+  </data>
+  <data name="SeveralProfilesAreNamedXSelectOne" xml:space="preserve">
+    <value>Differenti profili hanno il nome '{0}', selezionane uno!</value>
+  </data>
+  <data name="EnterACommand" xml:space="preserve">
+    <value>Inserisci un comando!</value>
+  </data>
+  <data name="UnknownCommandX" xml:space="preserve">
+    <value>Comando '{0}' sconosciuto!</value>
+  </data>
+  <data name="EnterTheNameOfAProfileAfterAt" xml:space="preserve">
+    <value>Inserisci il nome di un  profilo dopo '@'!</value>
+  </data>
+  <data name="UnknownArgumentX" xml:space="preserve">
+    <value>Argomento '{0}' sconosciuto!</value>
+  </data>
+  <data name="RunCommand" xml:space="preserve">
+    <value>Esegui comando</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>Recente</value>
+  </data>
+  <data name="BringWindowToForegroundAndOpenRunCommand" xml:space="preserve">
+    <value>Porta la finestra in primo piano e apri il comando esegui</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Comandi</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Appunti</value>
+  </data>
+  <data name="Examples" xml:space="preserve">
+    <value>Esempi</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Seleziona</value>
+  </data>
+  <data name="Complete" xml:space="preserve">
+    <value>Completo</value>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>Esegui</value>
+  </data>
+  <data name="RunAndKeepOpen" xml:space="preserve">
+    <value>Esegui e mantieni aperto</value>
+  </data>
+  <data name="FillInWithoutStarting" xml:space="preserve">
+    <value>Compila senza avviare</value>
+  </data>
+  <data name="RemoveFromHistory" xml:space="preserve">
+    <value>Rimuovi dfalla cronologia</value>
+  </data>
+  <data name="SuggestTheClipboardAsTarget" xml:space="preserve">
+    <value>Suggerisci come destinazione il contenuto degli appunti (ad esempio un indirizzo IP)</value>
+  </data>
+  <data name="ShowKeyHints" xml:space="preserve">
+    <value>Visualizza suggerimenti chiave</value>
+  </data>
+  <data name="CtrlShiftP" xml:space="preserve">
+    <value>Ctrl+Maiusc+P</value>
+  </data>
+  <data name="CtrlEnter" xml:space="preserve">
+    <value>Ctrl+Invio</value>
+  </data>
+  <data name="ShiftEnter" xml:space="preserve">
+    <value>Maiusc+Invio</value>
+  </data>
+  <data name="ShiftDel" xml:space="preserve">
+    <value>Maiusc+Canc</value>
+  </data>
+  <data name="KeyEnter" xml:space="preserve">
+    <value>Invio</value>
+  </data>
+  <data name="KeyTab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="KeyEsc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Tabs" xml:space="preserve">
+    <value>Schede</value>
+  </data>
+  <data name="DynamicTabWidth" xml:space="preserve">
+    <value>Larghezza scheda dinamica</value>
+  </data>
+  <data name="MaximumTabWidth" xml:space="preserve">
+    <value>Larghezza massima tabulazione</value>
+  </data>
+  <data name="Animations" xml:space="preserve">
+    <value>Animazioni</value>
+  </data>
+  <data name="AnimationMode_System" xml:space="preserve">
+    <value>Sistema (impostazione di Windows)</value>
+  </data>
+  <data name="AnimationMode_On" xml:space="preserve">
+    <value>ON</value>
+  </data>
+  <data name="AnimationMode_Off" xml:space="preserve">
+    <value>OFF</value>
+  </data>
+  <data name="HelpMessage_Animations" xml:space="preserve">
+    <value>Animazioni dell'applicazione, ad esempio quando una finestra di dialogo viene aperta o chiusa. 'Sistema' segue l'impostazione di Windows 'Effetti animazione' ('Impostazioni' &gt; 'Accessibilità' &gt; 'Effetti visivi'), che viene spesso disattivata nei server terminal e nelle sessioni remote.</value>
+  </data>
+  <data name="AccentGlow" xml:space="preserve">
+    <value>Bagliore accento</value>
+  </data>
+  <data name="HelpMessage_AccentGlow" xml:space="preserve">
+    <value>Bagliore colore accento nell'angolo in alto a sinistra delle finestre (sfondo della finestra, barra titolo e navigazione), più debole mentre la finestra non è  attiva.</value>
+  </data>
+  <data name="Theme_Black" xml:space="preserve">
+    <value>Nero</value>
+  </data>
+  <data name="Theme_Midnight" xml:space="preserve">
+    <value>Mezzanotte</value>
+  </data>
+  <data name="Theme_Steel" xml:space="preserve">
+    <value>Acciaio</value>
+  </data>
+  <data name="Theme_Indigo" xml:space="preserve">
+    <value>Indaco</value>
+  </data>
+  <data name="Accent_Sky" xml:space="preserve">
+    <value>Cielo</value>
+  </data>
+  <data name="Accent_Ocean" xml:space="preserve">
+    <value>Oceano</value>
+  </data>
+  <data name="Accent_Mint" xml:space="preserve">
+    <value>Menta</value>
+  </data>
+  <data name="Accent_Rose" xml:space="preserve">
+    <value>Rosa</value>
+  </data>
+  <data name="Accent_Coral" xml:space="preserve">
+    <value>Corallo</value>
+  </data>
+  <data name="Accent_Gold" xml:space="preserve">
+    <value>Oro</value>
+  </data>
+  <data name="Accent_Lavender" xml:space="preserve">
+    <value>Lavanda</value>
+  </data>
+  <data name="Accent_Slate" xml:space="preserve">
+    <value>Ardesia</value>
+  </data>
+  <data name="Theme_Mist" xml:space="preserve">
+    <value>Nebbia</value>
+  </data>
+  <data name="Theme_Soft" xml:space="preserve">
+    <value>Morbido</value>
+  </data>
+  <data name="Theme_Paper" xml:space="preserve">
+    <value>Carta</value>
+  </data>
+  <data name="Accent_Graphite" xml:space="preserve">
+    <value>Grafite</value>
+  </data>
+  <data name="AccentGlowIntensity_Off" xml:space="preserve">
+    <value>OFF</value>
+  </data>
+  <data name="AccentGlowIntensity_Subtle" xml:space="preserve">
+    <value>Sottile</value>
+  </data>
+  <data name="AccentGlowIntensity_Medium" xml:space="preserve">
+    <value>Medio</value>
+  </data>
+  <data name="AccentGlowIntensity_Strong" xml:space="preserve">
+    <value>Spesso</value>
+  </data>
+  <data name="Library_Lucide_Description" xml:space="preserve">
+    <value>Icone belle e coerenti</value>
+  </data>
+  <data name="License_ISCLicense" xml:space="preserve">
+    <value>Licenza ISC</value>
+  </data>
+  <data name="Transparency" xml:space="preserve">
+    <value>Transparency</value>
+  </data>
+  <data name="EnableTransparency" xml:space="preserve">
+    <value>Enable transparency</value>
+  </data>
+  <data name="HelpMessage_Transparency" xml:space="preserve">
+    <value>Makes the main window, the windows of dragged-out tabs, the status window and the notifications transparent, so you can see what is behind them.</value>
+  </data>
+  <data name="ApplicationName_RemoteDesktop" xml:space="preserve">
+    <value>Desktop remoto</value>
+  </data>
+  <data name="SettingsName_Appearance" xml:space="preserve">
+    <value>Apparenza</value>
+  </data>
+  <data name="SettingsName_HotKeys" xml:space="preserve">
+    <value>Tasti rapidi</value>
+  </data>
+  <data name="SettingsName_Language" xml:space="preserve">
+    <value>Lingua</value>
+  </data>
+  <data name="SettingsName_Profiles" xml:space="preserve">
+    <value>Profili</value>
+  </data>
+  <data name="SettingsName_Settings" xml:space="preserve">
+    <value>Impostazioni</value>
+  </data>
+  <data name="SettingsName_Window" xml:space="preserve">
+    <value>Finestre</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnTheRemoteComputer" xml:space="preserve">
+    <value>Nel computer remoto</value>
+  </data>
+  <data name="CheckForPreReleases" xml:space="preserve">
+    <value>Controlla disponibilità pre-release</value>
+  </data>
+  <data name="CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>Controllo aggiornamenti all'avvio</value>
+  </data>
+  <data name="ReportIssueOrCreateFeatureRequest" xml:space="preserve">
+    <value>Segnala un problema o crea una richiesta di funzionalità.</value>
+  </data>
+  <data name="SettingsName_Update" xml:space="preserve">
+    <value>Aggiorna</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Aggiorna</value>
+  </data>
+  <data name="UpdateAvailableVersion" xml:space="preserve">
+    <value>Disponibile versione {0}!</value>
+  </data>
+  <data name="UpdateCheck" xml:space="preserve">
+    <value>Controlla aggiornamenti</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>Impossibile connettersi a "api.github.com".
+Controlla la connessione di rete!</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>Nessun aggiornamento disponibile!</value>
+  </data>
+  <data name="UpdateDownload" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="HelpMessage_CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>Quando parte, il programma verifica in background se sono disponibili nuove versioni su GitHub.
+
+URL: https://api.github.com/</value>
+  </data>
+</root>

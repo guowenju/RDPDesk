@@ -1,0 +1,38 @@
+<!-- RDPDesk installer options; GPL v3. Uses the standard WixUI dialog dimensions and resources. -->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+    <Fragment>
+        <UI Id="ShortcutOptionsUI">
+            <!-- Run after WixUI's path validation/SetTargetPath and override its default next dialog. -->
+            <Publish Dialog="InstallDirDlg" Control="Next" Event="NewDialog" Value="ShortcutOptionsDlg"
+                     Order="5" Condition="NOT Installed" />
+            <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="ShortcutOptionsDlg"
+                     Order="3" Condition="NOT Installed" />
+            <Dialog Id="ShortcutOptionsDlg" Width="370" Height="270" Title="[ProductName] Setup">
+                <Control Id="Next" Type="PushButton" X="236" Y="243" Width="56" Height="17"
+                         Default="yes" Text="!(loc.WixUINext)">
+                    <!-- Feature selection is recorded by MSI, so repair respects an omitted shortcut. -->
+                    <Publish Event="AddLocal" Value="DesktopShortcut" Order="1" Condition="CREATE_DESKTOP_SHORTCUT = &quot;1&quot;" />
+                    <Publish Event="Remove" Value="DesktopShortcut" Order="2" Condition="CREATE_DESKTOP_SHORTCUT &lt;&gt; &quot;1&quot;" />
+                    <Publish Event="NewDialog" Value="VerifyReadyDlg" Order="3" />
+                </Control>
+                <Control Id="Back" Type="PushButton" X="180" Y="243" Width="56" Height="17" Text="!(loc.WixUIBack)">
+                    <Publish Event="NewDialog" Value="InstallDirDlg" />
+                </Control>
+                <Control Id="Cancel" Type="PushButton" X="304" Y="243" Width="56" Height="17"
+                         Cancel="yes" Text="!(loc.WixUICancel)">
+                    <Publish Event="SpawnDialog" Value="CancelDlg" />
+                </Control>
+                <Control Id="Title" Type="Text" X="15" Y="6" Width="280" Height="15"
+                         Transparent="yes" NoPrefix="yes" Text="{\WixUI_Font_Title}Shortcut options" />
+                <Control Id="Description" Type="Text" X="25" Y="23" Width="280" Height="15"
+                         Transparent="yes" NoPrefix="yes" Text="Choose how to access RDPDesk." />
+                <Control Id="BannerBitmap" Type="Bitmap" X="0" Y="0" Width="370" Height="44"
+                         TabSkip="no" Text="!(loc.InstallDirDlgBannerBitmap)" />
+                <Control Id="BannerLine" Type="Line" X="0" Y="44" Width="373" Height="0" />
+                <Control Id="BottomLine" Type="Line" X="0" Y="234" Width="373" Height="0" />
+                <Control Id="DesktopShortcutCheckBox" Type="CheckBox" X="20" Y="70" Width="320" Height="18"
+                         Property="CREATE_DESKTOP_SHORTCUT" CheckBoxValue="1" Text="Create a desktop shortcut" />
+            </Dialog>
+        </UI>
+    </Fragment>
+</Wix>

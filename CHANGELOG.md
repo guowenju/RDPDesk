@@ -1,0 +1,10 @@
+# 更新日志
+
+## 2026.12.4.0
+
+- 首个正式版本，提供 Windows x64 和 ARM64 的 RDP 远程桌面工作区。
+- 支持多标签会话、主机与分组管理、配置继承和凭据加密。
+- 支持网关、显示、音频、剪贴板及设备重定向配置。
+- 提供主题、多语言、运行命令和 GitHub Releases 更新检查。
+- 提供 Archive ZIP、Portable ZIP、MSI 及 SHA256 校验文件，MSI 可选择创建桌面快捷方式。
+- Archive/MSI 使用用户目录下的 `.vust\RDPDesk` 保存设置与设备配置；Portable 使用程序旁目录，本地偏好和日志使用 LocalAppData。

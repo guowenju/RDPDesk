@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:mah="http://metro.mahapps.com/winfx/xaml/controls">
+    <!-- Card: a group of values on its own inside a box (e.g. Dashboard widget): rounded border, no own background
+         (a tint would look like the frame of the window behind the box) -->
+
+    <Style x:Key="ViewBox" TargetType="{x:Type mah:ClipBorder}">
+        <Setter Property="Background" Value="{DynamicResource MahApps.Brushes.ThemeBackground}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Brushes.Surface.Border}" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="CornerRadius" Value="{StaticResource CornerRadius.Card}" />
+    </Style>
+</ResourceDictionary>

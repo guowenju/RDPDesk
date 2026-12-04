@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: RDPDesk source and documentation
+    url: https://github.com/guowenju/RDPDesk
+    about: Source code and documentation for this fork.

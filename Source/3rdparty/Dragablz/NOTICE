@@ -1,0 +1,13 @@
+Dragablz
+
+Copyright (c) James Willock, Mulholland Software and Contributors.
+Original source: https://github.com/ButchersBoy/Dragablz (e493913, 2022-09-09).
+Modified upstream source: https://github.com/BornToBeRoot/Dragablz (5415e71, 2026-11-14).
+
+RDPDesk distributes this modified library for its WPF session tabs. The source
+contains changes to tab dragging, merging, content lifetime, layout, styles and
+.NET/WPF integration. RDPDesk also removes an unused drop-target field.
+Modification notice recorded for RDPDesk on 2026-12-04.
+
+The original MIT copyright, permission and warranty notice is retained in LICENSE
+and distributed with RDPDesk in Licenses/Dragablz.txt.

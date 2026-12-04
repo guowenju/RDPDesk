@@ -1,0 +1,1772 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="About" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="Accent" xml:space="preserve">
+    <value>强调</value>
+  </data>
+  <data name="AddProfile" xml:space="preserve">
+    <value>新增配置文件</value>
+  </data>
+  <data name="Authentication" xml:space="preserve">
+    <value>认证</value>
+  </data>
+  <data name="Autostart" xml:space="preserve">
+    <value>自动开始</value>
+  </data>
+  <data name="CommandLineArguments" xml:space="preserve">
+    <value>命令行参数</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>连接</value>
+  </data>
+  <data name="ConnectAs" xml:space="preserve">
+    <value>连接方式</value>
+  </data>
+  <data name="CopyProfile" xml:space="preserve">
+    <value>复制配置文件</value>
+  </data>
+  <data name="DeleteProfile" xml:space="preserve">
+    <value>删除配置文件</value>
+  </data>
+  <data name="Disconnected" xml:space="preserve">
+    <value>已断开</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="EditGroup" xml:space="preserve">
+    <value>编辑组</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>编辑配置文件</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>全局</value>
+  </data>
+  <data name="History" xml:space="preserve">
+    <value>历史</value>
+  </data>
+  <data name="HotKeys" xml:space="preserve">
+    <value>热键</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="Keyboard" xml:space="preserve">
+    <value>键盘</value>
+  </data>
+  <data name="Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="Libraries" xml:space="preserve">
+    <value>内容库</value>
+  </data>
+  <data name="License" xml:space="preserve">
+    <value>许可证</value>
+  </data>
+  <data name="LocalDevicesAndResources" xml:space="preserve">
+    <value>本地设备和资源</value>
+  </data>
+  <data name="Location" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="MasterPassword" xml:space="preserve">
+    <value>主密码</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="Options" xml:space="preserve">
+    <value>选项</value>
+  </data>
+  <data name="Port" xml:space="preserve">
+    <value>端口</value>
+  </data>
+  <data name="Profiles" xml:space="preserve">
+    <value>配置文件</value>
+  </data>
+  <data name="RemoteDesktop" xml:space="preserve">
+    <value>远程桌面</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="Resources" xml:space="preserve">
+    <value>资源</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>搜索</value>
+  </data>
+  <data name="SetMasterPassword" xml:space="preserve">
+    <value>设置主密码</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状态</value>
+  </data>
+  <data name="Theme" xml:space="preserve">
+    <value>主题</value>
+  </data>
+  <data name="Tray" xml:space="preserve">
+    <value>托盘</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="WrongPassword" xml:space="preserve">
+    <value>密码错误！</value>
+  </data>
+  <data name="AlwaysShowIconInTray" xml:space="preserve">
+    <value>总是在托盘显示图标</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="PlusXMore" xml:space="preserve">
+    <value>(+ {0}更多)</value>
+  </data>
+  <data name="MinimizeInsteadOfTerminating" xml:space="preserve">
+    <value>最小化主窗口而不是终止应用程序</value>
+  </data>
+  <data name="MinimizeToTrayInsteadOfTaskbar" xml:space="preserve">
+    <value>最小化到任务栏托盘</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名称</value>
+  </data>
+  <data name="RestartRequired" xml:space="preserve">
+    <value>需要重新启动</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>显示</value>
+  </data>
+  <data name="StartMinimizedInTray" xml:space="preserve">
+    <value>启动后最小化到托盘</value>
+  </data>
+  <data name="StartWithWindows" xml:space="preserve">
+    <value>开始菜单（当前用户）</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddProfileDots" xml:space="preserve">
+    <value>新增配置文件...</value>
+  </data>
+  <data name="AdjustScreenAutomatically" xml:space="preserve">
+    <value>自动调整屏幕</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinationsLikeAltTab" xml:space="preserve">
+    <value>应用 Windows 键组合键（例如ALT + TAB）：</value>
+  </data>
+  <data name="AuthenticationLevel" xml:space="preserve">
+    <value>验证级别</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="Backup" xml:space="preserve">
+    <value>备份</value>
+  </data>
+  <data name="CapsLockIsEnabled" xml:space="preserve">
+    <value>大写锁定已启用！</value>
+  </data>
+  <data name="ClearFilter" xml:space="preserve">
+    <value>清除筛选</value>
+  </data>
+  <data name="ColorDepthBit" xml:space="preserve">
+    <value>颜色深度（位）</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>社区</value>
+  </data>
+  <data name="ConfirmClose" xml:space="preserve">
+    <value>确认关闭...</value>
+  </data>
+  <data name="ConfirmCloseMessage" xml:space="preserve">
+    <value>您确定要关闭该应用吗？</value>
+  </data>
+  <data name="ConnectExternal" xml:space="preserve">
+    <value>连接外部</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="CopyAsDots" xml:space="preserve">
+    <value>复制为...</value>
+  </data>
+  <data name="ProfileEncryptionDisclaimer" xml:space="preserve">
+    <value>配置文件在磁盘上使用 AES 加密，密钥大小为 256 位，块大小为 128 位，采用 CBC 模式。加密密钥使用 Rfc2898DeriveBytes (PBKDF2) 从主密码中提取，迭代次数为 1,000,000 次。运行时，一旦加载配置文件，密码就会以 SecureString 的形式存储。对于某些函数，密码必须转换为普通字符串，并在内存中保持未加密状态，直到垃圾回收器将其清理干净。
+
+启用加密前，请先备份一份配置文件！</value>
+  </data>
+  <data name="CustomScreenSize" xml:space="preserve">
+    <value>自定义屏幕大小...</value>
+  </data>
+  <data name="Default" xml:space="preserve">
+    <value>默认</value>
+  </data>
+  <data name="DeleteProfileMessage" xml:space="preserve">
+    <value>所选配置文件将被永久删除。</value>
+  </data>
+  <data name="Domain" xml:space="preserve">
+    <value>域名</value>
+  </data>
+  <data name="EditDots" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="EnableCredentialSecuritySupportProvider" xml:space="preserve">
+    <value>启用凭据安全支持提供程序</value>
+  </data>
+  <data name="FixedScreenSize" xml:space="preserve">
+    <value>固定屏幕大小：</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="Height" xml:space="preserve">
+    <value>高度</value>
+  </data>
+  <data name="Host" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="Hosts" xml:space="preserve">
+    <value>主机</value>
+  </data>
+  <data name="InheritHostFromGeneral" xml:space="preserve">
+    <value>从常规继承主机</value>
+  </data>
+  <data name="MultipleInstances" xml:space="preserve">
+    <value>多实例</value>
+  </data>
+  <data name="NewConnectionDots" xml:space="preserve">
+    <value>创建新连接</value>
+  </data>
+  <data name="NoProfilesFoundCreateOne" xml:space="preserve">
+    <value>当前没有任何配置！
+创建一个...</value>
+  </data>
+  <data name="NothingFound" xml:space="preserve">
+    <value>未找到！</value>
+  </data>
+  <data name="NumberOfStoredEntries" xml:space="preserve">
+    <value>存储的条目数</value>
+  </data>
+  <data name="OnlyCsvFilesAllowed" xml:space="preserve">
+    <value>仅允许上传 CSV 文件！</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnThisComputer" xml:space="preserve">
+    <value>在本地计算机上</value>
+  </data>
+  <data name="OpenLicense" xml:space="preserve">
+    <value>打开许可证</value>
+  </data>
+  <data name="OpenProject" xml:space="preserve">
+    <value>打开项目</value>
+  </data>
+  <data name="OpenWebsite" xml:space="preserve">
+    <value>打开网站</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>密码</value>
+  </data>
+  <data name="PasswordsDoNotMatch" xml:space="preserve">
+    <value>密码不正确！</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>配置文件</value>
+  </data>
+  <data name="RedirectClipboard" xml:space="preserve">
+    <value>重定向剪贴板</value>
+  </data>
+  <data name="RedirectDevices" xml:space="preserve">
+    <value>重定向设备</value>
+  </data>
+  <data name="RedirectDrives" xml:space="preserve">
+    <value>重定向驱动器</value>
+  </data>
+  <data name="RedirectPorts" xml:space="preserve">
+    <value>重定向端口</value>
+  </data>
+  <data name="RedirectPrinters" xml:space="preserve">
+    <value>重定向打印机</value>
+  </data>
+  <data name="RedirectSmartcards" xml:space="preserve">
+    <value>重定向智能卡</value>
+  </data>
+  <data name="Repeat" xml:space="preserve">
+    <value>重复</value>
+  </data>
+  <data name="SearchedApplicationNotFound" xml:space="preserve">
+    <value>未找到搜索的应用程序！</value>
+  </data>
+  <data name="SearchedLanguageNotFound" xml:space="preserve">
+    <value>未找到搜索的语言！</value>
+  </data>
+  <data name="SearchedSettingNotFound" xml:space="preserve">
+    <value>未找到搜索的设置！</value>
+  </data>
+  <data name="SelectAScreenResolution" xml:space="preserve">
+    <value>选择一个分辨率</value>
+  </data>
+  <data name="SettingsFileFoundWasCorruptOrNotCompatibleMessage" xml:space="preserve">
+    <value>找到的设置文件已损坏或与此版本不兼容！您可以在GitHub上报告此问题。
+
+在设置文件夹中创建了设置文件的备份，并重置了设置。
+
+配置文件不受影响！</value>
+  </data>
+  <data name="Tags" xml:space="preserve">
+    <value>标签</value>
+  </data>
+  <data name="TheApplicationCanBeStartedWithoutParameters" xml:space="preserve">
+    <value>此应用程序无需参数即可启动！</value>
+  </data>
+  <data name="TheFollowingParametersAreAvailable" xml:space="preserve">
+    <value>下列参数可用：</value>
+  </data>
+  <data name="TheFollowingParametersCanNotBeProcesses" xml:space="preserve">
+    <value>无法处理以下参数：</value>
+  </data>
+  <data name="UntrayBringWindowToForeground" xml:space="preserve">
+    <value>打开托盘/将窗口放到前台</value>
+  </data>
+  <data name="UseCredentials" xml:space="preserve">
+    <value>使用凭据</value>
+  </data>
+  <data name="UseCurrentViewSize" xml:space="preserve">
+    <value>使用当前视图大小作为屏幕大小</value>
+  </data>
+  <data name="Username" xml:space="preserve">
+    <value>用户名</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>版本</value>
+  </data>
+  <data name="Width" xml:space="preserve">
+    <value>宽度</value>
+  </data>
+  <data name="WrongPasswordDecryptionFailedMessage" xml:space="preserve">
+    <value>无法用给定的密码解密配置文件。</value>
+  </data>
+  <data name="AddDots" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>更改</value>
+  </data>
+  <data name="ChangeMasterPasswordDots" xml:space="preserve">
+    <value>更改主密码...</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>剪切</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="EnterLocationDots" xml:space="preserve">
+    <value>输入位置...</value>
+  </data>
+  <data name="HelpMessage_ParameterHelp" xml:space="preserve">
+    <value>查看此对话框。</value>
+  </data>
+  <data name="HelpMessage_ParameterResetSettings" xml:space="preserve">
+    <value>重置所有应用程序设置。</value>
+  </data>
+  <data name="HelpMessage_RDPAuthenticationLevel" xml:space="preserve">
+    <value>[0]如果服务器身份验证失败，请在没有警告的情况下连接到计算机。
+[1] 如果服务器身份验证失败，请不要建立连接。
+[2] 如果服务器身份验证失败，则显示警告并允许我连接或拒绝连接。
+[3] 未指定身份验证要求。</value>
+  </data>
+  <data name="HelpMessage_Tags" xml:space="preserve">
+    <value>标签帮助您按照主题/项目组织概要文件/概要文件。多个标签可以用";"隔开。通过标签“tag=xxx”进行搜索。</value>
+  </data>
+  <data name="NotChanged" xml:space="preserve">
+    <value>（未更改）</value>
+  </data>
+  <data name="Off" xml:space="preserve">
+    <value>关</value>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="On" xml:space="preserve">
+    <value>开</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>打开位置</value>
+  </data>
+  <data name="Parse" xml:space="preserve">
+    <value>解析</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>粘贴</value>
+  </data>
+  <data name="Reconnect" xml:space="preserve">
+    <value>重连</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="SearchDots" xml:space="preserve">
+    <value>搜索...</value>
+  </data>
+  <data name="ShowLocalLicenses" xml:space="preserve">
+    <value>显示本地许可证</value>
+  </data>
+  <data name="EnterValidPort" xml:space="preserve">
+    <value>输入有效端口（1-65535）！</value>
+  </data>
+  <data name="FieldCannotBeEmpty" xml:space="preserve">
+    <value>字段不能为空！</value>
+  </data>
+  <data name="FileDoesNotExist" xml:space="preserve">
+    <value>文件不存在！</value>
+  </data>
+  <data name="Applications" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="EnterValidNumber" xml:space="preserve">
+    <value>输入有效数字！</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_AtClientWinsockFDCLOSE" xml:space="preserve">
+    <value>套接字已关闭。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ByServer" xml:space="preserve">
+    <value>服务器已断开连接。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ClientDecompressionError" xml:space="preserve">
+    <value>解压出错。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ConnectionTimedOut" xml:space="preserve">
+    <value>连接超时。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DecryptionError" xml:space="preserve">
+    <value>解密出错。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed" xml:space="preserve">
+    <value>DNS 名称查询失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_DNSLookupFailed2" xml:space="preserve">
+    <value>DNS 查询失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_EncryptionError" xml:space="preserve">
+    <value>加密出错。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_GetHostByNameFailed" xml:space="preserve">
+    <value>Windows 套接字 gethostbyname 调用失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_HostNotFound" xml:space="preserve">
+    <value>找不到主机。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalError" xml:space="preserve">
+    <value>内部错误。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError" xml:space="preserve">
+    <value>内部安全错误。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InternalSecurityError2" xml:space="preserve">
+    <value>内部安全错误。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidEncryption" xml:space="preserve">
+    <value>指定的加密方法无效。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIP" xml:space="preserve">
+    <value>指定了错误的IP地址。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidIPAddr" xml:space="preserve">
+    <value>指定的IP地址无效。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidSecurityData" xml:space="preserve">
+    <value>安全数据是无效的。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_InvalidServerSecurityInfo" xml:space="preserve">
+    <value>服务器安全数据无效。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingFailed" xml:space="preserve">
+    <value>许可协商失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LicensingTimeout" xml:space="preserve">
+    <value>许可暂停。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_LocalNotError" xml:space="preserve">
+    <value>当地断开连接。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_NoInfo" xml:space="preserve">
+    <value>无可用信息。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory" xml:space="preserve">
+    <value>内存不足。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory2" xml:space="preserve">
+    <value>内存不足。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_OutOfMemory3" xml:space="preserve">
+    <value>内存不足。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_RemoteByUser" xml:space="preserve">
+    <value>用户主动断开连接。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_ServerCertificateUnpackErr" xml:space="preserve">
+    <value>无法识别服务器证书。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketConnectFailed" xml:space="preserve">
+    <value>Windows 套接字连接失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SocketRecvFailed" xml:space="preserve">
+    <value>Windows 套接字接收失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountDisabled" xml:space="preserve">
+    <value>此账户已禁用。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountExpired" xml:space="preserve">
+    <value>此账户已过期。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountLockedOut" xml:space="preserve">
+    <value>此账户已锁定。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrAccountRestriction" xml:space="preserve">
+    <value>此账户已受限。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrCertExpired" xml:space="preserve">
+    <value>收到的证书已过期。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrDelegationPolicy" xml:space="preserve">
+    <value>该策略不支持将凭据委派给目标服务器。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrFreshCredRequiredByServer" xml:space="preserve">
+    <value>服务器身份验证策略不允许使用已保存凭据的连接请求。
+用户必须输入新凭据。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrLogonFailure" xml:space="preserve">
+    <value>登录失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoAuthenticatingAuthority" xml:space="preserve">
+    <value>无法联系到权威机构进行认证。认证方的域名可能是错误的，域名可能是无法联系的，或者可能出现了信任关系失败。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrNoSuchUser" xml:space="preserve">
+    <value>没有此账户。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordExpired" xml:space="preserve">
+    <value>密码已过期。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPasswordMustChange" xml:space="preserve">
+    <value>首次登录前必须更改用户密码。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrPolicyNTLMOnly" xml:space="preserve">
+    <value>除非实现了相互认证，否则不允许将凭证委托给目标服务器。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardCardBlocked" xml:space="preserve">
+    <value>智能卡已禁用。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_SslErrSmartcardWrongPIN" xml:space="preserve">
+    <value>向智能卡提供了错误的 PIN。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimeoutOccurred" xml:space="preserve">
+    <value>发生超时。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TimerError" xml:space="preserve">
+    <value>内部定时器错误。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_WinsockSendFailed" xml:space="preserve">
+    <value>Windows 套接字 send 调用失败。</value>
+  </data>
+  <data name="SpacesAreNotAllowed" xml:space="preserve">
+    <value>不允许有空格!</value>
+  </data>
+  <data name="EnterValidDomain" xml:space="preserve">
+    <value>输入有效的域名（例如“example.com”）！</value>
+  </data>
+  <data name="EnterValidUsername" xml:space="preserve">
+    <value>请输入有效的 Windows 用户名（例如：“user”、“DOMAIN\user”或“user@domain.com”）！</value>
+  </data>
+  <data name="ConnectingDots" xml:space="preserve">
+    <value>正在连接...</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>所有</value>
+  </data>
+  <data name="FilePath" xml:space="preserve">
+    <value>文件路径</value>
+  </data>
+  <data name="OverrideDefaultSettings" xml:space="preserve">
+    <value>覆盖默认设置</value>
+  </data>
+  <data name="ApplyWindowsKeyCombinations" xml:space="preserve">
+    <value>应用 Windows 组合键</value>
+  </data>
+  <data name="CredentialSecuritySupportProvider" xml:space="preserve">
+    <value>凭据安全支持提供程序</value>
+  </data>
+  <data name="BackgroundJob" xml:space="preserve">
+    <value>后台任务</value>
+  </data>
+  <data name="HelpMessage_BackgroundJob" xml:space="preserve">
+    <value>后台作业将每隔 x 分钟保存一次设置和配置文件。
+
+值为 0 将禁用此特性。
+
+对该值的修改将在重新启动应用程序后生效。</value>
+  </data>
+  <data name="RunBackgroundJobEveryXMinute" xml:space="preserve">
+    <value>每隔 x 分钟运行后台任务</value>
+  </data>
+  <data name="StarForkProjectOnGitHub" xml:space="preserve">
+    <value>在 Github 上对项目关注或创建分支</value>
+  </data>
+  <data name="CopyNoun" xml:space="preserve">
+    <value>复制</value>
+  </data>
+  <data name="Official" xml:space="preserve">
+    <value>官方</value>
+  </data>
+  <data name="NetworkConnectionType" xml:space="preserve">
+    <value>网络连接类型</value>
+  </data>
+  <data name="DesktopBackground" xml:space="preserve">
+    <value>桌面背景</value>
+  </data>
+  <data name="DesktopComposition" xml:space="preserve">
+    <value>桌面组</value>
+  </data>
+  <data name="Experience" xml:space="preserve">
+    <value>经验</value>
+  </data>
+  <data name="FontSmoothing" xml:space="preserve">
+    <value>平滑字体</value>
+  </data>
+  <data name="MenuAndWindowAnimation" xml:space="preserve">
+    <value>菜单窗体动画</value>
+  </data>
+  <data name="Performance" xml:space="preserve">
+    <value>性能</value>
+  </data>
+  <data name="PersistentBitmapCaching" xml:space="preserve">
+    <value>持久位图缓存</value>
+  </data>
+  <data name="ReconnectIfTheConnectionIsDropped" xml:space="preserve">
+    <value>断开后重新连接</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandHigh" xml:space="preserve">
+    <value>高速宽带（2 Mbps-10 Mbps）</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_BroadbandLow" xml:space="preserve">
+    <value>低速宽带（256 kbps-2 Mbps）</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_DetectAutomatically" xml:space="preserve">
+    <value>自动检测连接质量</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_LAN" xml:space="preserve">
+    <value>局域网（10 Mbps或更高）</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Modem" xml:space="preserve">
+    <value>调制解调器（56 kbps）</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_Satellite" xml:space="preserve">
+    <value>卫星连接（2 Mbps-16 Mbps，高延迟）</value>
+  </data>
+  <data name="RemoteDesktopNetworkConnectionType_WAN" xml:space="preserve">
+    <value>广域网（10 Mbps或更高，高延迟）</value>
+  </data>
+  <data name="ShowWindowContentsWhileDragging" xml:space="preserve">
+    <value>拖动时显示窗口内容</value>
+  </data>
+  <data name="VisualStyles" xml:space="preserve">
+    <value>视觉样式</value>
+  </data>
+  <data name="ViewOnly" xml:space="preserve">
+    <value>仅查看</value>
+  </data>
+  <data name="ViewOnlyDescription" xml:space="preserve">
+    <value>阻止键盘和鼠标输入发送至远程会话</value>
+  </data>
+  <data name="RemoteAudio" xml:space="preserve">
+    <value>远程音频</value>
+  </data>
+  <data name="RemoteAudioPlayback" xml:space="preserve">
+    <value>远程音频播放</value>
+  </data>
+  <data name="RemoteAudioRecording" xml:space="preserve">
+    <value>远程音频录制</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_DoNotRecord" xml:space="preserve">
+    <value>不要记录</value>
+  </data>
+  <data name="RemoteDesktopAudioCaptureRedirectionMode_RecordFromThisComputer" xml:space="preserve">
+    <value>从这台计算机上记录</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_DoNotPlay" xml:space="preserve">
+    <value>不要播放</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnRemoteComputer" xml:space="preserve">
+    <value>在远程计算机上播放</value>
+  </data>
+  <data name="RemoteDesktopAudioRedirectionMode_PlayOnThisComputer" xml:space="preserve">
+    <value>在这台计算机上播放</value>
+  </data>
+  <data name="WarningMessage_CouldNotResolveIPAddressForHostname" xml:space="preserve">
+    <value>无法解析主机名的 ip 地址!</value>
+  </data>
+  <data name="CtrlAltDel" xml:space="preserve">
+    <value>Ctrl+Alt+Del</value>
+  </data>
+  <data name="TaskManager" xml:space="preserve">
+    <value>任务管理器 (Ctrl+Shift+Esc)</value>
+  </data>
+  <data name="Lock" xml:space="preserve">
+    <value>锁定（Win+L）</value>
+  </data>
+  <data name="ShowDesktop" xml:space="preserve">
+    <value>显示桌面 (Win+D)</value>
+  </data>
+  <data name="Explorer" xml:space="preserve">
+    <value>文件资源管理器（Win+E）</value>
+  </data>
+  <data name="RunDialog" xml:space="preserve">
+    <value>运行窗口 (Win+R)</value>
+  </data>
+  <data name="KeyboardShortcuts" xml:space="preserve">
+    <value>键盘快捷键</value>
+  </data>
+  <data name="AdjustScreen" xml:space="preserve">
+    <value>调整屏幕</value>
+  </data>
+  <data name="Fullscreen" xml:space="preserve">
+    <value>全屏</value>
+  </data>
+  <data name="CouldNotSendKeystroke" xml:space="preserve">
+    <value>无法发送按键!</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>断开连接</value>
+  </data>
+  <data name="LocationCannotBeChangedInThePortableVersion" xml:space="preserve">
+    <value>便携版无法更改位置！</value>
+  </data>
+  <data name="IsEncrypted" xml:space="preserve">
+    <value>已加密</value>
+  </data>
+  <data name="ExampleProfileFileName" xml:space="preserve">
+    <value>客户 1</value>
+  </data>
+  <data name="AddProfileFile" xml:space="preserve">
+    <value>添加配置文件</value>
+  </data>
+  <data name="DisableEncryptionDots" xml:space="preserve">
+    <value>禁用加密...</value>
+  </data>
+  <data name="EditProfileFile" xml:space="preserve">
+    <value>编辑配置文件</value>
+  </data>
+  <data name="EnableEncryptionDots" xml:space="preserve">
+    <value>启用加密...</value>
+  </data>
+  <data name="EncryptionDots" xml:space="preserve">
+    <value>加密</value>
+  </data>
+  <data name="ProfileNameAlreadyExists" xml:space="preserve">
+    <value>配置文件名称已经存在!</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>重命名</value>
+  </data>
+  <data name="DeleteProfileFile" xml:space="preserve">
+    <value>删除配置文件</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>帮助</value>
+  </data>
+  <data name="HelpMessage_ParameterApplication" xml:space="preserve">
+    <value>启动时显示的应用程序。</value>
+  </data>
+  <data name="Parameter" xml:space="preserve">
+    <value>参数</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>值</value>
+  </data>
+  <data name="Accent_Amber" xml:space="preserve">
+    <value>琥珀色</value>
+  </data>
+  <data name="Accent_Black" xml:space="preserve">
+    <value>黑色</value>
+  </data>
+  <data name="Accent_Blue" xml:space="preserve">
+    <value>蓝色</value>
+  </data>
+  <data name="Accent_Brown" xml:space="preserve">
+    <value>棕色</value>
+  </data>
+  <data name="Accent_Cobalt" xml:space="preserve">
+    <value>深蓝色</value>
+  </data>
+  <data name="Accent_Crimson" xml:space="preserve">
+    <value>深红色</value>
+  </data>
+  <data name="Accent_Cyan" xml:space="preserve">
+    <value>青色</value>
+  </data>
+  <data name="Accent_Emerald" xml:space="preserve">
+    <value>深绿色</value>
+  </data>
+  <data name="Accent_Green" xml:space="preserve">
+    <value>绿色</value>
+  </data>
+  <data name="Accent_Indigo" xml:space="preserve">
+    <value>靛蓝色</value>
+  </data>
+  <data name="Accent_Lime" xml:space="preserve">
+    <value>亮绿色</value>
+  </data>
+  <data name="Accent_Magenta" xml:space="preserve">
+    <value>洋红色</value>
+  </data>
+  <data name="Accent_Mauve" xml:space="preserve">
+    <value>紫红色</value>
+  </data>
+  <data name="Accent_Olive" xml:space="preserve">
+    <value>橄榄色</value>
+  </data>
+  <data name="Accent_Orange" xml:space="preserve">
+    <value>橙色</value>
+  </data>
+  <data name="Accent_Purple" xml:space="preserve">
+    <value>紫色</value>
+  </data>
+  <data name="Accent_Red" xml:space="preserve">
+    <value>红色</value>
+  </data>
+  <data name="Accent_Sienna" xml:space="preserve">
+    <value>赭色</value>
+  </data>
+  <data name="Accent_Taupe" xml:space="preserve">
+    <value>褐灰色</value>
+  </data>
+  <data name="Accent_Teal" xml:space="preserve">
+    <value>蓝绿色</value>
+  </data>
+  <data name="Accent_Violet" xml:space="preserve">
+    <value>粉红色</value>
+  </data>
+  <data name="Accent_Yellow" xml:space="preserve">
+    <value>黄色</value>
+  </data>
+  <data name="Accent_Steel" xml:space="preserve">
+    <value>铁灰色</value>
+  </data>
+  <data name="ProfileName_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="SettingsGroup_Application" xml:space="preserve">
+    <value>应用</value>
+  </data>
+  <data name="SettingsGroup_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="SettingsName_Autostart" xml:space="preserve">
+    <value>自动启动</value>
+  </data>
+  <data name="SettingsName_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoaded" xml:space="preserve">
+    <value>配置文件无法加载!</value>
+  </data>
+  <data name="ProfileFileCouldNotBeLoadedMessage" xml:space="preserve">
+    <value>配置文件无法加载，可能已损坏。您可以尝试从备份中还原该文件，也可以将其删除。
+
+如果这种情况意外发生或在更新后发生，请在GitHub上报告错误。
+
+
+错误消息：
+"{0}"</value>
+  </data>
+  <data name="EditGroupDots" xml:space="preserve">
+    <value>编辑组...</value>
+  </data>
+  <data name="DecryptionError" xml:space="preserve">
+    <value>解密出错</value>
+  </data>
+  <data name="DecryptionErrorMessage" xml:space="preserve">
+    <value>无法解密文件。您可以在GitHub上报告此问题。</value>
+  </data>
+  <data name="EncryptionError" xml:space="preserve">
+    <value>加密出错</value>
+  </data>
+  <data name="EncryptionErrorMessage" xml:space="preserve">
+    <value>无法加密文件。您可以在GitHub上报告此问题。</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>当前密码</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>新的密码</value>
+  </data>
+  <data name="ChangeMasterPassword" xml:space="preserve">
+    <value>更改主密码</value>
+  </data>
+  <data name="UnlockProfile" xml:space="preserve">
+    <value>打开配置文件</value>
+  </data>
+  <data name="UnlockTheProfileFileMessage" xml:space="preserve">
+    <value>解锁配置文件以使用配置文件！</value>
+  </data>
+  <data name="Disclaimer" xml:space="preserve">
+    <value>免责声明</value>
+  </data>
+  <data name="Library_AirspaceFixer_Description" xml:space="preserve">
+    <value>AirspacePanel 修复了所有 Airspace 与 WPF-hosted Winforms 的问题。</value>
+  </data>
+  <data name="Library_ControlzEx_Description" xml:space="preserve">
+    <value>强大的 WPF 共享控件库</value>
+  </data>
+  <data name="Library_Dragablz_Description" xml:space="preserve">
+    <value>适用于 WPF 的可拖拽标签控件</value>
+  </data>
+  <data name="Library_MahAppsMetro_Description" xml:space="preserve">
+    <value>一个用于创建Metro / Modern UI风格的WPF应用程序的工具包。</value>
+  </data>
+  <data name="Resource_Flag_Description" xml:space="preserve">
+    <value>所有 SVG 国旗的集合</value>
+  </data>
+  <data name="License_ApacheLicense2dot0" xml:space="preserve">
+    <value>Apache 2.0许可</value>
+  </data>
+  <data name="License_MITLicense" xml:space="preserve">
+    <value>MIT许可协议</value>
+  </data>
+  <data name="Library_XamlBehaviorsWpf_Description" xml:space="preserve">
+    <value>使用 XAML Behaviors for WPF 为您的应用程序轻松添加交互性</value>
+  </data>
+  <data name="WarningMessage_ProfileFileNotEncryptedStoringPasswords" xml:space="preserve">
+    <value>当前配置文件未加密，密码将不加密存储在磁盘上!
+
+在“设置&gt;配置文件”中启用配置文件加密，以安全存储凭据。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_TotalLoginTimeLimitReached" xml:space="preserve">
+    <value>远程会话已结束，因为已达到总登录时间限制。此限制由服务器管理员或网络策略设置。</value>
+  </data>
+  <data name="EnterValidHostname" xml:space="preserve">
+    <value>输入一个有效的主机名！</value>
+  </data>
+  <data name="EnterValidHostnameAndPort" xml:space="preserve">
+    <value>输入一个有效的主机名与端口！</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_UnableToReconnectToRemoteSession" xml:space="preserve">
+    <value>无法重新连接远程会话。</value>
+  </data>
+  <data name="Groups" xml:space="preserve">
+    <value>组</value>
+  </data>
+  <data name="AddGroup" xml:space="preserve">
+    <value>添加组</value>
+  </data>
+  <data name="DeleteGroup" xml:space="preserve">
+    <value>删除组</value>
+  </data>
+  <data name="DeleteGroupMessage" xml:space="preserve">
+    <value>所选组和组内所有配置文件将被永久删除。</value>
+  </data>
+  <data name="ErrorMessage_NameIsAlreadyUsed" xml:space="preserve">
+    <value>该名称已被使用！</value>
+  </data>
+  <data name="DeleteProfiles" xml:space="preserve">
+    <value>删除配置文件</value>
+  </data>
+  <data name="DeleteProfilesMessage" xml:space="preserve">
+    <value>所选配置文件将永久删除。</value>
+  </data>
+  <data name="UseCustomThemes" xml:space="preserve">
+    <value>使用自定义主题</value>
+  </data>
+  <data name="CustomThemes" xml:space="preserve">
+    <value>自定义主题</value>
+  </data>
+  <data name="ResetSettingsQuestion" xml:space="preserve">
+    <value>重置设置？</value>
+  </data>
+  <data name="Library_log4net_Description" xml:space="preserve">
+    <value>log4net 是一款帮助程序员向各种输出目标输出日志语句的工具。</value>
+  </data>
+  <data name="GroupNameCannotStartWithX" xml:space="preserve">
+    <value>组名不能以“{0}”开头！</value>
+  </data>
+  <data name="ResolveIPAddressForThisHost" xml:space="preserve">
+    <value>解析该主机的 IP 地址（首选 IPv4）</value>
+  </data>
+  <data name="EnterValidHostnameOrIPAddress" xml:space="preserve">
+    <value>请输入有效的主机名（例如“server-01”或“example.com”）或有效的 IP 地址（例如 192.168.178.1）！</value>
+  </data>
+  <data name="EnterMasterPasswordToUnlockProfile" xml:space="preserve">
+    <value>输入主密码解锁配置文件:</value>
+  </data>
+  <data name="UnlockProfileFile" xml:space="preserve">
+    <value>解锁配置文件</value>
+  </data>
+  <data name="SettingsAreResetAndApplicationWillBeRestartedMessage" xml:space="preserve">
+    <value>设置将被重置，然后应用程序将重新启动！</value>
+  </data>
+  <data name="SettingsHaveBeenReset" xml:space="preserve">
+    <value>设置将被重置！</value>
+  </data>
+  <data name="CouldNotFindApplicationXXXMessage" xml:space="preserve">
+    <value>找不到应用程序"{0}"。也许应用程序在设置中被隐藏了？</value>
+  </data>
+  <data name="WarnMessage_MultipleInstances" xml:space="preserve">
+    <value>不建议启用此设置。应用程序的多个实例共享相同的设置和配置文件。最后关闭的实例可能会覆盖其他实例所做的更改。</value>
+  </data>
+  <data name="BypassForLocalAddresses" xml:space="preserve">
+    <value>绕过本地地址</value>
+  </data>
+  <data name="EnableGatewayServer" xml:space="preserve">
+    <value>启用网关服务器</value>
+  </data>
+  <data name="LogonMethod" xml:space="preserve">
+    <value>登录方法</value>
+  </data>
+  <data name="GatewayServer" xml:space="preserve">
+    <value>网关服务器</value>
+  </data>
+  <data name="ServerName" xml:space="preserve">
+    <value>服务器名称</value>
+  </data>
+  <data name="ShareGatewayCredentialsWithRemoteComputer" xml:space="preserve">
+    <value>与远程计算机共享网关凭据</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Any" xml:space="preserve">
+    <value>请允许我稍后选择</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Smartcard" xml:space="preserve">
+    <value>智能卡或 Windows Hello 商业版</value>
+  </data>
+  <data name="RemoteDesktopGatewayServerLogonMethod_Userpass" xml:space="preserve">
+    <value>询问密码（NTLM）</value>
+  </data>
+  <data name="UseGatewayCredentials" xml:space="preserve">
+    <value>使用网关凭据</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331661" xml:space="preserve">
+    <value>由于 Remote Desktop Gateway 服务器暂时不可用，您的计算机无法连接到远程计算机。请稍后再尝试重新连接，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331651" xml:space="preserve">
+    <value>由于以下原因之一，您的计算机无法连接到远程计算机： 1) 请求的 Remote Desktop Gateway 服务器地址和服务器 SSL 证书主题名不匹配。2) 证书已过期或被撤销。3) 证书根授权机构不信任该证书。 请联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331653" xml:space="preserve">
+    <value>此计算机无法验证 RD Gateway "" 的身份。连接到无法识别的服务器是不安全的。请联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331654" xml:space="preserve">
+    <value>由于请求的 Remote Desktop Gateway 服务器地址和证书主题名不匹配，您的计算机无法连接到远程计算机。请联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331655" xml:space="preserve">
+    <value>由于 Remote Desktop Gateway 服务器的证书已过期或被撤销，您的计算机无法连接到远程计算机。请联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331657" xml:space="preserve">
+    <value>向 Remote Desktop Gateway 服务器发送数据时发生错误。服务器暂时不可用或网络连接中断。请稍后再试，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331658" xml:space="preserve">
+    <value>从 Remote Desktop Gateway 服务器接收数据时发生错误。要么是服务器暂时不可用，要么是网络连接出现故障。请稍后再试，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331660" xml:space="preserve">
+    <value>由于 Remote Desktop Gateway 服务器地址不可达或不正确，您的计算机无法连接到远程计算机。输入有效的 Remote Desktop Gateway 服务器地址。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331663" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为 Remote Desktop Gateway 服务器资源不足，暂时无法使用。请稍后再尝试重新连接，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331672" xml:space="preserve">
+    <value>Remote Desktop Gateway 服务器已结束连接。请稍后再尝试重新连接，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331673" xml:space="preserve">
+    <value>Remote Desktop Gateway 服务器管理员已结束连接。请稍后再尝试重新连接，或联系网络管理员寻求帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331675" xml:space="preserve">
+    <value>远程桌面无法连接到远程计算机“”，原因如下：1） 您的用户帐户未在 RD 网关的权限列表中列出 2） 您可能已经以 NetBIOS 格式（例如：computer1）指定了远程计算机，但 RD 网关需要 FQDN 或 IP 地址格式（例如：computer1.fabrikam.com 或 157.60.0.1）。 请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331676" xml:space="preserve">
+    <value>远程桌面无法连接到远程计算机“”，原因如下：1） 你的用户帐户没有权限访问 RD 网关 “” 2） 你的计算机没有权限访问 RD 网关 “” 3） 您正在使用不兼容的身份验证方式（例如：RD 网关可能需要智能卡，但您提供了密码）。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331679" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为您的网络管理员已限制对此 RD 网关服务器的访问。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331680" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为 Web 代理服务器需要身份验证。若要允许通过 Web 代理服务器向 RD 网关服务器发送未经身份验证的流量，请与您的网络管理员联系。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331682" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关服务器已达到其允许的最大连接数。请稍后尝试重新连接或联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331683" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关服务器不支持该请求。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331684" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为客户端不支持远程桌面网关的某项功能。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331685" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关服务器和此计算机不兼容。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331688" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为没有配置在远程桌面网关服务器上使用的证书。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331689" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为您尝试连接到的 RD 网关服务器未被您的计算机管理员允许。如果您是管理员，请将此远程桌面网关服务器名称添加到计算机上受信任的远程桌面网关服务器列表中，然后再次尝试连接。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331690" xml:space="preserve">
+    <value>由于以下原因之一，您的计算机无法连接到远程计算机，因为您的计算机或设备不符合网络管理员设置的网络访问保护要求：1） 远程桌面网关服务器名称和服务器的公钥证书使用者名称不匹配。2）证书已过期或已被吊销。3） 证书根颁发机构不信任该证书。4）证书密钥扩展不支持加密。5） 您的计算机无法验证证书吊销列表。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331691" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为需要用户名和密码才能对远程桌面网关服务器进行身份验证，而不是智能卡凭据。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331692" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为需要智能卡凭据才能向远程桌面网关服务器进行身份验证，而不是用户名和密码。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331700" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为向远程桌面网关服务器发送了无效的 Cookie。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331701" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关服务器拒绝了该 Cookie。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331703" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关服务器需要的身份验证方法与尝试的身份验证方法不同。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331704" xml:space="preserve">
+    <value>RD 网关连接已结束，因为间歇性或定期用户身份验证失败。请尝试使用正确的用户名和密码重新连接。如果重新连接仍失败，请联系您的网络管理员以获得进一步的帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331705" xml:space="preserve">
+    <value>RD 网关连接已结束，因为间歇性或定期用户身份验证失败。请尝试使用正确的用户名和密码重新连接。如果重新连接仍失败，请联系您的网络管理员以获得进一步的帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331707" xml:space="preserve">
+    <value>您的计算机无法连接到远程计算机，因为远程桌面网关和远程计算机无法交换策略。这可能是由于以下原因造成的： 1. 远程计算机无法与远程桌面网关交换策略。 2. 远程计算机的配置不允许新连接。 3. 远程桌面网关与远程计算机之间的连接已结束。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="RemoteDesktopDisconnectReason_50331713" xml:space="preserve">
+    <value>RD 网关连接已结束，因为间歇性或定期用户身份验证失败。您的计算机或设备未通过网络管理员设置的网络访问保护 （NAP） 要求。请联系您的网络管理员以获取帮助。</value>
+  </data>
+  <data name="ErrorMessage_TabPageHasError" xml:space="preserve">
+    <value>本页面的设置包含错误，须更正后才能保存。</value>
+  </data>
+  <data name="ProfileGroup_General" xml:space="preserve">
+    <value>常规</value>
+  </data>
+  <data name="ProfileGroup_Application" xml:space="preserve">
+    <value>应用程序</value>
+  </data>
+  <data name="RunCommandDots" xml:space="preserve">
+    <value>运行命令...</value>
+  </data>
+  <data name="RunCommandDotsWithHotKey" xml:space="preserve">
+    <value>运行命令... (Ctrl+Shift+P)</value>
+  </data>
+  <data name="ProfileFiles" xml:space="preserve">
+    <value>配置文件</value>
+  </data>
+  <data name="OpenSettingsDots" xml:space="preserve">
+    <value>打开设置...</value>
+  </data>
+  <data name="ExpandAndOpenSearchDots" xml:space="preserve">
+    <value>展开并打开搜索...</value>
+  </data>
+  <data name="Library_GongSolutionsWpfDragDrop_Description" xml:space="preserve">
+    <value>一个易于使用的 WPF 拖放框架。</value>
+  </data>
+  <data name="License_BDS3Clause" xml:space="preserve">
+    <value>BSD-3-条款</value>
+  </data>
+  <data name="ExampleProfileDescription" xml:space="preserve">
+    <value>运行 Docker 并部署 Nextcloud 和 Traefik 的 Ubuntu Server</value>
+  </data>
+  <data name="ExampleGroupDescription" xml:space="preserve">
+    <value>在 AWS 运行的 Linux 服务器</value>
+  </data>
+  <data name="ExampleTag" xml:space="preserve">
+    <value>生产环境</value>
+  </data>
+  <data name="AddTag" xml:space="preserve">
+    <value>新增标签</value>
+  </data>
+  <data name="ApplyFilter" xml:space="preserve">
+    <value>应用筛选</value>
+  </data>
+  <data name="FilterProfilesDots" xml:space="preserve">
+    <value>筛选配置文件...</value>
+  </data>
+  <data name="FilterByTags" xml:space="preserve">
+    <value>按标签筛选</value>
+  </data>
+  <data name="NoTagsFound" xml:space="preserve">
+    <value>未找到标签！</value>
+  </data>
+  <data name="Match" xml:space="preserve">
+    <value>匹配</value>
+  </data>
+  <data name="Any" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="AddGroupDots" xml:space="preserve">
+    <value>新增群主</value>
+  </data>
+  <data name="ExpandAll" xml:space="preserve">
+    <value>展开所有</value>
+  </data>
+  <data name="CollapseAll" xml:space="preserve">
+    <value>收起所有</value>
+  </data>
+  <data name="HelpMessage_UseCustomThemes" xml:space="preserve">
+    <value>使用自定义主题来个性化应用程序的外观。您可以在「程序文件夹 &gt; 主题」目录中编辑或添加主题。如需更多详细信息，请参阅文档。</value>
+  </data>
+  <data name="AdminConsoleSession" xml:space="preserve">
+    <value>管理员（控制台）会话</value>
+  </data>
+  <data name="DeleteProfileFileXMessage" xml:space="preserve">
+    <value>配置文件「{0}」将被永久删除。</value>
+  </data>
+  <data name="EnableEncryptionQuestion" xml:space="preserve">
+    <value>启用加密?</value>
+  </data>
+  <data name="EnableEncryptionForProfileFileMessage" xml:space="preserve">
+    <value>您是否希望启用配置文件加密以保护主机、IP地址、URL和存储的凭证等敏感数据？
+
+您可以随时通过右键单击配置文件来管理加密设置，从而稍后启用或禁用加密。
+如果单击“取消”，配置文件将保持未加密状态。</value>
+  </data>
+  <data name="RestartRequiredMessage" xml:space="preserve">
+    <value>需要重启才能应用语言设置等更改</value>
+  </data>
+  <data name="MaximumNumberOfBackups" xml:space="preserve">
+    <value>最大备份数量</value>
+  </data>
+  <data name="CreateDailyBackup" xml:space="preserve">
+    <value>创建每日备份</value>
+  </data>
+  <data name="HelpMessage_MaximumNumberOfBackups" xml:space="preserve">
+    <value>在删除最旧的备份之前所保留的备份数量。</value>
+  </data>
+  <data name="SettingManagedByAdministrator" xml:space="preserve">
+    <value>此设置由您的管理员管理。</value>
+  </data>
+  <data name="RestoreDefaultLocation" xml:space="preserve">
+    <value>还原默认位置</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>还原</value>
+  </data>
+  <data name="RestoreDefaultLocationQuestion" xml:space="preserve">
+    <value>还原默认位置？</value>
+  </data>
+  <data name="RestoreDefaultSettingsLocationMessage" xml:space="preserve">
+    <value>设置位置已更改，随后应用程序将重新启动。
+
+如有必要，您可以将配置文件从「{0}」复制到「{1}」以迁移您现有的配置文件。必须关闭应用程序，以防止配置文件被覆盖。</value>
+  </data>
+  <data name="ChangeLocationQuestion" xml:space="preserve">
+    <value>更改位置？</value>
+  </data>
+  <data name="ChangeSettingsLocationMessage" xml:space="preserve">
+    <value>设置位置已更改，随后应用程序将重新启动。
+
+如有必要，您可以将“settings.json”文件从「{0}」复制到「{1}」以迁移您现有的配置文件。必须关闭应用程序，以防止配置文件被覆盖。</value>
+  </data>
+  <data name="EnterValidFolderPath" xml:space="preserve">
+    <value>请输入有效的文件夹路径！</value>
+  </data>
+  <data name="ChangeProfilesLocationMessage" xml:space="preserve">
+    <value>配置文件位置已更改，随后应用程序将重新启动。
+
+如有必要，您可以将配置文件从「{0}」复制到「{1}」以迁移您现有的配置文件。必须关闭应用程序，以防止配置文件被覆盖。</value>
+  </data>
+  <data name="RestoreDefaultProfilesLocationMessage" xml:space="preserve">
+    <value>默认配置文件位置已恢复，随后应用程序将重新启动
+
+如有必要，您可以将配置文件从「{0}」复制到「{1}」以迁移您现有的配置文件。必须关闭应用程序，以防止配置文件被覆盖。</value>
+  </data>
+  <data name="ActiveDirectorySearchBase" xml:space="preserve">
+    <value>搜索基准 (DN)</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilter" xml:space="preserve">
+    <value>附加 LDAP 过滤条件</value>
+  </data>
+  <data name="ActiveDirectoryAdditionalLdapFilterInvalid" xml:space="preserve">
+    <value>过滤条件必须是有效的 LDAP 表达式，以 '(' 开头并以 ')' 结尾。</value>
+  </data>
+  <data name="ActiveDirectorySearchBaseInvalid" xml:space="preserve">
+    <value>搜索基准必须是有效的 LDAP 可分辨名称（例如 DC=example,DC=com）。</value>
+  </data>
+  <data name="ActiveDirectory_ImportDescription" xml:space="preserve">
+    <value>从活动目录导入于{0} </value>
+  </data>
+  <data name="ActiveDirectoryNoComputersFound" xml:space="preserve">
+    <value>未在指定的搜索基准和过滤条件下找到任何计算机。</value>
+  </data>
+  <data name="SearchingActiveDirectoryDots" xml:space="preserve">
+    <value>正在搜索活动目录...</value>
+  </data>
+  <data name="ActiveDirectoryNonDomainHint" xml:space="preserve">
+    <value>如果您的计算机未加入域，请指定域控制器（主机名或 IP）并使用自定义凭据。</value>
+  </data>
+  <data name="LdapServer" xml:space="preserve">
+    <value>服务器（可选）</value>
+  </data>
+  <data name="LdapPort" xml:space="preserve">
+    <value>端口（可选）</value>
+  </data>
+  <data name="UseSsl" xml:space="preserve">
+    <value>使用 SSL (LDAPS)</value>
+  </data>
+  <data name="UseCurrentWindowsCredentials" xml:space="preserve">
+    <value>使用当前 Windows 凭据</value>
+  </data>
+  <data name="UseTheseCredentials" xml:space="preserve">
+    <value>使用这些凭据</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="DeselectAll" xml:space="preserve">
+    <value>取消全选</value>
+  </data>
+  <data name="SkipAlreadyImported" xml:space="preserve">
+    <value>跳过已导入的项</value>
+  </data>
+  <data name="ImportResultsHeader" xml:space="preserve">
+    <value>{0}· {1}结果(s)</value>
+  </data>
+  <data name="ProfileImportSummary" xml:space="preserve">
+    <value>{0}已导入个人配置文件(s)。
+{1}跳过重复条目。
+{2}已跳过没有主机的条目。</value>
+  </data>
+  <data name="ImportProfiles_Source_ActiveDirectory" xml:space="preserve">
+    <value>活动目录</value>
+  </data>
+  <data name="ImportProfiles_Source_Csv" xml:space="preserve">
+    <value>CSV 文件</value>
+  </data>
+  <data name="ImportProfiles_Method_Csv" xml:space="preserve">
+    <value>CSV 文件</value>
+  </data>
+  <data name="ImportProfilesFromCsvFile" xml:space="preserve">
+    <value>从 CSV 文件导入配置文件</value>
+  </data>
+  <data name="Csv_ImportDescription" xml:space="preserve">
+    <value>从 CSV 文件于{0}导入</value>
+  </data>
+  <data name="CsvNoEntriesFound" xml:space="preserve">
+    <value>在 CSV 文件中未找到任何条目。</value>
+  </data>
+  <data name="CsvImportFormatHint" xml:space="preserve">
+    <value>预期的 CSV 格式 — 每行一个配置文件：</value>
+  </data>
+  <data name="CsvImportFormatNote" xml:space="preserve">
+    <value>将自动检测标题行和分隔符（分号、逗号或制表符）。“描述”列为可选。无法导入没有主机的条目。</value>
+  </data>
+  <data name="ImportResults" xml:space="preserve">
+    <value>导入结果</value>
+  </data>
+  <data name="ImportProfiles_StatusNew" xml:space="preserve">
+    <value>新增</value>
+  </data>
+  <data name="ImportProfiles_StatusImported" xml:space="preserve">
+    <value>已导入</value>
+  </data>
+  <data name="ImportProfiles_StatusNoHost" xml:space="preserve">
+    <value>无主机</value>
+  </data>
+  <data name="ExcludeDisabledAccounts" xml:space="preserve">
+    <value>排除已禁用的账户</value>
+  </data>
+  <data name="ImportComputersFromActiveDirectory" xml:space="preserve">
+    <value>从活动目录导入计算机</value>
+  </data>
+  <data name="ImportProfiles" xml:space="preserve">
+    <value>导入配置文件</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>源</value>
+  </data>
+  <data name="ImportProfiles_Method_ActiveDirectory" xml:space="preserve">
+    <value>活动目录</value>
+  </data>
+  <data name="ExistingOrNewGroupDots" xml:space="preserve">
+    <value>现有或新的组名</value>
+  </data>
+  <data name="ImportProfilesDots" xml:space="preserve">
+    <value>导入配置文件...</value>
+  </data>
+  <data name="ProfileXNotFound" xml:space="preserve">
+    <value>Profile "{0}" not found!</value>
+  </data>
+  <data name="SeveralProfilesAreNamedXSelectOne" xml:space="preserve">
+    <value>Several profiles are named "{0}", select one!</value>
+  </data>
+  <data name="EnterACommand" xml:space="preserve">
+    <value>Enter a command!</value>
+  </data>
+  <data name="UnknownCommandX" xml:space="preserve">
+    <value>Unknown command "{0}"!</value>
+  </data>
+  <data name="EnterTheNameOfAProfileAfterAt" xml:space="preserve">
+    <value>Enter the name of a profile after "@"!</value>
+  </data>
+  <data name="UnknownArgumentX" xml:space="preserve">
+    <value>Unknown argument "{0}"!</value>
+  </data>
+  <data name="RunCommand" xml:space="preserve">
+    <value>Run command</value>
+  </data>
+  <data name="Recent" xml:space="preserve">
+    <value>Recent</value>
+  </data>
+  <data name="BringWindowToForegroundAndOpenRunCommand" xml:space="preserve">
+    <value>Bring window to foreground and open the run command</value>
+  </data>
+  <data name="Commands" xml:space="preserve">
+    <value>Commands</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Clipboard</value>
+  </data>
+  <data name="Examples" xml:space="preserve">
+    <value>Examples</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="Complete" xml:space="preserve">
+    <value>Complete</value>
+  </data>
+  <data name="Run" xml:space="preserve">
+    <value>Run</value>
+  </data>
+  <data name="RunAndKeepOpen" xml:space="preserve">
+    <value>Run and keep open</value>
+  </data>
+  <data name="FillInWithoutStarting" xml:space="preserve">
+    <value>Fill in without starting</value>
+  </data>
+  <data name="RemoveFromHistory" xml:space="preserve">
+    <value>Remove from history</value>
+  </data>
+  <data name="SuggestTheClipboardAsTarget" xml:space="preserve">
+    <value>Suggest the clipboard content (e.g. an IP address) as target</value>
+  </data>
+  <data name="ShowKeyHints" xml:space="preserve">
+    <value>Show key hints</value>
+  </data>
+  <data name="CtrlShiftP" xml:space="preserve">
+    <value>Ctrl+Shift+P</value>
+  </data>
+  <data name="CtrlEnter" xml:space="preserve">
+    <value>Ctrl+Enter</value>
+  </data>
+  <data name="ShiftEnter" xml:space="preserve">
+    <value>Shift+Enter</value>
+  </data>
+  <data name="ShiftDel" xml:space="preserve">
+    <value>Shift+Del</value>
+  </data>
+  <data name="KeyEnter" xml:space="preserve">
+    <value>Enter</value>
+  </data>
+  <data name="KeyTab" xml:space="preserve">
+    <value>Tab</value>
+  </data>
+  <data name="KeyEsc" xml:space="preserve">
+    <value>Esc</value>
+  </data>
+  <data name="Tabs" xml:space="preserve">
+    <value>Tabs</value>
+  </data>
+  <data name="DynamicTabWidth" xml:space="preserve">
+    <value>Dynamic tab width</value>
+  </data>
+  <data name="MaximumTabWidth" xml:space="preserve">
+    <value>Maximum tab width</value>
+  </data>
+  <data name="Animations" xml:space="preserve">
+    <value>Animations</value>
+  </data>
+  <data name="AnimationMode_System" xml:space="preserve">
+    <value>System (Windows setting)</value>
+  </data>
+  <data name="AnimationMode_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="AnimationMode_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="HelpMessage_Animations" xml:space="preserve">
+    <value>Animations of the application, e.g. when a dialog is opened or closed. "System" follows the Windows setting "Animation effects" (Settings &gt; Accessibility &gt; Visual effects), which is often turned off on terminal servers and in remote sessions.</value>
+  </data>
+  <data name="AccentGlow" xml:space="preserve">
+    <value>Accent glow</value>
+  </data>
+  <data name="HelpMessage_AccentGlow" xml:space="preserve">
+    <value>Glow of the accent color in the top left corner of the windows (window background, title bar and navigation), weaker while the window is inactive.</value>
+  </data>
+  <data name="Theme_Black" xml:space="preserve">
+    <value>Black</value>
+  </data>
+  <data name="Theme_Midnight" xml:space="preserve">
+    <value>Midnight</value>
+  </data>
+  <data name="Theme_Steel" xml:space="preserve">
+    <value>Steel</value>
+  </data>
+  <data name="Theme_Indigo" xml:space="preserve">
+    <value>Indigo</value>
+  </data>
+  <data name="Accent_Sky" xml:space="preserve">
+    <value>Sky</value>
+  </data>
+  <data name="Accent_Ocean" xml:space="preserve">
+    <value>Ocean</value>
+  </data>
+  <data name="Accent_Mint" xml:space="preserve">
+    <value>Mint</value>
+  </data>
+  <data name="Accent_Rose" xml:space="preserve">
+    <value>Rose</value>
+  </data>
+  <data name="Accent_Coral" xml:space="preserve">
+    <value>Coral</value>
+  </data>
+  <data name="Accent_Gold" xml:space="preserve">
+    <value>Gold</value>
+  </data>
+  <data name="Accent_Lavender" xml:space="preserve">
+    <value>Lavender</value>
+  </data>
+  <data name="Accent_Slate" xml:space="preserve">
+    <value>Slate</value>
+  </data>
+  <data name="Theme_Mist" xml:space="preserve">
+    <value>Mist</value>
+  </data>
+  <data name="Theme_Soft" xml:space="preserve">
+    <value>Soft</value>
+  </data>
+  <data name="Theme_Paper" xml:space="preserve">
+    <value>Paper</value>
+  </data>
+  <data name="Accent_Graphite" xml:space="preserve">
+    <value>Graphite</value>
+  </data>
+  <data name="AccentGlowIntensity_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="AccentGlowIntensity_Subtle" xml:space="preserve">
+    <value>Subtle</value>
+  </data>
+  <data name="AccentGlowIntensity_Medium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="AccentGlowIntensity_Strong" xml:space="preserve">
+    <value>Strong</value>
+  </data>
+  <data name="Library_Lucide_Description" xml:space="preserve">
+    <value>Beautiful &amp; consistent icons</value>
+  </data>
+  <data name="License_ISCLicense" xml:space="preserve">
+    <value>ISC License</value>
+  </data>
+  <data name="Transparency" xml:space="preserve">
+    <value>Transparency</value>
+  </data>
+  <data name="EnableTransparency" xml:space="preserve">
+    <value>Enable transparency</value>
+  </data>
+  <data name="HelpMessage_Transparency" xml:space="preserve">
+    <value>Makes the main window, the windows of dragged-out tabs, the status window and the notifications transparent, so you can see what is behind them.</value>
+  </data>
+  <data name="ApplicationName_RemoteDesktop" xml:space="preserve">
+    <value>远程桌面</value>
+  </data>
+  <data name="SettingsName_Appearance" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="SettingsName_HotKeys" xml:space="preserve">
+    <value>热键</value>
+  </data>
+  <data name="SettingsName_Language" xml:space="preserve">
+    <value>语言</value>
+  </data>
+  <data name="SettingsName_Profiles" xml:space="preserve">
+    <value>配置文件</value>
+  </data>
+  <data name="SettingsName_Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SettingsName_Window" xml:space="preserve">
+    <value>窗口</value>
+  </data>
+  <data name="RemoteDesktopKeyboardHookMode_OnTheRemoteComputer" xml:space="preserve">
+    <value>在远程计算机上</value>
+  </data>
+  <data name="CheckForPreReleases" xml:space="preserve">
+    <value>检查预发布版本</value>
+  </data>
+  <data name="CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>启动后检查更新</value>
+  </data>
+  <data name="ReportIssueOrCreateFeatureRequest" xml:space="preserve">
+    <value>报告一个问题或创建一个功能请求.</value>
+  </data>
+  <data name="SettingsName_Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="UpdateAvailableVersion" xml:space="preserve">
+    <value>发现新版本 {0}。</value>
+  </data>
+  <data name="UpdateCheck" xml:space="preserve">
+    <value>检查更新</value>
+  </data>
+  <data name="UpdateCheckFailed" xml:space="preserve">
+    <value>无法检查更新，请检查网络连接或稍后重试（GitHub 可能限制请求）。</value>
+  </data>
+  <data name="UpdateChecking" xml:space="preserve">
+    <value>正在检查 GitHub 版本…</value>
+  </data>
+  <data name="UpdateCurrent" xml:space="preserve">
+    <value>当前没有可用更新。</value>
+  </data>
+  <data name="UpdateDownload" xml:space="preserve">
+    <value>打开下载页面</value>
+  </data>
+  <data name="UpdateNoRelease" xml:space="preserve">
+    <value>暂无公开发布的版本，或仓库暂时不可用。</value>
+  </data>
+  <data name="HelpMessage_CheckForUpdatesAtStartup" xml:space="preserve">
+    <value>启动程序时，它会在后台检查GitHub上是否有新的程序版本。
+
+URL: https://api.github.com/</value>
+  </data>
+</root>

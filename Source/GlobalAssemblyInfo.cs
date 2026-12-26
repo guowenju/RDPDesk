@@ -6,5 +6,5 @@ using System.Reflection;
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
-[assembly: AssemblyVersion("2026.12.4.1")]
-[assembly: AssemblyFileVersion("2026.12.4.1")]
+[assembly: AssemblyVersion("2026.12.26.0")]
+[assembly: AssemblyFileVersion("2026.12.26.0")]

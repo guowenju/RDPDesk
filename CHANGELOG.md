@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 2026.12.26.0
+
 - 修复关闭 RDP 标签页时的内存泄漏，避免反复连接后内存占用持续增长（[#6](https://github.com/guowenju/RDPDesk/issues/6)）。
 
 ## 2026.12.4.1

@@ -159,7 +159,7 @@ public class RemoteDesktopHostViewModel : ProfileHostViewModelBase
     private void AdjustScreenAction(object view)
     {
         if (view is RemoteDesktopControl control)
-            control.AdjustScreen(force: true);
+            _ = control.AdjustScreenAsync(force: true);
     }
 
     public ICommand SendCtrlAltDelCommand =>

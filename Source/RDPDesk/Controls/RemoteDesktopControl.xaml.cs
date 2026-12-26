@@ -11,9 +11,13 @@ using System;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Input;
+using System.Windows.Interop;
 
 namespace RDPDesk.Controls;
 
+/// <summary>
+/// 每个标签拥有一个 RDP 客户端。断开连接后可复用，永久关闭时连同原生窗口宿主一起释放。
+/// </summary>
 public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
 {
     #region Variables
@@ -122,11 +126,12 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
         Dispatcher.ShutdownStarted += Dispatcher_ShutdownStarted;
     }
 
-
+    /// <summary>
+    /// 标签拖出或合并时会重新加载视图，只有首次加载且尚未关闭的标签可以建立连接。
+    /// </summary>
     private void UserControl_Loaded(object sender, RoutedEventArgs e)
     {
-        // Connect after the control is drawn and only on the first init
-        if (_initialized)
+        if (_initialized || _closed)
             return;
 
         Connect();
@@ -335,12 +340,12 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
         RdpClient.Connect();
     }
 
+    /// <summary>
+    /// 在保留的标签中复用原有客户端，忽略关闭后到达的重连请求。
+    /// </summary>
     private void Reconnect()
     {
-        if (IsConnecting)
-            return;
-
-        if (IsConnected)
+        if (_closed || IsConnecting || IsConnected)
             return;
 
         IsConnecting = true;
@@ -363,10 +368,16 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
         RdpClient.FullScreen = true;
     }
 
-    public async void AdjustScreen(bool force = false)
+    /// <summary>
+    /// 等待布局稳定后同步远程分辨率，等待期间标签可能已断开或关闭。
+    /// </summary>
+    public async Task AdjustScreenAsync(bool force = false)
     {
         try
         {
+            if (_closed)
+                return;
+
             // Check preconditions
             if (IsConnecting)
             {
@@ -382,6 +393,9 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
 
             // Wait for the control to be drawn (if window is resized or the DPI changes)
             await Task.Delay(250);
+
+            if (_closed || !IsConnected || IsConnecting)
+                return;
 
             var desktopSize = GetDesktopSize();
 
@@ -520,12 +534,14 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
     }
 
     /// <summary>
-    /// Enable or disable view-only mode, which blocks keyboard and mouse input to the
-    /// remote session while the screen keeps updating.
+    /// 切换只读模式，避免关闭后到达的命令再次访问已释放的客户端。
     /// </summary>
-    /// <param name="viewOnly">Whether view-only mode should be enabled.</param>
+    /// <param name="viewOnly">是否禁止向远程会话发送键鼠输入。</param>
     public void SetViewOnly(bool viewOnly)
     {
+        if (_closed)
+            return;
+
         IsViewOnly = viewOnly;
 
         ApplyViewOnly();
@@ -560,7 +576,7 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
     }
 
     /// <summary>
-    /// Disconnect the RDP session.
+    /// 仅断开会话，保留宿主和客户端供当前标签重连。
     /// </summary>
     private void Disconnect()
     {
@@ -571,24 +587,44 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
     }
 
     /// <summary>
-    /// Close the tab.
+    /// 永久关闭标签并释放原生客户端。拖拽或分屏也会触发 Unloaded，不能在那里销毁宿主。
     /// </summary>
     public void CloseTab()
     {
-        // Prevent multiple calls
         if (_closed)
             return;
 
         _closed = true;
-
-        // Detach the app-lifetime handler so this transient tab control can be collected
-        // after the tab is closed (the RDP session is released by Disconnect()).
         Dispatcher.ShutdownStarted -= Dispatcher_ShutdownStarted;
+        Loaded -= UserControl_Loaded;
+        RdpHost.DpiChanged -= WindowsFormsHost_DpiChanged;
+        RdpClient.OnConnected -= RdpClient_OnConnected;
+        RdpClient.OnDisconnected -= RdpClient_OnDisconnected;
 
-        // Disconnect the session
-        Disconnect();
+        try
+        {
+            // 即使连接尚未完成、断开请求失败，也要释放宿主及其 ActiveX 子控件。
+            using (RdpHost)
+            {
+                // Dragablz 先关闭再移除视图。Dispose 会移除 WPF 的来源变更监听，须提前注销键盘输入。
+                ((IKeyboardInputSink)RdpHost).KeyboardInputSite?.Unregister();
 
-        ConfigurationManager.Current.RemoteDesktopTabCount--;
+                var shouldDisconnect = IsConnected || IsConnecting;
+                IsConnected = false;
+                IsConnecting = false;
+
+                if (shouldDisconnect && !RdpClient.IsDisposed)
+                    RdpClient.Disconnect();
+            }
+        }
+        catch (Exception ex)
+        {
+            Log.Warn("Could not cleanly close the RDP client.", ex);
+        }
+        finally
+        {
+            ConfigurationManager.Current.RemoteDesktopTabCount--;
+        }
     }
 
     /// <summary>
@@ -753,7 +789,7 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
     public void UpdateOnWindowResize()
     {
         if (_sessionInfo.AdjustScreenAutomatically)
-            AdjustScreen();
+            _ = AdjustScreenAsync();
     }
     #endregion
 
@@ -779,7 +815,7 @@ public partial class RemoteDesktopControl : UserControlBase, IDragablzTabItem
 
     private void WindowsFormsHost_DpiChanged(object sender, DpiChangedEventArgs e)
     {
-        AdjustScreen(force: true);
+        _ = AdjustScreenAsync(force: true);
     }
     #endregion
 }

@@ -10,8 +10,9 @@
         <TargetPlatformVersion>10.0.22621.0</TargetPlatformVersion>
         <IsPackable>false</IsPackable>
         <IsTestProject>true</IsTestProject>
-        <!-- WPF for retained window-transparency tests. -->
+        <!-- 在 STA 线程上验证 WPF 宿主和 WinForms 子控件的释放。 -->
         <UseWPF>true</UseWPF>
+        <UseWindowsForms>true</UseWindowsForms>
     </PropertyGroup>
     <ItemGroup>
         <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
@@ -19,13 +20,14 @@
         <PackageReference Include="xunit.v3" Version="4.0.3" />
     </ItemGroup>
     <ItemGroup>
-
+        <ProjectReference Include="..\RDPDesk\RDPDesk.csproj" />
         <ProjectReference Include="..\RDPDesk.Localization\RDPDesk.Localization.csproj" />
         <ProjectReference Include="..\RDPDesk.Models\RDPDesk.Models.csproj" />
         <ProjectReference Include="..\RDPDesk.Profiles\RDPDesk.Profiles.csproj" />
         <ProjectReference Include="..\RDPDesk.Utilities.WPF\RDPDesk.Utilities.WPF.csproj" />
     </ItemGroup>
     <ItemGroup>
+        <None Update="log4net.config" CopyToOutputDirectory="IfDifferent" />
         <None Include="..\RDPDesk\Views\ProfileChildWindow.xaml" Link="Fixtures\ProfileChildWindow.xaml" CopyToOutputDirectory="PreserveNewest" />
         <None Include="..\RDPDesk\Views\GroupChildWindow.xaml" Link="Fixtures\GroupChildWindow.xaml" CopyToOutputDirectory="PreserveNewest" />
     </ItemGroup>

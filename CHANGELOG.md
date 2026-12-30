@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026.12.30.0
+
+- 修复通过 MSI 升级后，任务栏上的 RDPDesk 图标可能变成空白文件图标的问题（[#7](https://github.com/guowenju/RDPDesk/issues/7)）。如果此前已将旧版快捷方式固定到任务栏，请在升级后取消固定，再从开始菜单重新固定一次。
+
 ## 2026.12.26.0
 
 - 修复关闭 RDP 标签页时的内存泄漏，避免反复连接后内存占用持续增长（[#6](https://github.com/guowenju/RDPDesk/issues/6)）。

@@ -30,10 +30,11 @@
         </Feature>
     </Package>
     <Fragment>
+        <!-- 任务栏会保留固定时的快捷方式。两个入口都从目标程序读取图标，避免引用升级时删除的 MSI 图标文件。 -->
         <Component Id="DesktopShortcutComponent" Directory="INSTALLFOLDER">
             <Shortcut Id="DesktopShortcut" Name="RDPDesk" Directory="DesktopFolder"
                       Target="[INSTALLFOLDER]RDPDesk.exe" WorkingDirectory="INSTALLFOLDER"
-                      Icon="RDPDesk.exe" Description="Remote desktop workspace" />
+                      Description="Remote desktop workspace" />
             <RegistryValue Root="HKCU" Key="Software\RDPDesk\Installer" Name="DesktopShortcut"
                            Type="integer" Value="1" KeyPath="yes" />
         </Component>
@@ -43,11 +44,14 @@
                 <Exclude Files="$(var.PublishPath)\**\*.pdb" />
             </Files>
             <Component>
-                <File Id="RDPDeskExecutable" Source="$(var.PublishPath)\RDPDesk.exe" KeyPath="yes">
-                    <Shortcut Id="StartMenuShortcut" Name="RDPDesk" Directory="ProgramMenuFolder"
-                              WorkingDirectory="INSTALLFOLDER" Advertise="yes" Icon="RDPDesk.exe"
-                              Description="Remote desktop workspace" />
-                </File>
+                <File Id="RDPDeskExecutable" Source="$(var.PublishPath)\RDPDesk.exe" KeyPath="yes" />
+            </Component>
+            <Component Id="StartMenuShortcutComponent">
+                <Shortcut Id="StartMenuShortcut" Name="RDPDesk" Directory="ProgramMenuFolder"
+                          Target="[INSTALLFOLDER]RDPDesk.exe" WorkingDirectory="INSTALLFOLDER"
+                          Description="Remote desktop workspace" />
+                <RegistryValue Root="HKCU" Key="Software\RDPDesk\Installer" Name="StartMenuShortcut"
+                               Type="integer" Value="1" KeyPath="yes" />
             </Component>
         </ComponentGroup>
     </Fragment>

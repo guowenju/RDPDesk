@@ -55,17 +55,25 @@ try {
     }
     if ($InstalledFiles | Where-Object { $_ -like '*.dll' -and $_ -notlike 'lib/*' }) { throw 'MSI assemblies must be installed under lib' }
     if ($InstalledFiles | Where-Object { $_ -like 'Docs/*' }) { throw 'MSI must not contain offline help documents' }
-    $Shortcuts = @(Read-Table 'SELECT `Name`, `Directory_`, `WkDir` FROM `Shortcut`' 3)
-    if (-not ($Shortcuts | Where-Object { $_[0] -eq 'RDPDesk' -and $_[1] -eq 'ProgramMenuFolder' -and $_[2] -eq 'INSTALLFOLDER' })) { throw 'Start menu shortcut missing or incorrect' }
-    if (-not ($Shortcuts | Where-Object { $_[0] -eq 'RDPDesk' -and $_[1] -eq 'DesktopFolder' -and $_[2] -eq 'INSTALLFOLDER' })) { throw 'Desktop shortcut missing or incorrect' }
+    $Icons = @(Read-Table 'SELECT `Name` FROM `Icon`' 1)
+    if (-not ($Icons | Where-Object { $_[0] -ceq $Properties.ARPPRODUCTICON })) { throw 'Installed apps icon missing' }
+    $Shortcuts = @(Read-Table 'SELECT `Name`, `Directory_`, `WkDir`, `Target`, `Icon_`, `IconIndex`, `Component_` FROM `Shortcut`' 7)
+    $FeatureComponents = @(Read-Table 'SELECT `Feature_`, `Component_` FROM `FeatureComponents`')
+    $ShortcutFeatures = @{ ProgramMenuFolder = 'Main'; DesktopFolder = 'DesktopShortcut' }
+    foreach ($Folder in $ShortcutFeatures.Keys) {
+        $Rows = @($Shortcuts | Where-Object { $_[0] -eq 'RDPDesk' -and $_[1] -ceq $Folder })
+        if ($Rows.Count -ne 1) { throw "Expected one RDPDesk shortcut in $Folder" }
+        $null, $null, $WorkingDirectory, $Target, $Icon, $IconIndex, $Component = $Rows[0]
+        if ($WorkingDirectory -cne 'INSTALLFOLDER' -or $Target -cne '[INSTALLFOLDER]RDPDesk.exe') { throw "$Folder shortcut must target the installed RDPDesk.exe directly" }
+        if ($Icon -or $IconIndex) { throw "$Folder shortcut must use the default icon embedded in RDPDesk.exe" }
+        $Owners = @($FeatureComponents | Where-Object { $_[1] -ceq $Component })
+        if ($Owners.Count -ne 1 -or $Owners[0][0] -cne $ShortcutFeatures[$Folder]) { throw "$Folder shortcut must belong only to the $($ShortcutFeatures[$Folder]) feature" }
+    }
     if ($Properties.CREATE_DESKTOP_SHORTCUT -ne '1') { throw 'Desktop shortcut must be checked by default' }
     $CheckBoxes = @(Read-Table 'SELECT `Property`, `Value` FROM `CheckBox`')
     if (-not ($CheckBoxes | Where-Object { $_[0] -eq 'CREATE_DESKTOP_SHORTCUT' -and $_[1] -eq '1' })) { throw 'Desktop shortcut checkbox is not connected to its default property' }
     $Features = @(Read-Table 'SELECT `Feature`, `Level` FROM `Feature`')
     if (-not ($Features | Where-Object { $_[0] -eq 'DesktopShortcut' -and $_[1] -eq '1' })) { throw 'Desktop shortcut must be an optional default-installed feature' }
-    $FeatureComponents = @(Read-Table 'SELECT `Feature_`, `Component_` FROM `FeatureComponents`')
-    if (-not ($FeatureComponents | Where-Object { $_[0] -eq 'DesktopShortcut' -and $_[1] -eq 'DesktopShortcutComponent' }) -or
-        ($FeatureComponents | Where-Object { $_[0] -eq 'Main' -and $_[1] -eq 'DesktopShortcutComponent' })) { throw 'Desktop shortcut must be independently selectable from application files' }
     $Events = @(Read-Table 'SELECT `Dialog_`, `Control_`, `Event`, `Argument`, `Condition`, `Ordering` FROM `ControlEvent`' 6)
     foreach ($Event in 'AddLocal', 'Remove') {
         if (-not ($Events | Where-Object { $_[0] -eq 'ShortcutOptionsDlg' -and $_[1] -eq 'Next' -and $_[2] -eq $Event -and $_[3] -eq 'DesktopShortcut' -and $_[4] -like '*CREATE_DESKTOP_SHORTCUT*' })) { throw "Missing desktop feature checkbox event: $Event" }

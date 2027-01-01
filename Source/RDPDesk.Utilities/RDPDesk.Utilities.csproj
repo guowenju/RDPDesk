@@ -19,6 +19,6 @@
         <Compile Include="..\GlobalAssemblyInfo.cs" Link="Properties\GlobalAssemblyInfo.cs" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="log4net" Version="3.6.0" />
+        <PackageReference Include="log4net" Version="3.7.0" />
     </ItemGroup>
 </Project>
